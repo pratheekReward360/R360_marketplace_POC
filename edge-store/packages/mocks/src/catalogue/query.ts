@@ -1,11 +1,11 @@
 import type { store } from '@edge/api';
-import { brandParam, inTitle, placeLead, pointsToInr, splitBrands } from '@edge/core';
+import { brandParam, inTitle, PLACE_LEAD, pointsToInr, splitBrands } from '@edge/core';
 import { fail } from '../runtime';
 import { EDGES, LEVELS, type Database, type Row } from './db';
 import { DEAR, lookOf, orderOf, SHOP_BY, TILE_PRODUCTS } from './presentation';
 import scenes from './scenes.json';
 import { planSearch, Vocabulary, type Plan } from './search';
-import { pathOf, TAXONOMY, type Node } from './taxonomy';
+import { pathOf, placeAt, TAXONOMY, type Node } from './taxonomy';
 
 type Summary = store.ProductSummary;
 type Product = store.Product;
@@ -35,8 +35,8 @@ const SHELF_WORD: Record<string, string> = Object.fromEntries(
   ([
     ['phone phones mobile mobiles smartphone cellphone', 'phones-smartphones'], ['iphone iphones', '+phones-smartphones'], ['ipad ipads', '+phones-tablets'], ['macbook macbooks', '+computers-laptops'],
     ['charger chargers', 'phones-chargers-cables'], ['tv television', 'tv-gaming-televisions'], ['earphone earphones earbud earbuds', 'audio-earbuds'], ['speaker speakers', 'audio-portable-speakers'],
-    ['bed', 'bedroom-furniture-beds'], ['pillow pillows', 'bed-bath-pillows'], ['iron irons', 'appliances-irons-steamers'], ['fan fans heater heaters', '+appliances-fans-heaters'], ['kettle kettles', '+appliances-kettles-toasters'],
-    ['shoe shoes sneaker sneakers', 'footwear-running-shoes footwear-walking-shoes'], ['ring rings', 'accessories-rings wearables-smart-rings'], ['perfume perfumes', 'fragrance-eau-de-parfum fragrance-eau-de-toilette-cologne'],
+    ['pillow pillows', 'bed-bath-pillows'], ['iron irons', 'appliances-irons-steamers'], ['fan fans heater heaters', '+appliances-fans-heaters'], ['kettle kettles', '+appliances-kettles-toasters'],
+    ['shoe shoes sneaker sneakers', 'footwear-running-shoes footwear-walking-shoes'], ['ring rings', 'accessories-rings wearables-smart-rings'], ['fitness gym', 'fitness-yoga-mats fitness-dumbbells-kettlebells fitness-treadmills-cycles'], ['perfume perfumes fragrance fragrances', 'fragrance-eau-de-parfum fragrance-eau-de-toilette-cologne'],
     ['tshirt tshirts t|shirt t|shirts', '+sportswear-training-tops'],
     ['cycle cycles bicycle bike bikes', 'outdoor-bicycles outdoor-electric-cycles'], ['kids|cycle kids|cycles kids|bike kids|bicycle', 'ride-ons-kids-bikes'], ['bat bats cricket|bat cricket|bats', '+sports-cricket'],
     ['bottle bottles water|bottle water|bottles', 'cookware-bottles-flasks'],
@@ -45,7 +45,7 @@ const SHELF_WORD: Record<string, string> = Object.fromEntries(
   ] as const).flatMap(([words, shelves]) => words.split(' ').map((w) => [w.replaceAll('|', ' '), shelves])),
 );
 
-/** A category or sub-category is shown once it holds this many products. Until then its products appear one level up. */
+/** A sub-category is shown once it holds this many products. Until then its products appear one level up. */
 export const FULL_SHELF = 20;
 
 /** Counts for one mix of sub-category, brand, points band, delivery days and stock. */
@@ -80,7 +80,7 @@ export class Store {
   private readonly cache = new Map<string, unknown>();
   readonly total: number;
 
-  /** `fullShelf`: products a category needs before it is shown. */
+  /** `fullShelf`: products a sub-category needs before it is shown. */
   constructor(readonly db: Database, private readonly fullShelf = FULL_SHELF) {
     this.brands = db.prepare('SELECT k, name, n FROM brand').all().map((r) => {
       const name = String(r.name);
@@ -193,15 +193,15 @@ export class Store {
   /* ---------------- Categories ---------------- */
 
   node(id: string) {
-    return TAXONOMY.byId.get(id);
+    return placeAt(id);
   }
   count(n: Node) {
     return this.places.get(n.k)?.n ?? 0;
   }
-  /** Full enough to be a place of its own. A sub-category that says its category's name again is not: "Tablets" opens "Tablets". */
+  /** A category shows as soon as it has a product; a sub-category once it is full, unless it is all its category holds: "Tablets" opens "Tablets". */
   shown(n: Node): boolean {
-    if (n.level === 3 && n.name === n.parent!.name) return false;
-    return n.level === 1 ? n.children.some((c) => this.shown(c)) : this.count(n) >= this.fullShelf;
+    if (n.level < 3) return this.count(n) > 0;
+    return this.count(n) >= this.fullShelf && this.count(n) < this.count(n.parent!);
   }
   /** The place itself, or the nearest one above it that is shown. */
   open(id: string): Node | undefined {
@@ -294,7 +294,7 @@ export class Store {
       const tones = ['burgundy', 'lavender', 'blush'] as const;
       // Banners lead to one kind of thing (sofas, drills); the aisles below lead to whole categories. So no title is said twice.
       // A category that is itself one kind of thing (tablets) stands for itself.
-      const kinds = kids.flatMap((c) => (this.inside(c).length || !c.children.some((s) => s.name === c.name) ? this.inside(c).slice(0, 2) : [c]));
+      const kinds = kids.filter((c) => this.count(c) >= this.fullShelf).flatMap((c) => (this.inside(c).length ? this.inside(c).slice(0, 2) : [c]));
       const within = (n: Node) => (n.level === 2 ? n : n.parent);
       const first = (n: Node, i: number) => kinds.findIndex((x) => within(x) === within(n)) === i;
       const spread = [...kinds.filter(first), ...kinds.filter((n, i) => !first(n, i))];
@@ -302,7 +302,7 @@ export class Store {
         const [lead, ...more] = this.onWhite(c, 3, used);
         if (!lead) return [];
         used.add(this.ranksOf([lead.id])[0]!);
-        return [{ id: c.id, lead: placeLead(c.id), accent: inTitle(c.name), cta: 'Shop now', href: ref(c).href, tone: tones[i]!, images: [lead, ...more].map((p) => p.image), product: lead }];
+        return [{ id: c.id, lead: PLACE_LEAD, accent: inTitle(c.name), cta: 'Shop now', href: ref(c).href, tone: tones[i]!, images: [lead, ...more].map((p) => p.image), product: lead }];
       });
       const cells = this.cells(this.baseOf(d));
       const all = cells.reduce((a, c) => a + c.n, 0);

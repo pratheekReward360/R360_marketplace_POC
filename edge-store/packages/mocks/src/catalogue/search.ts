@@ -7,9 +7,9 @@ import { budgetOf, correctWord, joined, norm } from './words';
 const NOISE = new Set('a an the for of to with in on and or my me i want need some something good best nice buy get show find please idea ideas new under below less than upto up within budget around cheap'.split(' '));
 /** What people call it → what the catalogue calls it. More than one word: any of them will do. */
 const SAME: Record<string, string> = {
-  headphone: 'headphones', mobile: 'phone', mobiles: 'phone', smartphone: 'phone', cellphone: 'phone', earphones: 'audio', earphone: 'audio', earbuds: 'audio', earpods: 'airpods', speaker: 'speakers', speakers: 'audio',
-  fridge: 'refrigerators', shoes: 'footwear', shoe: 'footwear', sneaker: 'footwear', sneakers: 'footwear', perfume: 'fragrance', perfumes: 'fragrance', scent: 'fragrance', deo: 'deodorants',
-  suitcase: 'suitcases', trolley: 'suitcases', luggage: 'suitcases', handbag: 'handbags', purse: 'bags', bag: 'bags', toy: 'toys', earring: 'earrings', jewelry: 'jewellery', necklace: 'necklaces', cycle: 'bicycles bikes', cycles: 'bicycles bikes', bicycle: 'bicycles bikes', bike: 'bikes bicycles', kettle: 'kettles', tshirt: 'shirt', tshirts: 'shirt', ring: 'rings', bat: 'bats', gym: 'fitness', lamp: 'lighting', television: 'tv', couch: 'sofas',
+  headphone: 'headphones', mobile: 'phone', mobiles: 'phone', smartphone: 'phone', cellphone: 'phone', earbud: 'earbuds', earpods: 'airpods', speaker: 'speakers', speakers: 'audio',
+  fridge: 'refrigerators', fridges: 'refrigerators', shoes: 'footwear', shoe: 'footwear', sneaker: 'footwear', sneakers: 'footwear', perfume: 'fragrance', perfumes: 'fragrance', scent: 'fragrance', deo: 'deodorants',
+  suitcase: 'suitcases', trolley: 'suitcases', luggage: 'suitcases', handbag: 'handbags', purse: 'bags', bag: 'bags', toy: 'toys', earring: 'earrings', jewelry: 'jewellery', necklace: 'necklaces', cycle: 'bicycles bikes', cycles: 'bicycles bikes', bicycle: 'bicycles bikes', bike: 'bikes bicycles', kettle: 'kettles', tshirt: 'shirt', tshirts: 'shirt', ring: 'rings', bat: 'bats', fitness: 'gym', lamp: 'lighting', television: 'tv',
 };
 /** Everyday phrases → the store's words for them. */
 const PHRASES: [RegExp, string][] = [
@@ -29,9 +29,9 @@ const SEX = /\b(for )?(men|mens|women|womens|ladies|gents|male|female)\b/g;
 /** Who the gift is for → categories that make good gifts, best first. */
 const FOR: [words: string[], categories: string[]][] = [
   [['wife', 'her', 'girlfriend', 'mom', 'mother', 'mum', 'mummy', 'sister', 'woman', 'women', 'bhabhi', 'daughter'], ['accessories', 'fragrance', 'bags', 'skincare', 'watches', 'makeup']],
-  [['husband', 'him', 'boyfriend', 'dad', 'father', 'papa', 'brother', 'man', 'men', 'son'], ['watches', 'audio', 'grooming', 'fragrance', 'bags', 'wearables']],
-  [['kid', 'kids', 'child', 'children', 'baby', 'niece', 'nephew', 'boy', 'girl'], ['toys', 'learning', 'ride-ons']],
-  [['friend', 'friends', 'boss', 'colleague', 'couple', 'parents', 'teacher', 'housewarming', 'diwali', 'birthday', 'anniversary', 'christmas', 'wedding'], ['audio', 'decor', 'cookware', 'fragrance', 'accessories', 'watches']],
+  [['husband', 'him', 'boyfriend', 'dad', 'father', 'papa', 'brother', 'man', 'men', 'son'], ['watches', 'headphones', 'grooming', 'fragrance', 'bags', 'wearables']],
+  [['kid', 'kids', 'child', 'children', 'baby', 'niece', 'nephew', 'boy', 'girl'], ['toys', 'stem', 'ride-ons']],
+  [['friend', 'friends', 'boss', 'colleague', 'couple', 'parents', 'teacher', 'housewarming', 'diwali', 'birthday', 'anniversary', 'christmas', 'wedding'], ['audio', 'decor', 'tableware', 'fragrance', 'accessories', 'watches']],
 ];
 /** Made for men, so left out of gifts for her. */
 const FOR_MEN = /\b(men|mens|him|sauvage|beard|trimmer|shaver)\b/;
@@ -39,7 +39,7 @@ const GIFT = new Set(['gift', 'gifts', 'gifting', 'present', 'presents']);
 /** Occasions that are a gift search on their own. */
 const OCCASIONS = new Set(['diwali', 'birthday', 'anniversary', 'christmas', 'wedding', 'housewarming']);
 /** Whole words for things a shopper asks for. Never read as the start of a longer word: "fan" is not "fantasy", stocked or not. */
-const WHOLE = new Set('fan fans kettle kettles geyser geysers iron irons heater heaters ring rings bat bats raincoat raincoats umbrella umbrellas purifier inverter stabiliser tea pen pens cap caps car cars cot cots mat mats tv ac curtain curtains carrom router routers lehenga lehengas sherwani dupatta heels slippers printer printers modem blinds sofa stove juicer toaster tripod drone drones'.split(' '));
+const WHOLE = new Set('fan fans kettle kettles geyser geysers iron irons heater heaters ring rings bat bats raincoat raincoats umbrella umbrellas purifier inverter stabiliser tea pen pens cap caps car cars cot cots mat mats tv ac curtain curtains carrom router routers lehenga lehengas sherwani dupatta heels slippers sofa sofas mattress mattresses printer printers modem blinds stove juicer toaster tripod drone drones'.split(' '));
 /** Words from the names of the store's own shelves: the first place to look for a misspelt word. */
 const SHELF_WORDS = [...new Set([...TAXONOMY.all.flatMap((n) => norm(n.name).split(' ')).flatMap((w) => [w, w.replace(/s$/, ''), w.replace(/es$/, '')]), ...Object.keys(SAME), 'leather', 'cotton', 'wooden', 'wireless'])].filter((w) => w.length > 3);
 const EXTRA = [...Object.keys(SAME), ...GIFT, ...FOR.flatMap(([w]) => w), ...NOISE];

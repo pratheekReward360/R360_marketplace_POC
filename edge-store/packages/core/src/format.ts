@@ -118,11 +118,10 @@ export const splitBrands = (value: string) => value.split(',').map((n) => n.repl
 /** One brand as the `brands` value of a store address. */
 export const brandParam = (name: string) => encodeURIComponent(joinBrands([name]));
 
-/** How a store title opens: "Shop sofas", but "For school", where the name says what it is for. */
-const WHO = new Set(['desk', 'school']);
-export const placeLead = (id: string) => (WHO.has(id) ? 'For ' : 'Shop ');
+/** How a store title opens: "Shop pens". */
+export const PLACE_LEAD = 'Shop ';
 /** "Beauty & Personal Care" → "beauty & personal care" inside a title. */
-export const inTitle = (name: string) => /^Wi-Fi/.test(name) ? name : name.replace(/\b[A-Z](?=[a-z’])/g, (l) => l.toLowerCase());
+export const inTitle = (name: string) => /^Wi-Fi/.test(name) ? name : name.replace(/\b[A-Z](?=[\p{Ll}’])/gu, (l) => l.toLowerCase());
 
 /** A calendar day from an address ("2026-10-24"), or null when it isn't one: "abc", "", "2027-02-29", "2027-13-45". */
 export function realDay(s: string | null | undefined): string | null {

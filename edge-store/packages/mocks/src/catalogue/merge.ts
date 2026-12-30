@@ -2,7 +2,7 @@ import { TAXONOMY } from './taxonomy';
 
 /**
  * The store has nine departments. Products that were stocked for a department it no longer has are looked at one by one:
- * those that belong in one of the nine are placed there, the rest are not shown. Nothing is deleted from range/, so a
+ * those that belong in one of the nine are placed there, the rest (furniture among them) are not shown. Nothing is deleted from range/, so a
  * product comes back by giving it a place here.
  */
 
@@ -38,6 +38,8 @@ const PRODUCTS: Record<string, [match: RegExp, leaf: string | null][]> = {
   'mobility-heating-pads': [[/blanket|bed-warmer/, 'bed-bath-quilts-blankets']],
   // Knee supports are worn for sport. Back belts and posture braces are medical.
   'mobility-back-knee-supports': [[/back|posture/, null]],
+  // Building sets that teach how things work.
+  'learning-building-sets': [[/^(blix|smartivity|zephyr)-|gear-builders/, 'learning-science-craft-kits']],
   'studio-stands': [[/monitor|speaker/, 'audio-studio-monitors'], [/tablet|smartphone/, 'phones-phone-holders'], [/music-stand|guitar/, null], [/./, 'audio-microphone-stands']],
   // The kids' keyboards and drum kit are toys; stage pianos and guitars are not.
   'keyboards-portable-keyboards': [[/casio-sa-|harmony-32|junior/, 'toys-musical-toys']],
@@ -47,7 +49,6 @@ const PRODUCTS: Record<string, [match: RegExp, leaf: string | null][]> = {
   // Cans and sprayers for house plants; hoses, sprinklers and timers are for a garden.
   'gardening-watering': [[/watering-can|plant-sprayer/, 'decor-plants-planters']],
   'gardening-pots-planters': [[/grow-bag|raised-garden-bed/, null]],
-  'outdoor-living-awnings-shade': [[/umbrella/, 'outdoor-furniture-patio-umbrellas']],
   'car-accessories-air-fresheners': [[/car-and-home/, 'decor-candles-home-fragrance']],
   'car-care-microfibre-cloths': [[/everyday|multipurpose|glass-cleaning/, 'home-storage-mops-brushes']],
   'baby-care-baby-bath': [[/bubble-bath-with/, 'personal-care-baby-skincare']],

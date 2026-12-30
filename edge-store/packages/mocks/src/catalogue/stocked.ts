@@ -27,12 +27,11 @@ export interface Stocked {
 /** Days to deliver and to return, by category, else by department. Demo store policy. */
 const TERMS: Record<string, [days: number, returnDays: number]> = {
   mobile: [2, 7], electronics: [2, 7], fashion: [3, 10], footwear: [3, 10], 'travel-gear': [3, 10], 'large-appliances': [5, 7], appliances: [3, 7],
-  'living-furniture': [6, 7], 'bedroom-furniture': [6, 7], 'dining-furniture': [6, 7], 'office-furniture': [6, 7], 'outdoor-furniture': [6, 7],
   writing: [2, 7], paper: [2, 7], desk: [2, 7], 'art-supplies': [2, 7], 'oral-care': [2, 0], 'personal-care': [2, 7], 'fitness-sports-nutrition': [2, 0],
 };
 
 /** The policy for a sub-category. */
-export const termsOf = (leaf: Node) => TERMS[leaf.id] ?? TERMS[leaf.parent!.id] ?? TERMS[leaf.parent!.parent!.id] ?? ([3, 7] as const);
+export const termsOf = (leaf: Node) => TERMS[leaf.id] ?? TERMS[leaf.kind] ?? TERMS[leaf.parent!.parent!.id] ?? ([3, 7] as const);
 
 function hash(s: string) {
   let h = 2166136261;
