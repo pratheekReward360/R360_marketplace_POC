@@ -75,7 +75,8 @@ type Seed = Omit<Def, 'gallery'> & { gallery?: Img[] };
 const tile = (id: string, sub: string, alt: string): Img => (photosOf(id, alt) ?? outline(sub, alt))[0]!;
 
 export const CATEGORIES: { id: string; name: string; blurb: string; image: Img }[] = [
-  { id: 'electronics', name: 'Electronics & Mobiles', blurb: 'Phones, laptops, audio and TVs', image: tile('sony-wh-1000xm5', 'audio', 'Headphones') },
+  { id: 'mobile', name: 'Mobile', blurb: 'Smartphones, tablets, power banks and holders', image: tile('samsung-galaxy-s25-ultra-256-gb', 'phones', 'Smartphone') },
+  { id: 'electronics', name: 'Electronics', blurb: 'Laptops, audio, cameras and TVs', image: tile('sony-wh-1000xm5', 'audio', 'Headphones') },
   { id: 'home-kitchen', name: 'Home & Kitchen', blurb: 'Cookware, furniture, lighting and décor', image: tile('milton-aura-thermosteel-750', 'cookware', 'Milton bottle') },
   { id: 'fashion', name: 'Fashion Accessories', blurb: 'Watches, bags, sunglasses and jewellery', image: tile('titan-edge-ceramic-watch', 'watches', 'Watch') },
   { id: 'beauty-wellness', name: 'Beauty & Personal Care', blurb: 'Fragrances, skincare, grooming and oral care', image: tile('adidas-vibes-chill-zone-edp', 'fragrance', 'Perfume') },

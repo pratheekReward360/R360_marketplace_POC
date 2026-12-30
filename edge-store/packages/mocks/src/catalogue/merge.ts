@@ -1,14 +1,14 @@
 import { TAXONOMY } from './taxonomy';
 
 /**
- * The store has eight departments. Products that were stocked for a department it no longer has are looked at one by one:
- * those that belong in one of the eight are placed there, the rest are not shown. Nothing is deleted from range/, so a
+ * The store has nine departments. Products that were stocked for a department it no longer has are looked at one by one:
+ * those that belong in one of the nine are placed there, the rest are not shown. Nothing is deleted from range/, so a
  * product comes back by giving it a place here.
  */
 
 /** Shelves that moved whole: every product on them belongs in the new place. */
 const SHELVES: Record<string, string> = {
-  // Car & bike, music → Electronics & Mobiles
+  // Car & bike, music → Electronics, Mobile
   'car-accessories-dash-cams': 'cameras-dash-cams',
   'car-accessories-phone-mounts': 'phones-phone-holders',
   'studio-microphones': 'audio-microphones',
@@ -53,7 +53,7 @@ const PRODUCTS: Record<string, [match: RegExp, leaf: string | null][]> = {
   'baby-care-baby-bath': [[/bubble-bath-with/, 'personal-care-baby-skincare']],
 };
 
-/** Where a product is shown, or null when it belongs in none of the eight departments. */
+/** Where a product is shown, or null when it belongs in none of the nine departments. */
 export function placeOf(id: string, leaf: string): string | null {
   const own = PRODUCTS[leaf]?.find(([re]) => re.test(id));
   const place = own ? own[1] : (SHELVES[leaf] ?? leaf);

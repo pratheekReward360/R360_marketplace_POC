@@ -118,6 +118,7 @@ function Offer({ icon, title }: { icon: ReactNode; title: string }) {
 
 /* ---------------- Shop by idea: four small tiles in a card ---------------- */
 const IDEAS: { id: string; title: string }[] = [
+  { id: 'mobile', title: 'Stay connected' },
   { id: 'electronics', title: 'Tech for every day' },
   { id: 'home-kitchen', title: 'Upgrade your home' },
   { id: 'beauty-wellness', title: 'Take care of you' },

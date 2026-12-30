@@ -1,5 +1,7 @@
 # Connecting the real back end
 
+> Products already go through a server layer that can read from Medusa: see [ORCHESTRATION.md](ORCHESTRATION.md).
+
 > This copy is EdgeStore. It has no home page, Travel EDGE, Bill Pay, Subscriptions, Grab Deals or Points/Miles Transfer.
 
 The front end is complete and runs today on an in-browser **mock back end** with demo data. Every screen talks to the

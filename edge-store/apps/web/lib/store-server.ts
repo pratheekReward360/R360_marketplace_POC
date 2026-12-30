@@ -1,8 +1,8 @@
 import { cacheLife } from 'next/cache';
 import { connection } from 'next/server';
-import { buildPath, search, store, type AnyEndpoint, type EndpointInput, type EndpointOutput } from '@edge/api';
-import { answer } from '@edge/mocks/catalogue';
+import { isApiError, search, store, type AnyEndpoint, type EndpointInput, type EndpointOutput } from '@edge/api';
 import { sharedSearch } from '@edge/mocks/search';
+import { orchestrator } from '@edge/orchestrator';
 import { createLoader } from 'nuqs/server';
 import { isFront, PAGE, parsers, toQuery } from '@/features/store/list-query';
 import type { ServerAnswer } from './server-answers';
@@ -17,10 +17,17 @@ const live = process.env.NEXT_PUBLIC_API_MODE === 'live';
 
 type Reply = { status: number; body: unknown; at: number };
 
-function read(e: AnyEndpoint, input: { params?: Record<string, unknown>; query?: Record<string, unknown> }): Reply {
-  const query = Object.entries(input.query ?? {}).flatMap(([k, v]) => (v === undefined || v === null || v === '' ? [] : [[k, String(v)]]));
-  const { status, body } = answer(buildPath(e.path, input.params), new URLSearchParams(query));
-  return { status, body: status === 200 ? e.response.parse(body) : null, at: Date.now() };
+/** Medusa's products can change at any time; the demo's never do. */
+const share = () => (process.env.STORE_BACKEND === 'medusa' ? cacheLife('minutes') : cacheLife('hours'));
+
+/** A failure of the store itself is thrown, never returned: these answers are kept, and an outage must not be. */
+async function read<E extends AnyEndpoint>(e: E, input: EndpointInput<E>): Promise<Reply> {
+  try {
+    return { status: 200, body: await orchestrator().call(e, input), at: Date.now() };
+  } catch (error) {
+    if (isApiError(error) && error.status < 500) return { status: error.status, body: null, at: Date.now() };
+    throw error;
+  }
 }
 
 /** The same key `useApi` builds. */
@@ -28,26 +35,37 @@ const keyOf = (e: AnyEndpoint, input?: object) => (input ? [e.id, input] : [e.id
 
 async function home() {
   'use cache';
-  cacheLife('hours');
+  share();
   return read(store.getHome, {});
 }
 async function department(id: string) {
   'use cache';
-  cacheLife('hours');
+  share();
   return read(store.getDepartment, { params: { id } });
 }
 async function product(id: string) {
   'use cache';
-  cacheLife('hours');
+  share();
   return read(store.getProduct, { params: { id } });
+}
+async function menu() {
+  'use cache';
+  share();
+  return orchestrator().call(store.getMenu);
 }
 async function category(id: string) {
   'use cache';
-  cacheLife('hours');
+  share();
   return read(store.getCategory, { params: { id } });
 }
 
 const answersFrom = (e: AnyEndpoint, input: object | undefined, r: Reply): ServerAnswer[] => (r.status === 200 ? [{ key: keyOf(e, input), data: r.body, at: r.at }] : []);
+
+/** Every department with products in it, in the store's order, for the bar. */
+export const departmentLinks = async () => (await menu()).departments.map(({ id, name, href }) => ({ id, name, href }));
+
+/** The products people see first, whose pages are made ahead of time. */
+export const leadingProducts = async (limit: number) => (await orchestrator().call(store.listProducts, { query: { limit } })).items.map((p) => p.id);
 
 export const homeAnswers = async () => (live ? [] : answersFrom(store.getHome, undefined, await home()));
 
@@ -75,7 +93,7 @@ export async function placeAnswers(id: string, search: Search): Promise<{ answer
   const query: EndpointInput<typeof store.listProducts>['query'] = toQuery(id, f.sub, f.q, f.sort, { brands: f.brands, min: f.min, max: f.max, days: f.days, fits: false, inStock: f.stock, specs: f.specs }, f.collection, undefined);
   const input = { query: { ...query, limit: PAGE } };
   await connection(); // read for this request, never kept
-  const r = read(store.listProducts, input);
+  const r = await read(store.listProducts, input);
   const answers = r.status === 200 ? [{ key: [...keyOf(store.listProducts, input), 'pages'], data: { pages: [r.body as EndpointOutput<typeof store.listProducts>], pageParams: [undefined] }, at: r.at }] : [];
   return { answers, listed: front };
 }
@@ -94,13 +112,15 @@ export async function placeName(id: string, search: Search): Promise<string | un
   return f.collection === 'deals' ? 'Offers' : f.brands.length === 1 ? f.brands[0] : f.collection === 'new' || f.sort === 'new' ? 'New in the store' : 'All products';
 }
 
+const findProducts = async (q: string) => (await orchestrator().call(store.listProducts, { query: { q, limit: 8 } })).items;
+
 /** Search results that are the same for everybody. Marked old, so the browser still asks for the member's own. */
 export async function searchAnswers(q: string): Promise<ServerAnswer[]> {
   await connection(); // flights and offers read today's date
-  const found = live ? null : await sharedSearch(q).catch(() => null);
+  const found = live ? null : await sharedSearch(q, findProducts).catch(() => null);
   if (!found) return [];
   // The product cards come with the page too, asked for exactly as the page asks.
   const ids = (found as EndpointOutput<typeof search.query>).groups.find((g) => g.type === 'product')?.items.map((h) => h.id) ?? [];
   const input = { query: { ids: ids.join(','), limit: ids.length } };
-  return [{ key: keyOf(search.query, { query: { q } }), data: found, at: 0 }, ...(ids.length ? answersFrom(store.listProducts, input, read(store.listProducts, input)) : [])];
+  return [{ key: keyOf(search.query, { query: { q } }), data: found, at: 0 }, ...(ids.length ? answersFrom(store.listProducts, input, await read(store.listProducts, input)) : [])];
 }

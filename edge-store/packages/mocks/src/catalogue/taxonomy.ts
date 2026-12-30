@@ -5,7 +5,8 @@
  *
  * Department and category ids are part of page addresses: never change one that is live.
  * Products that came from a department the store no longer has are placed by merge.ts.
- * A sub-category's id is its category's id plus its own name, e.g. "audio-headphones".
+ * A sub-category's id is its category's id plus its own name, e.g. "audio-headphones". One that moved to another category
+ * keeps the id it had: the category then says which id its sub-categories start with.
  */
 export interface Node {
   /** number used inside the product tables */
@@ -19,12 +20,16 @@ export interface Node {
   icon: string;
 }
 
-type Category = [id: string, name: string, subs: string];
+type Category = [id: string, name: string, subs: string, startsWith?: string];
 type Department = [id: string, name: string, blurb: string, icon: string, categories: Category[]];
 
 const DEPARTMENTS: Department[] = [
-  ['electronics', 'Electronics & Mobiles', 'Phones, laptops, audio and TVs', 'phone', [
-    ['phones', 'Phones & tablets', 'Smartphones|Tablets|Basic phones|Cases & covers|Screen protectors|Chargers & cables|Power banks|Phone holders'],
+  ['mobile', 'Mobile', 'Smartphones, tablets, power banks and holders', 'phone', [
+    ['phones', 'Smartphones', 'Smartphones|Basic phones'],
+    ['tablets', 'Tablets', 'Tablets', 'phones'],
+    ['phone-accessories', 'Mobile accessories', 'Power banks|Phone holders|Chargers & cables|Cases & covers|Screen protectors', 'phones'],
+  ]],
+  ['electronics', 'Electronics', 'Laptops, audio, cameras and TVs', 'headphones', [
     ['computers', 'Laptops & computers', 'Laptops|Desktops|Monitors|Printers & scanners|Keyboards & mice|Storage & drives|Wi-Fi & networking|Computer parts|Webcams|Laptop accessories|Power strips'],
     ['audio', 'Audio', 'Headphones|Earbuds|Portable speakers|Soundbars|Home audio|Party speakers|Microphones|Turntables|Studio monitors|Audio interfaces|Microphone stands'],
     ['wearables', 'Wearables', 'Smartwatches|Running & sports watches|Fitness bands|Smart rings|Straps & chargers'],
@@ -100,9 +105,9 @@ function build() {
   };
   for (const [id, name, blurb, icon, categories] of DEPARTMENTS) {
     const d = add(id, name, 1, null, blurb, icon);
-    for (const [cid, cname, subs] of categories) {
+    for (const [cid, cname, subs, startsWith = cid] of categories) {
       const c = add(cid, cname, 2, d);
-      for (const s of subs.split('|')) add(`${cid}-${slug(s)}`, s, 3, c);
+      for (const s of subs.split('|')) add(`${startsWith}-${slug(s)}`, s, 3, c);
     }
   }
   const byId = new Map(all.map((n) => [n.id, n]));

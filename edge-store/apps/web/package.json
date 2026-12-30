@@ -20,6 +20,7 @@
     "@edge/core": "workspace:*",
     "@edge/api": "workspace:*",
     "@edge/mocks": "workspace:*",
+    "@edge/orchestrator": "workspace:*",
     "@tanstack/react-query": "^5.104.1",
     "zustand": "^5.0.15",
     "motion": "^14.0.0",

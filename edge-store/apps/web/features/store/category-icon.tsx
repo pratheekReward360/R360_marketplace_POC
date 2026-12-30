@@ -1,8 +1,9 @@
-import { Blocks, Dumbbell, House, Luggage, Package, Refrigerator, Smartphone, Sparkles, Watch, type LucideIcon } from 'lucide-react';
+import { Blocks, Dumbbell, Headphones, House, Luggage, Package, Refrigerator, Smartphone, Sparkles, Watch, type LucideIcon } from 'lucide-react';
 
 /** The category data names its icon; a name this app does not know yet shows a plain box. */
 const ICONS: Record<string, LucideIcon> = {
   phone: Smartphone,
+  headphones: Headphones,
   home: House,
   watch: Watch,
   sparkles: Sparkles,

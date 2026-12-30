@@ -95,8 +95,8 @@ export function StoreHome({ links }: { links: NavLink[] }) {
             {/* Categories */}
             <section className="container-edge pt-9 lg:pt-3">
               <SubHeader title="Shop by category" action={<ArrowLink href="/store/categories">See all</ArrowLink>} />
-              <div className="no-scrollbar -mx-4 grid snap-x auto-cols-[108px] grid-flow-col grid-rows-2 scroll-px-4 gap-x-3 gap-y-4 overflow-x-auto px-4 pb-1 max-lg:[mask-image:linear-gradient(to_right,transparent,#000_16px,#000_calc(100%-16px),transparent)] lg:mx-0 lg:grid-flow-row lg:auto-cols-auto lg:grid-cols-8 lg:grid-rows-none lg:gap-x-4 lg:overflow-visible lg:px-0">
-                {(home?.categories ?? Array.from({ length: 8 }, () => null)).map((c, i) =>
+              <div className="no-scrollbar -mx-4 grid snap-x auto-cols-[108px] grid-flow-col grid-rows-2 scroll-px-4 gap-x-3 gap-y-4 overflow-x-auto px-4 pb-1 max-lg:[mask-image:linear-gradient(to_right,transparent,#000_16px,#000_calc(100%-16px),transparent)] lg:mx-0 lg:grid-flow-row lg:auto-cols-auto lg:grid-cols-9 lg:grid-rows-none lg:gap-x-4 lg:overflow-visible lg:px-0">
+                {(home?.categories ?? Array.from({ length: 9 }, () => null)).map((c, i) =>
                   c ? (
                     <div key={c.id} className="min-w-0 snap-start">
                       <Link href={c.href} transitionTypes={['nav-forward']} className="group block text-center">
@@ -117,7 +117,7 @@ export function StoreHome({ links }: { links: NavLink[] }) {
             </section>
 
             <AffordableShelf balance={balance} exclude={first} className="container-edge pt-8 lg:pt-12" />
-            {home && (
+            {!!home?.weekly.items.length && (
               <section className="container-edge pt-8 lg:pt-12">
                 <SubHeader title="More for your points this week" />
                 <Rail itemClassName={RAIL}>{home.weekly.items.map((p) => cardFor('week', p))}</Rail>

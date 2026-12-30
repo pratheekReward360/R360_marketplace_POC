@@ -1,5 +1,10 @@
 import type { NextConfig } from 'next';
 
+/** Medusa's photos may come from its own address or a photo host. Set when the app is built. */
+const medusaPhotos = process.env.STORE_BACKEND === 'medusa' ? [process.env.MEDUSA_URL, ...(process.env.MEDUSA_IMAGE_HOSTS ?? '').split(',').map((h) => h.trim() && `https://${h.trim()}`)].filter((u): u is string => !!u) : [];
+/** Next.js refuses photos from a local address unless told; only a Medusa on this computer needs it. */
+const medusaIsLocal = medusaPhotos.some((u) => /^(localhost|127\.0\.0\.1|\[::1\])$/.test(new URL(u).hostname));
+
 const nextConfig: NextConfig = {
   // Served by the landing app under this path (see ../README.md). Links and routes get it automatically;
   // plain image paths in the code carry it already.
@@ -9,13 +14,15 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   reactCompiler: true,
-  transpilePackages: ['@edge/tokens', '@edge/core', '@edge/api', '@edge/mocks'],
+  transpilePackages: ['@edge/tokens', '@edge/core', '@edge/api', '@edge/mocks', '@edge/orchestrator'],
   images: {
     // Every photo is self-hosted under /assets (no outside image host), and next/image serves each
     // one at the size the screen needs, as AVIF or WebP. SVG logos are passed through untouched.
     formats: ['image/avif', 'image/webp'],
     qualities: [75, 85],
     minimumCacheTTL: 60 * 60 * 24 * 30,
+    remotePatterns: medusaPhotos.map((u) => new URL('/**', u)),
+    dangerouslyAllowLocalIP: medusaIsLocal,
   },
   redirects: async () => [
     // There is no Home page: EdgeStore opens on the store.

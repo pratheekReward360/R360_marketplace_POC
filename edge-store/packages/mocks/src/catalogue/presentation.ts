@@ -16,6 +16,8 @@ export interface Look {
 /** type; card facts; filter facts */
 const RULES: Record<string, string> = {
   phones: 'compared; Storage, Screen size; Storage, Memory, Screen size, Battery, Network',
+  tablets: 'compared; Storage, Screen size; Storage, Memory, Screen size, Battery, Network',
+  'phone-accessories': 'compared; Capacity, Power; Capacity, Power, Fits, Material, Colour',
   computers: 'compared; Memory, Storage; Processor, Memory, Storage, Screen size, Weight',
   audio: 'compared; Type, Battery life; Type, Connection, Noise cancelling, Battery life, Water resistance',
   wearables: 'compared; Case size, Battery life; Case size, Works with, Battery life, GPS, Water resistance',
@@ -400,6 +402,7 @@ export const TILE_PRODUCTS: Record<string, string> = {
 
 /** "Shop by one fact" on each department page: the title, and the category and label it links to. */
 export const SHOP_BY: Record<string, [lead: string, accent: string, category: string, label: string]> = {
+  mobile: ['Phones ', 'by screen size', 'phones', 'Screen size'],
   electronics: ['Headphones and speakers ', 'by type', 'audio', 'Type'],
   'home-kitchen': ['Cookware ', 'by material', 'cookware', 'Material'],
   fashion: ['Watches ', 'by movement', 'watches', 'Movement'],

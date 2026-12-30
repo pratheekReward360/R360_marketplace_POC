@@ -28,6 +28,7 @@ Each folder is a complete app with its own packages. The landing page runs on po
 - The new options on the landing page: `landing/lib/pocPlatforms.ts`
 - The "Redirecting to ..." screen: `landing/hooks/usePlatformRedirection.tsx`
 - Each page opened is printed as `[visit]` in the terminal, which shows whether a click arrived
+- EdgeStore's products come through an orchestration layer that can read from Medusa: `edge-store/docs/ORCHESTRATION.md`
 - Each marketplace keeps its own demo data in the browser, so using one does not change the other.
 
 ## Demo content and the real back end

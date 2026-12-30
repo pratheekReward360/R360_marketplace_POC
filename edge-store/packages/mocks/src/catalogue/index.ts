@@ -1,4 +1,3 @@
-import { ApiError, store, type AnyEndpoint } from '@edge/api';
 import { PRODUCTS, type Def } from '../domains/store-catalogue';
 import { createTables, finish, load, openFile, type Item } from './db';
 import { home, WEEKLY } from './home';
@@ -10,8 +9,8 @@ import { stockedItems } from './stocked';
 import type { Node } from './taxonomy';
 
 /**
- * The store's product back end. Runs on the server only: the browser asks for one page at a time over /api/store/...
- * and never holds the product list.
+ * The store's product index and the demo range that fills it. Runs on the server only. What is asked of it, and where
+ * the products come from, is decided in @edge/orchestrator.
  */
 
 const toItem = (d: Def, leaf: Node): Item => {
@@ -47,51 +46,24 @@ export function demoItems(): Item[] {
     .map((x) => x.item);
 }
 
-let open: Store | null = null;
-export function catalogue(): Store {
-  if (open) return open;
+/** Products in featured order, ready to be asked anything the store asks. */
+export function buildStore(items: Iterable<Item>, fullShelf?: number): Store {
+  const db = openFile(':memory:');
+  createTables(db);
+  load(db, items);
+  finish(db);
+  return new Store(db, fullShelf);
+}
+
+export function demoStore(): Store {
   // The scale test points this at a file of generated products kept outside the repo. Never set for the demo.
   const file = process.env.STORE_SCALE_TEST_DB;
-  const db = openFile(file || ':memory:');
-  if (!file) {
-    createTables(db);
-    load(db, demoItems());
-    finish(db);
-  }
-  open = new Store(db);
-  return open;
+  return file ? new Store(openFile(file)) : buildStore(demoItems());
 }
 
-type Args = { params: Record<string, string>; query: any };
-const ROUTES: [AnyEndpoint, (s: Store, a: Args) => unknown][] = [
-  [store.getHome, (s) => home(s)],
-  [store.getMenu, (s) => s.menu()],
-  [store.getCategory, (s, { params }) => s.category(params.id!)],
-  [store.getDepartment, (s, { params }) => s.department(params.id!)],
-  [store.listBrands, (s, { query }) => s.brandList(query)],
-  [store.suggest, (s, { query }) => s.suggest(query.q)],
-  [store.listProducts, (s, { query }) => s.list(query)],
-  [store.getProducts, (s, { query }) => s.products(query.ids.split(',').filter(Boolean).slice(0, 50))],
-  [store.similarProducts, (s, { params }) => s.similar(params.id!)],
-  [store.getProduct, (s, { params }) => s.product(params.id!)],
-];
-
-const matchers = ROUTES.map(([endpoint, run]) => ({ endpoint, run, path: new RegExp(`^${endpoint.path.replace(/\{(\w+)\}/g, '(?<$1>[^/]+)')}$`) }));
-
-/** Answers a GET under /store. `path` starts with "/store/". */
-export function answer(path: string, search: URLSearchParams): { status: number; body: unknown } {
-  try {
-    for (const { endpoint, run, path: re } of matchers) {
-      const m = re.exec(path);
-      if (!m) continue;
-      const params = Object.fromEntries(Object.entries(m.groups ?? {}).map(([k, v]) => [k, decodeURIComponent(v!)]));
-      const query = endpoint.query?.safeParse(Object.fromEntries(search));
-      if (query && !query.success) throw new ApiError(422, 'invalid_request', 'Some filters were not understood.', query.error.issues);
-      return { status: 200, body: run(catalogue(), { params, query: query?.data }) };
-    }
-    throw new ApiError(404, 'not_found', 'There is nothing at this address.');
-  } catch (e) {
-    if (e instanceof ApiError) return { status: e.status, body: { error: { code: e.code, message: e.message, details: e.details } } };
-    throw e;
-  }
-}
+export { home, Store };
+export type { Card, Full, Item, Node };
+export { AFTER, FEATURED } from './placement';
+export { factLine, keyFacts, lookOf } from './presentation';
+export { termsOf } from './stocked';
+export { TAXONOMY } from './taxonomy';

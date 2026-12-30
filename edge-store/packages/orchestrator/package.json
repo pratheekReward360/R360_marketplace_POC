@@ -1,0 +1,5 @@
+{ "name": "@edge/orchestrator", "version": "0.1.0", "private": true, "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc -p . --noEmit", "test": "tsx --test test/*.test.ts", "medusa:check": "tsx scripts/medusa-check.ts" },
+  "dependencies": { "@edge/api": "workspace:*", "@edge/core": "workspace:*", "@edge/mocks": "workspace:*", "zod": "^4.6.5" },
+  "devDependencies": { "tsx": "^4.23.15" } }
