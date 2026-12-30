@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 import { store, type ApiError } from '@edge/api';
+import { TAXONOMY } from '@edge/mocks/catalogue';
 import { createOrchestrator, readConfig } from '../src';
 import { LiveCatalogue } from '../src/catalogue/live';
 import { UpstreamError } from '../src/errors';
@@ -20,6 +21,12 @@ describe('gateway', () => {
     assert.equal(res.headers.get('cache-control'), 'private, max-age=60');
     store.listProducts.response.parse(body);
     assert.equal(body.items.length, 3);
+  });
+  test('opens every department, category and sub-category', async () => {
+    for (const { id, level } of TAXONOMY.all) {
+      if (level === 1) assert.equal((await get(`/store/departments/${id}`)).res.status, 200, id);
+      assert.equal((await get(`/store/products?category=${id}&limit=1`)).res.status, 200, id);
+    }
   });
   test('refuses what the contract does not allow', async () => {
     assert.equal((await get('/store/products?limit=9999')).res.status, 422);

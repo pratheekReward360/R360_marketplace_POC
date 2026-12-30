@@ -18,8 +18,8 @@ import { nbName } from './text';
 
 export type NavLink = { id: string; name: string; href: string };
 const MENU_FRESH = 5 * 60_000;
-/** Departments in the bar: 6 on a small laptop, all eight from 1280px. */
-const WIDER = ['', '', '', '', '', '', 'max-xl:hidden', 'max-xl:hidden'];
+/** Departments in the bar: 7 on a small laptop, all nine from 1280px. */
+const WIDER = ['', '', '', '', '', '', '', 'max-xl:hidden', 'max-xl:hidden'];
 /** Beside the departments on a large screen; always at the foot of the menu. */
 const MORE = [
   { href: '/store/c/all?collection=deals', name: 'Offers', Icon: Tag },

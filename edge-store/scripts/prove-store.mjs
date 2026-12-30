@@ -53,7 +53,7 @@ const link = (href, count, where) => href.startsWith('/store/c/') && links.set(h
 const menu = await ok('/store/menu');
 const tree = readFileSync(join(src, 'catalogue/taxonomy.ts'), 'utf8');
 const all = [...tree.matchAll(/^\s*\['([\w-]+)', '[^']+', '[^']*', '\w+', \[/gm)].map((m) => m[1]);
-if (all.length !== 8) fault('script', `read ${all.length} departments from the tree, not 8`);
+if (all.length !== 9) fault('script', `read ${all.length} departments from the tree, not 9`);
 for (const id of all) if (!menu.departments.some((d) => d.id === id)) fault('departments not stocked', id);
 let categories = 0;
 let leaves = 0;
@@ -83,7 +83,7 @@ for (const d of menu.departments) {
 }
 const [, block] = tree.split('const DEPARTMENTS');
 const slug = (s) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const every = [...block.matchAll(/^\s+\['([\w-]+)', '[^']+', '([^']*)'\],$/gm)].flatMap(([, id, subs]) => [id, ...subs.split('|').map((s) => `${id}-${slug(s)}`)]);
+const every = [...block.matchAll(/^\s+\['([\w-]+)', '[^']+', '([^']*)'(?:, '([\w-]+)')?\],$/gm)].flatMap(([, id, subs, startsWith = id]) => [id, ...subs.split('|').map((s) => `${startsWith}-${slug(s)}`)]);
 // An address of a place that is not stocked opens the nearest one above it that is.
 await each(every, async (id) => {
   const r = await get(`/store/products?category=${id}&limit=1`);

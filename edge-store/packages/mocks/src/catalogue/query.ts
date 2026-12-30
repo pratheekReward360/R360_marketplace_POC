@@ -198,8 +198,9 @@ export class Store {
   count(n: Node) {
     return this.places.get(n.k)?.n ?? 0;
   }
-  /** Full enough to be a place of its own. */
+  /** Full enough to be a place of its own. A sub-category that says its category's name again is not: "Tablets" opens "Tablets". */
   shown(n: Node): boolean {
+    if (n.level === 3 && n.name === n.parent!.name) return false;
     return n.level === 1 ? n.children.some((c) => this.shown(c)) : this.count(n) >= this.fullShelf;
   }
   /** The place itself, or the nearest one above it that is shown. */
@@ -291,9 +292,12 @@ export class Store {
       };
       const tones = ['burgundy', 'lavender', 'blush'] as const;
       // Banners lead to one kind of thing (sofas, drills); the aisles below lead to whole categories. So no title is said twice.
-      const kinds = kids.flatMap((c) => this.inside(c).filter((s) => s.name !== c.name).slice(0, 2));
-      const spread = [...kinds.filter((s, i) => kinds.findIndex((x) => x.parent === s.parent) === i), ...kinds.filter((s, i) => kinds.findIndex((x) => x.parent === s.parent) !== i)];
-      const banners = [...spread, ...kids].slice(0, 3).flatMap((c, i) => {
+      // A category that is itself one kind of thing (tablets) stands for itself.
+      const kinds = kids.flatMap((c) => (this.inside(c).length || !c.children.some((s) => s.name === c.name) ? this.inside(c).slice(0, 2) : [c]));
+      const within = (n: Node) => (n.level === 2 ? n : n.parent);
+      const first = (n: Node, i: number) => kinds.findIndex((x) => within(x) === within(n)) === i;
+      const spread = [...kinds.filter(first), ...kinds.filter((n, i) => !first(n, i))];
+      const banners = [...new Set([...spread, ...kids])].slice(0, 3).flatMap((c, i) => {
         const [lead, ...more] = this.onWhite(c, 3, used);
         if (!lead) return [];
         used.add(this.ranksOf([lead.id])[0]!);
@@ -308,7 +312,7 @@ export class Store {
         .slice(0, 2);
       const aisles: store.DepartmentPage['aisles'] = [];
       // The first shelf is about something other than the first banner.
-      const about = spread[0]?.parent;
+      const about = spread[0] && within(spread[0]);
       for (const c of kids.length > 2 && about === kids[0] ? [...kids.slice(1, 2), kids[0]!, ...kids.slice(2)] : kids) {
         if (aisles.length === 4) break;
         const ranks = take(c, 8);
