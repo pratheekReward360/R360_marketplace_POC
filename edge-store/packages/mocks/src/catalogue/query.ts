@@ -231,12 +231,13 @@ export class Store {
   }
   /** The picture that stands for a place: the one chosen for it, else its first product on plain white. */
   private tile(n: Node): Img | undefined {
+    // A department has a photo of its own: public/assets/categories/store, one per department id.
+    if (n.level === 1) return { src: `/EdgeStore/assets/categories/store/${n.id}.webp`, alt: n.name, fit: 'cover' };
     return this.remember(`tile ${n.k}`, () => {
       const chosen = TILE_PRODUCTS[n.id];
       const [card] = chosen ? this.cards(this.ranksOf([chosen])) : [];
       if (card) return card.image;
-      const lead = n.level === 1 ? n.children.find((c) => this.shown(c)) : undefined;
-      const [first] = this.cards(this.best(lead ?? n, 40)).filter((c) => !SCENES.has(c.id));
+      const [first] = this.cards(this.best(n, 40)).filter((c) => !SCENES.has(c.id));
       return first?.image;
     });
   }
