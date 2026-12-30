@@ -1,0 +1,37 @@
+{
+  "breadcrumb": {
+    "home": "होम",
+    "orderConfirmation": "ऑर्डर पुष्टिकरण"
+  },
+  "confirmingPayment": "बैंक के साथ भुगतान की पुष्टि की जा रही है। कृपया इस विंडो को बंद न करें।",
+  "messages": {
+    "paymentConfirmationFailed": "भुगतान पुष्टिकरण विफल",
+    "paymentConfirmationFailedDescription": "आपके भुगतान की पुष्टि करते समय एक त्रुटि हुई।"
+  },
+  "frequentlyPairedTogether": {
+    "title": "अक्सर एक साथ जोड़े जाते हैं",
+    "viewAll": "सभी देखें"
+  },
+  "paymentStatus": {
+    "failure": {
+      "title": "ओह, भुगतान विफल!",
+      "message": "ऐसा लगता है कि आपके भुगतान में कुछ गड़बड़ हुई है। चिंता न करें, आप फिर से कोशिश कर सकते हैं!",
+      "orderId": "ऑर्डर आईडी",
+      "orderHistory": "ऑर्डर इतिहास",
+      "retryPayment": "भुगतान पुनः प्रयास करें"
+    },
+    "success": {
+      "title": "ऑर्डर दिया गया!",
+      "description": "सभी विवरणों के साथ एक पुष्टिकरण ईमेल आपके इनबॉक्स में भेजा गया है",
+      "orderId": "ऑर्डर आईडी:",
+      "pointsRedeemed": "{points} {currency} रिडीम किए गए",
+      "milesRedeemed": "{points} {currency} रिडीम किए गए",
+      "orderHistory": "ऑर्डर इतिहास",
+      "continueShopping": "खरीदारी जारी रखें",
+      "viewFaq": "FAQ देखें",
+      "itemsInOrder": "आपके ऑर्डर में आइटम",
+      "vouchersReady": "आपका वाउचर उपयोग के लिए तैयार है!",
+      "deliveryInDays": "5 दिनों में डिलीवरी"
+    }
+  }
+}

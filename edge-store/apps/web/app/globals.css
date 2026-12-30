@@ -1,0 +1,236 @@
+@import "tailwindcss";
+@import "@edge/tokens/theme.css";
+
+@source "../components";
+@source "../features";
+@source "../app";
+
+/* ---------- Base (layered so utilities like outline-none win) ---------- */
+@layer base {
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* A word longer than the line breaks instead of widening the page. */
+  overflow-wrap: break-word;
+}
+::selection {
+  background: var(--color-blush-strong);
+  color: var(--color-burgundy-ink);
+}
+:focus-visible {
+  outline: 2px solid var(--color-pink);
+  outline-offset: 2px;
+}
+img {
+  -webkit-user-drag: none;
+}
+h1, h2, h3, h4 {
+  text-wrap: balance;
+}
+p, li, dd {
+  text-wrap: pretty;
+}
+}
+/* `--safe-b`: room for the iPhone home bar, never more than a real one (in-app browsers can report far more).
+   `--floor`: where the bottom of the screen really is, for anything pinned there. Normally 0. iPhone in-app browsers
+   can go on reporting a page that is a keyboard shorter than what is on screen (dvh), and fixed bars then float
+   mid-page. When the page is short by more than any browser toolbar (140px), the bars drop by that gap.
+   While someone is typing the keyboard is really there, so nothing moves. */
+:root {
+  --safe-b: min(env(safe-area-inset-bottom, 0px), 34px);
+  --floor: max(100dvh - 100lvh, min(0px, (140px - (100lvh - 100dvh)) * 1000));
+}
+:root:has(textarea:focus, select:focus, [contenteditable='true']:focus, input:not([type='checkbox'], [type='radio'], [type='range']):focus) {
+  --floor: 0px;
+}
+/* Height the phone tab bar occupies — fixed bottom bars on tab pages sit above it: `bottom-[var(--tabbar-h)]` */
+:root {
+  --tabbar-h: calc(86px + var(--safe-b));
+}
+/* Phones: a control reached with the keyboard scrolls clear of the app bar above and the fixed bars below. */
+@media (width < 64rem) {
+  :root {
+    scroll-padding-bottom: calc(112px + var(--safe-b));
+  }
+  :root:not(:has([class*='scroll-mt'])) {
+    scroll-padding-top: 68px;
+  }
+}
+@media (width >= 64rem) {
+  :root {
+    --tabbar-h: 0px;
+  }
+  /* Tells the router the sticky header covers the top 72px, so a new page opens at its very top instead of
+     staying part-scrolled. Pages whose sections set their own scroll margin already allow for the header. */
+  :root:not(:has([class*='scroll-mt'])) {
+    scroll-padding-top: 72px;
+  }
+}
+/* Reward Store ticker and brand wall */
+@keyframes store-marquee {
+  to {
+    transform: translateX(-100%);
+  }
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Phone bottom tab bar leaves room at the end of every page */
+@media (width < 64rem) {
+  .pb-tabbar {
+    padding-bottom: calc(96px + var(--safe-b));
+  }
+}
+
+/* ---------- View transitions (React <ViewTransition>) ---------- */
+::view-transition {
+  pointer-events: none;
+}
+::view-transition-group(*) {
+  animation-duration: 380ms;
+  animation-timing-function: var(--ease-edge);
+}
+::view-transition-group(site-header),
+::view-transition-group(tab-bar) {
+  animation: none;
+  z-index: 100;
+}
+::view-transition-old(site-header),
+::view-transition-old(tab-bar) {
+  display: none;
+}
+::view-transition-new(site-header),
+::view-transition-new(tab-bar) {
+  animation: none;
+}
+
+/* Directional page slides */
+::view-transition-old(.nav-forward) {
+  --slide-offset: -48px;
+  animation: 140ms ease-in both vt-fade reverse, 380ms var(--ease-edge) both vt-slide reverse;
+}
+::view-transition-new(.nav-forward) {
+  --slide-offset: 48px;
+  animation: 220ms ease-out 120ms both vt-fade, 380ms var(--ease-edge) both vt-slide;
+}
+::view-transition-old(.nav-back) {
+  --slide-offset: 48px;
+  animation: 140ms ease-in both vt-fade reverse, 380ms var(--ease-edge) both vt-slide reverse;
+}
+::view-transition-new(.nav-back) {
+  --slide-offset: -48px;
+  animation: 220ms ease-out 120ms both vt-fade, 380ms var(--ease-edge) both vt-slide;
+}
+/* Sheets / full-screen flows rising from the bottom (AHA!, success screens) */
+::view-transition-new(.nav-up) {
+  animation: 420ms var(--ease-emphasized) both vt-rise;
+}
+::view-transition-old(.nav-up) {
+  animation: 200ms ease-in both vt-fade reverse;
+}
+::view-transition-old(.nav-down) {
+  animation: 300ms var(--ease-emphasized) both vt-rise reverse;
+  z-index: 2;
+}
+::view-transition-new(.nav-down) {
+  animation: 200ms ease-out both vt-fade;
+}
+/* Shared element morph */
+::view-transition-group(.morph) {
+  animation-duration: 420ms;
+  animation-timing-function: var(--ease-emphasized);
+}
+::view-transition-image-pair(.morph) {
+  animation-name: vt-via-blur;
+}
+
+@keyframes vt-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes vt-slide {
+  from {
+    translate: var(--slide-offset) 0;
+  }
+  to {
+    translate: 0 0;
+  }
+}
+@keyframes vt-rise {
+  from {
+    translate: 0 40px;
+    opacity: 0;
+  }
+  to {
+    translate: 0 0;
+    opacity: 1;
+  }
+}
+@keyframes vt-via-blur {
+  30% {
+    filter: blur(2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Small reusable effects ---------- */
+/* A touch area of at least 44px around a smaller control; the look does not change. The control itself must be
+   positioned (`relative` or `absolute`) and must not clip (put `truncate` or `line-clamp` on a span inside). */
+@utility tap {
+  &::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max(100%, 44px);
+    height: max(100%, 44px);
+    transform: translate(-50%, -50%);
+  }
+}
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-rise {
+  animation: rise-in 420ms var(--ease-edge) both;
+}

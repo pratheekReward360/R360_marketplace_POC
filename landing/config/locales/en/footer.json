@@ -1,0 +1,33 @@
+{
+  "links": {
+    "aboutUs": "About Us",
+    "dealsStore": "Deals Store",
+    "travelEdge": "Travel EDGE",
+    "faqs": "FAQs",
+    "contactUs": "Contact Us",
+    "privacyPolicy": "Privacy Policy",
+    "termsAndConditions": "Terms & Conditions",
+    "termsOfUse": "Terms of Use"
+  },
+  "travelEdge": {
+    "redirecting": "Redirecting to Travel Edge...",
+    "preparing": "Preparing Travel Edge...",
+    "pleaseWait": "Please wait till we redirect you to Travel Edge.",
+    "unavailable": "Travel Edge is temporarily unavailable. Please try again later.",
+    "errorTitle": "Travel Edge error",
+    "dismiss": "Dismiss",
+    "ariaRedirecting": "Redirecting to Travel Edge",
+    "ariaError": "Travel Edge error"
+  },
+  "copyright": "Copyright © 2025 Axis Bank, India",
+  "poweredBy": "Powered by:",
+  "logos": {
+    "axisBankAlt": "Axis Bank",
+    "edgeRewardsAlt": "Edge Rewards",
+    "openEdgeRewardsAlt": "Open Edge Rewards"
+  },
+  "urls": {
+    "faqs": "",
+    "termsAndConditions": "https://www.axisbank.com/docs/default-source/default-document-library/edge-rewards/terms-and-conditions-for-edge-rewards.pdf"
+  }
+}

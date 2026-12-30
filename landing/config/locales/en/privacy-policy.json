@@ -1,0 +1,9 @@
+{
+  "breadcrumb": {
+    "home": "Home",
+    "privacyPolicy": "Privacy Policy"
+  },
+  "title": "Privacy Policy",
+  "noContent": "No content available.",
+  "loadError": "Failed to load privacy policy content."
+}

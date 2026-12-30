@@ -1,0 +1,21 @@
+{
+  "messages": {
+    "loginFailed": "Login Failed",
+    "loginFailedDescription": "Unable to login. Please try again.",
+    "loginFailedContactSupport": "Login failed. Please contact the customer support."
+  },
+  "promptDialog": {
+    "title": "Please Login to Continue",
+    "description": "You need to login to proceed with this action.",
+    "keepExploring": "Keep Exploring",
+    "proceedToLogin": "Proceed to Login"
+  },
+  "sessionExpired": {
+    "title": "Session expired",
+    "description": "Please login to continue."
+  },
+  "sessionConflict": {
+    "title": "Logged in from another session",
+    "description": "User is already logged in from another session. Please close this browser tab."
+  }
+}

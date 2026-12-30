@@ -1,0 +1,38 @@
+{
+  "breadcrumb": {
+    "home": "होम",
+    "pointsSummary": "पॉइंट्स सारांश"
+  },
+  "pointsSummary": {
+    "currentBalance": "वर्तमान बैलेंस",
+    "pointsWillExpire": "{points} पॉइंट्स {date} को समाप्त होंगे",
+    "willExpireOn": "{amount} {currency} {date} को समाप्त होंगे",
+    "expiresOnSuffix": "{date} को समाप्त होंगे",
+    "lifetimeEarningsTitle": "जीवन भर की कमाई",
+    "pointsSuffix": "पॉइंट्स",
+    "totalEarned": "कुल अर्जित",
+    "pointsExpire": "पॉइंट्स जल्द समाप्त होंगे",
+    "breakdownByCard": "कार्ड के अनुसार विभाजन",
+    "expiresOn": "को समाप्त",
+    "lastEarnDate": "अंतिम अर्जन तिथि",
+    "lastEarnedPoints": "अंतिम अर्जित पॉइंट्स",
+    "pointsUpdatedTill": "पॉइंट्स अपडेट तक"
+  },
+  "recentTransactions": {
+    "title": "लेनदेन",
+    "notAvailable": "उपलब्ध नहीं",
+    "converted": "({currency} परिवर्तित)",
+    "filterAll": "सभी",
+    "filterEarned": "क्रेडिट",
+    "filterRedeemed": "डेबिट",
+    "noResultsForFilter": "इस फ़िल्टर से कोई लेनदेन मेल नहीं खाता",
+    "loadMore": "और लोड करें",
+    "download": "डाउनलोड"
+  },
+  "emptyState": {
+    "imageAlt": "कोई लेनदेन चित्रण नहीं",
+    "title": "अभी तक कोई लेनदेन नहीं",
+    "description": "जब आप अपने कार्ड का उपयोग करके पात्र खर्च करेंगे तो आपके पॉइंट्स यहां दिखाई देंगे।",
+    "exploreStore": "स्टोर देखें"
+  }
+}

@@ -1,0 +1,4 @@
+{ "name": "@edge/mocks", "version": "0.1.0", "private": true, "type": "module",
+  "exports": { ".": "./src/index.ts", "./catalogue": "./src/catalogue/index.ts", "./search": "./src/search.ts" },
+  "scripts": { "typecheck": "tsc -p . --noEmit" },
+  "dependencies": { "@edge/api": "workspace:*", "@edge/core": "workspace:*", "zod": "^4.6.5" } }

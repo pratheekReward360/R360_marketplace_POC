@@ -1,0 +1,39 @@
+{
+  "title": "Frequently Asked Questions",
+  "contactDetailsTitle": "Contact Details",
+  "loadError": "Failed to load FAQ.",
+  "contactDetailsLoadError": "Failed to load contact details.",
+  "items": [
+    {
+      "question": "What Are E-Vouchers?",
+      "answer": "E-vouchers (also known as gift cards or prepaid cards) are digital codes loaded with a specific value, redeemable for products or services at the associated brand. Example: Got a Rs. 1000 Domino's e-voucher? Use it to order your favorite pizzas worth up to Rs. 1000 – online or at a store."
+    },
+    {
+      "question": "Why Choose Axis E-Vouchers?",
+      "answer": "Axis E-Vouchers make gifting and shopping effortless. Enjoy great deals across top brands with exclusive Axis Bank offers. Pay easily using your Axis Bank Credit or Debit Card or Net Banking, and get instant voucher delivery—safe, quick, and rewarding."
+    },
+    {
+      "question": "What Types of E-Vouchers Can I Explore?",
+      "answer": "Find the perfect voucher for every need. Axis E-Vouchers are available across popular categories like Fashion, Home & Decor, Travel, Jewellery, Personal Care, Entertainment, E-commerce, Dining, and Charity — featuring top brands you love."
+    },
+    {
+      "question": "Which Occasions Can I Use Axis E-Vouchers For?",
+      "answer": "Make every celebration special with Axis E-Vouchers. Whether it's Diwali, birthdays, weddings, or anniversaries, choose from top brands and gift something truly useful."
+    },
+    {
+      "question": "How to Buy E-Vouchers on Edge Rewards?",
+      "answerList": [
+        "Log in to Edge Rewards and open the Voucher Store",
+        "Choose your preferred brand",
+        "Select the voucher amount/denomination",
+        "Proceed to checkout",
+        "Pay using points or cash (as available)",
+        "Receive the e-voucher instantly via Email / SMS"
+      ]
+    },
+    {
+      "question": "How Can I Earn Rewards with Axis E-Vouchers?",
+      "answer": "Sign up on Edge Rewards and earn points with your Axis card. Use them across the portal."
+    }
+  ]
+}

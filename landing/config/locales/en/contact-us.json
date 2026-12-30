@@ -1,0 +1,8 @@
+{
+  "breadcrumb": {
+    "home": "Home",
+    "contactUs": "Contact Us"
+  },
+  "noContent": "No content available.",
+  "loadError": "Failed to load contact us content."
+}

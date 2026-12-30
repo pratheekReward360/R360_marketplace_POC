@@ -1,0 +1,18 @@
+{
+  "breadcrumb": {
+    "home": "Home",
+    "wishlist": "Wishlist"
+  },
+  "title": "My Wishlist",
+  "clearWishlist": "Clear Wishlist",
+  "clearedSuccess": "Wishlist cleared",
+  "clearFailed": "Could not clear wishlist. Please try again.",
+  "empty": {
+    "imageAlt": "Empty wishlist illustration",
+    "title": "Your wishlist is feeling a little lonely",
+    "description": "Save products you love and come back to them anytime.",
+    "shopNowButton": "Shop now"
+  },
+  "addToCart": "Add to Cart",
+  "removeFromCart": "Remove from Cart"
+}

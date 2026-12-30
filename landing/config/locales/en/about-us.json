@@ -1,0 +1,114 @@
+{
+  "breadcrumb": {
+    "home": "Home",
+    "aboutUs": "About Us"
+  },
+  "sections": {
+    "about": {
+      "title": "About {brand}",
+      "brand": "EDGE Rewards",
+      "description": "Welcome to {brand}, a program that is crafted to help you earn {points} Points/Miles on your day-to-day banking activities, which you can then spend on over 500 exciting rewards spread across categories.",
+      "points": "EDGE REWARD"
+    },
+    "advantage": {
+      "title": "The {brand} advantage",
+      "cards": {
+        "easyEarn": {
+          "number": "70+",
+          "text": "Easy Earn Options for you"
+        },
+        "waysToReward": {
+          "number": "500+",
+          "text": "Ways in which to reward yourself"
+        },
+        "coolFeatures": {
+          "number": "20+",
+          "text": "Cool new features on our site"
+        }
+      },
+      "earnPoints": {
+        "title": "Earn on the smallest of transactions & reach your rewards faster:",
+        "description": "Earn rewards on: Credit / Debit Card swipes of ₹100 or more. Setting up SI. Booking recurring deposits. And many more.",
+        "linkText": ""
+      },
+      "eligibility": {
+        "title": "You're part of the Edge Rewards Program if you hold an eligible:",
+        "description": "NRI account. Saving account. Credit / Debit card.",
+        "linkText": ""
+      },
+      "redemption": {
+        "title": "Two great ways for you to redeem your points:",
+        "catalogue": {
+          "title": "a. Rewards Catalogue:",
+          "points": [
+            "Over 500 amazing rewards",
+            "Spread across the latest trends in fashion, lifestyle, adventure, travel, homecare, music and more",
+            "Updated daily, so you can visit often and find something that delights you"
+          ]
+        },
+        "partnerDeals": {
+          "title": "b. Partner Deals:",
+          "description": "Pay with {points} Points instead of cash at our partner outlet",
+          "points": "EDGE REWARD"
+        }
+      }
+    },
+    "howItWorks": {
+      "title": "How it works",
+      "subtitle": "3 easy steps to make {brand} work for you:",
+      "steps": [
+        {
+          "label": "Earn points",
+          "description": "on your banking transactions"
+        },
+        {
+          "label": "Track points",
+          "description": "and check your points earning history"
+        },
+        {
+          "label": "Redeem rewards",
+          "description": "across categories"
+        }
+      ],
+      "features": {
+        "title": "Enjoy features that add to your rewards experience:",
+        "items": [
+          {
+            "title": "My Wishlist:",
+            "description": "Add your favourite reward(s) in the Wishlist and redeem later"
+          },
+          {
+            "title": "Earn Faster:",
+            "description": "Customised recommendations, so you can earn points easily"
+          },
+          {
+            "title": "Points Plus Pay:",
+            "description": "Short of points for a reward you love? Pay the balance amount by Credit / Debit card online"
+          }
+        ]
+      }
+    },
+    "awards": {
+      "title": "Your {brand} program is an award-winning program",
+      "description": "The {brand} program has been awarded as the Best Rewards Program in its category in 2018, for the 4th consecutive time. The program has also won:",
+      "items": [
+        "Champion of Champions – Loyalty Program of the Year 2018.",
+        "Best Loyalty Program in the Financial Sector: Banking",
+        "Best Engagement and Loyalty Campaign by Kamikaze for the year 2020."
+      ]
+    },
+    "testimonials": {
+      "title": "What people have said about {brand}",
+      "items": [
+        {
+          "text": "\"I have been banking with Axis Bank for more than 6 years now. I have seen the new and interesting things they have been doing for their customers through their loyalty program. From Plus Points, they moved to {brand}, and I felt their catalog was really good. Now they have upgraded their site and I can see they have even more things available for me. I especially like their recharge and booking section – having rewards like movie tickets and merchandise is very useful, and it comes to me over email. It is really modern, because I do not have to wait 2-3 days for things to get delivered.\"",
+          "author": "– Meera Rajendran, Mumbai"
+        },
+        {
+          "text": "\"I recently explored the {brand} loyalty program and was very impressed by it. Their catalog is very exciting and I keep looking forward to earning more points. I recently redeemed my points for an item from the catalog, and it was delivered to me on time with top-notch quality as well. Keep up the good work Axis Bank.\"",
+          "author": "– Yamini Vijayan, Bangalore"
+        }
+      ]
+    }
+  }
+}

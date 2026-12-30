@@ -1,0 +1,847 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "remixicon/fonts/remixicon.css";
+
+html {
+  scrollbar-gutter: stable;
+}
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-sans:
+    "Lato", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+  --font-playfair: "Playfair Display", serif;
+  --font-lato: "Lato", sans-serif;
+  --font-bungee-inline: "Bungee_inline", sans-serif;
+}
+
+.font-bungee-inline {
+  font-family: var(--font-bungee-inline) !important;
+}
+
+.font-lato {
+  font-family: var(--font-lato) !important;
+}
+
+/* Add this to your global CSS or tailwind config if using @apply */
+/* .clip-banner {
+  clip-path: path("M0 0 H300 V50 C300 65, 290 80, 270 80 H0 Z");
+} */
+
+.w-container-responsive {
+  margin-left: auto;
+  margin-right: auto;
+  width: calc(100vw - 40px);
+  /* 20px left + 20px right on mobile */
+}
+
+@media (min-width: 640px) {
+  .w-container-responsive {
+    width: calc(100vw - 106px);
+    /* 53px left + 53px right */
+  }
+}
+
+@media (min-width: 768px) {
+  .w-container-responsive {
+    width: calc(100vw - 128px);
+    /* 64px left + 64px right */
+  }
+}
+
+@media (min-width: 1024px) {
+  .w-container-responsive {
+    width: calc(100vw - 170px);
+    /* 85px left + 85px right */
+  }
+}
+
+@media (min-width: 1280px) {
+  .w-container-responsive {
+    width: calc(100vw - 214px);
+    /* 107px left + 107px right */
+  }
+}
+
+@media (min-width: 1440px) {
+  .w-container-responsive {
+    width: calc(100vw - 240px);
+    /* 120px left + 120px right */
+  }
+}
+
+@media (min-width: 1536px) {
+  .w-container-responsive {
+    width: calc(100vw - 256px);
+    /* 128px left + 128px right */
+  }
+}
+
+.header {
+  height: 80px;
+  display: flex;
+  box-shadow: inset 0 12px 0 0 #a11450;
+  background-color: #a11450;
+}
+
+:root {
+  --breakpoint-mobile: 30rem;
+  --breakpoint-tablet: 40rem;
+  --breakpoint-laptop: 64rem;
+  --breakpoint-desktop: 80rem;
+}
+
+@theme {
+  --color-primary: #a11450;
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  width: 30px;
+  background-color: #a11450;
+  color: #fff;
+  padding: 0px 8px;
+}
+
+@media (min-width: 768px) {
+  .logo-container {
+    width: 120px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .logo-container {
+    width: 200px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .logo-container {
+    width: 232px;
+  }
+}
+
+/* .logo {
+  vertical-align: middle;
+  /* background-image: url('/axis_header.svg'); */
+/* } */
+
+body {
+  font-family: var(--font-lato), "Lato", sans-serif;
+  @apply bg-white text-black;
+}
+
+/* Force scrollbar track to always be visible to prevent layout shifts
+   when toggling scrolling (e.g. on dropdown/modal open). */
+html {
+  color-scheme: light !important;
+  overflow-y: scroll;
+}
+
+body[data-scroll-locked] {
+  margin-right: 0 !important;
+  padding-right: 0 !important;
+}
+
+html.dark {
+  color-scheme: light !important;
+}
+
+html[data-theme="dark"] {
+  color-scheme: light !important;
+}
+
+@media (max-width: 767px) {
+  .faq-contact-details h1 {
+    padding-top: 24px !important;
+    padding-left: 24px !important;
+  }
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.overflow-x-auto::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.overflow-x-auto {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+button {
+  @apply hover:cursor-pointer disabled:cursor-auto;
+}
+
+@keyframes hourglass-spin {
+  0% {
+    transform: rotate(-12deg);
+  }
+
+  50% {
+    transform: rotate(12deg);
+  }
+
+  100% {
+    transform: rotate(-12deg);
+  }
+}
+
+.hourglass-spin {
+  animation: hourglass-spin 1.4s ease-in-out infinite;
+  transform-origin: 50% 50%;
+}
+
+/* Redirect modal – work in progress / “on the way” float */
+@keyframes redirect-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.redirect-float {
+  animation: redirect-float 2s ease-in-out infinite;
+}
+
+/* Countdown button fill animation */
+.countdown-button {
+  position: relative;
+  overflow: hidden;
+  background-color: #a11450;
+}
+
+.countdown-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #ff006e 0%, #a11450 100%);
+  transform-origin: left center;
+  transform: scaleX(0);
+  z-index: 0;
+}
+
+.countdown-button--animating::before {
+  animation: countdown-button-fill 5s linear forwards;
+}
+
+@keyframes countdown-button-fill {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes fade {
+  0% {
+    opacity: 0.3;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+/* app/globals.css (or pages/_app.css) */
+
+/* required react-inner-image-zoom styles */
+/* @import "react-inner-image-zoom/lib/InnerImageZoom/styles.css"; */
+
+/* optional: your Tailwind base, components, utilities (if using Tailwind) */
+/* @tailwind base;
+   @tailwind components;
+   @tailwind utilities; */
+
+/* small override in case the library classes were overridden by your CSS / purge */
+.inner-image-zoom__zoomed-image,
+.react-inner-image-zoom__zoomed-image,
+.InnerImageZoom__zoomed-image {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  z-index: 60 !important;
+  pointer-events: none !important;
+}
+
+/* you can also scope the zoom container to keep stacking context stable */
+.inner-image-zoom__wrapper,
+.react-inner-image-zoom__wrapper {
+  position: relative !important;
+  display: block;
+}
+
+.page-main-container {
+  @apply w-full mx-auto max-w-7xl md:px-8 lg:px-12 xl:px-0 md:pt-6 pb-4 md:pb-8;
+}
+
+@media (min-width: 1280px) {
+  .page-main-container {
+    max-width: min(80rem, calc(100% - 40px)) !important;
+  }
+}
+
+.page-main-container--full {
+  max-width: 100% !important;
+}
+
+.swiper {
+  padding-bottom: 20px;
+}
+
+/* Responsive styles for DealsOfTheDay component */
+@media screen and (max-width: 1280px) and (min-width: 768px) {
+  /* Adjust padding for medium screens */
+  .deals-of-day-wrapper {
+    padding-bottom: 16px !important;
+  }
+}
+
+/* PDP product title – Figma typography tokens */
+/* Mobile: $sz-typo-heading-bold-small */
+.pdp-product-title {
+  overflow: hidden;
+  color: var(--sz-colour-typography-primary, #282828);
+  font-feature-settings:
+    "liga" off,
+    "clig" off;
+  text-overflow: ellipsis;
+  font-family: Lato, sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 0.16px;
+}
+
+/* Desktop (md+): $sz-typo-heading-bold-extralarge */
+@media (min-width: 768px) {
+  .pdp-product-title {
+    font-size: 32px;
+    line-height: 42px;
+    letter-spacing: normal;
+  }
+}
+
+/* ===== Status Modal Styles ===== */
+
+/* Overlay */
+.status-modal__overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(2px);
+  animation: status-modal-overlay-in 0.2s ease-out;
+}
+
+.status-modal__overlay--desktop {
+  align-items: center;
+  justify-content: center;
+}
+
+.status-modal__overlay--mobile {
+  align-items: flex-end;
+  justify-content: center;
+}
+
+/* Desktop Dialog */
+.status-modal__dialog {
+  position: relative;
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px 28px;
+  min-width: 320px;
+  max-width: 460px;
+  width: 90%;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.15),
+    0 8px 24px rgba(0, 0, 0, 0.1);
+  animation: status-modal-dialog-in 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Mobile Bottom Sheet */
+.status-modal__sheet {
+  background: #fff;
+  border-radius: 20px 20px 0 0;
+  padding: 24px 20px 32px;
+  width: 100%;
+  max-width: 100%;
+  box-shadow: 0 -8px 32px rgba(0, 0, 0, 0.12);
+  animation: status-modal-sheet-in 0.35s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+/* Close button - Desktop */
+.status-modal__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid #e5e5e5;
+  background: #f9f9f9;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  z-index: 10;
+}
+.status-modal__close:hover {
+  background: #eeeeee;
+  color: #333;
+  border-color: #ccc;
+}
+
+/* Floating close button - Mobile */
+.status-modal__close-floating {
+  position: fixed;
+  bottom: calc(100% - 100vh + 100%);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(60, 60, 60, 0.85);
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+  transition: background 0.15s ease;
+}
+.status-modal__close-floating:hover {
+  background: rgba(40, 40, 40, 0.95);
+}
+
+/* Position the close button above the bottom sheet */
+.status-modal__overlay--mobile .status-modal__close-floating {
+  position: absolute;
+  bottom: auto;
+  top: auto;
+  align-self: center;
+  margin-bottom: 12px;
+}
+
+/* Body layout */
+.status-modal__body {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-right: 20px;
+}
+
+/* Voucher confirmation: status header + product row */
+.status-modal__header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 20px;
+  margin-bottom: 16px;
+}
+
+.status-modal__product-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding-right: 20px;
+}
+
+/* Image container */
+.status-modal__image-container {
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.status-modal__image-container--bordered {
+  width: 64px;
+  height: 64px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.status-modal__product-image {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.status-modal__general-image {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Text section */
+.status-modal__text-section {
+  flex: 1;
+  min-width: 0;
+}
+
+.status-modal__message-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-modal__icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.status-modal__message {
+  font-family: var(--font-lato), "Lato", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.1px;
+}
+
+.status-modal__description {
+  margin-top: 4px;
+  font-family: var(--font-lato), "Lato", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #666;
+}
+
+.status-modal__product-title {
+  margin: 0;
+  font-family: var(--font-lato), "Lato", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #2d2d2d;
+}
+
+/* Shared Online / In-Store redeem pills */
+.redeem-type-pills {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.redeem-type-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 26px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: var(--font-lato), "Lato", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+.redeem-type-pill--in-store {
+  background: #e3f5f8;
+  color: #165964;
+}
+
+.redeem-type-pill--online {
+  background: #eff9eb;
+  color: #278829;
+}
+
+/* Keep previous status-modal pill classnames as aliases */
+.status-modal__pills {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.status-modal__pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 26px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: var(--font-lato), "Lato", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+.status-modal__pill--in-store {
+  background: #e3f5f8;
+  color: #165964;
+}
+
+.status-modal__pill--online {
+  background: #eff9eb;
+  color: #278829;
+}
+
+/* Buttons */
+.status-modal__buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.status-modal__button {
+  flex: 1;
+  height: 44px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.status-modal__button--primary {
+  background-color: #a11450 !important;
+  border-color: #a11450 !important;
+  color: white !important;
+}
+.status-modal__button--primary:hover {
+  background-color: #8a1145 !important;
+}
+
+.status-modal__button--outline {
+  background-color: #fff !important;
+  border: 1.5px solid #d4d4d4 !important;
+  color: #333 !important;
+}
+.status-modal__button--outline:hover {
+  background-color: #f5f5f5 !important;
+  border-color: #bbb !important;
+}
+
+/* Animations */
+@keyframes status-modal-overlay-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes status-modal-dialog-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes status-modal-sheet-in {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* ===== Status Toast (top-right below header) ===== */
+
+.status-toast__container {
+  position: fixed;
+  top: calc(var(--app-header-height, 72px) + 12px);
+  right: 16px;
+  z-index: 9999;
+  display: flex;
+  justify-content: flex-end;
+  pointer-events: none;
+  max-width: min(420px, calc(100vw - 32px));
+  animation: status-toast-in 0.25s ease-out;
+}
+
+.status-toast__card {
+  position: relative;
+  pointer-events: auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 14px 40px 14px 16px;
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.12),
+    0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 1px solid #eee;
+  width: 100%;
+}
+
+.status-toast__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: #888;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.status-toast__close:hover {
+  color: #333;
+}
+
+.status-toast__card .status-modal__body {
+  padding-right: 0;
+  gap: 12px;
+}
+
+.status-toast__card .status-modal__header {
+  padding-right: 0;
+  margin-bottom: 12px;
+}
+
+.status-toast__card .status-modal__product-row {
+  padding-right: 0;
+}
+
+.status-toast__card .status-modal__image-container {
+  width: 48px;
+  height: 48px;
+}
+
+.status-toast__card .status-modal__image-container--bordered {
+  width: 48px;
+  height: 48px;
+}
+
+.status-toast__card .status-modal__product-image {
+  width: 44px;
+  height: 44px;
+}
+
+.status-toast__card .status-modal__general-image {
+  width: 40px;
+  height: 40px;
+}
+
+.status-toast__card .status-modal__message {
+  font-size: 14px;
+}
+
+.status-toast__card .status-modal__description {
+  font-size: 12px;
+}
+
+.status-toast__card .status-modal__product-title {
+  font-size: 13px;
+}
+
+@keyframes status-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 767px) {
+  .status-toast__container {
+    top: calc(var(--app-header-height, 56px) + 8px);
+    right: 12px;
+    left: 12px;
+    max-width: none;
+  }
+}
+
+/* Mobile-specific adjustments */
+@media (max-width: 767px) {
+  .status-modal__body {
+    padding-right: 0;
+  }
+
+  .status-modal__message {
+    font-size: 14px;
+  }
+
+  .status-modal__buttons {
+    gap: 10px;
+    margin-top: 16px;
+    padding-top: 14px;
+  }
+
+  .status-modal__button {
+    height: 48px;
+    font-size: 15px;
+  }
+}
+
+.contact-us-content [style*="color: blue"],
+.contact-us-content [style*="color:blue"],
+.contact-us-content [style*="color: #0000ff"],
+.contact-us-content [style*="color:#0000ff"] {
+  color: #a11450 !important;
+}
+
+.privacy-policy-content :is(h1, h2, h3),
+.about-us-content :is(h1, h2, h3) {
+  text-wrap: pretty;
+}
+
+.privacy-policy-content h1,
+.about-us-content h1 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}

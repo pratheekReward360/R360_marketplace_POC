@@ -1,0 +1,57 @@
+/* Responsive styles for CategoryGrid component */
+@media screen and (max-width: 1280px) and (min-width: 768px) {
+  /* Reduce spacing between grid items */
+  .category-grid-responsive .grid.gap-3.md\:gap-4,
+  .category-grid-responsive .grid.gap-4 {
+    row-gap: 0.75rem !important;
+  }
+
+  /* Adjust image heights for better proportions */
+  .category-grid-responsive .h-24.lg\:h-28,
+  .category-grid-responsive h-24.lg\:h-28 {
+    height: 5rem !important; /* 80px */
+  }
+
+  /* Reduce padding on cards */
+  .category-grid-responsive .py-3.lg\:py-4 {
+    padding-top: 0.625rem !important;
+    padding-bottom: 0.625rem !important;
+  }
+
+  /* Target the first and second row cards */
+  .category-grid-responsive .grid.grid-cols-2.gap-4 .cursor-pointer {
+    height: 5.5rem !important; /* Reduce from 7rem (h-28) */
+  }
+
+  /* Target the third and fourth row cards */
+  .category-grid-responsive .grid.grid-cols-3.gap-4 .cursor-pointer {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+  }
+
+  /* Make text smaller */
+  .category-grid-responsive .text-lg,
+  .category-grid-responsive .text-base {
+    font-size: 0.875rem !important; /* 14px */
+    line-height: 1.25rem !important;
+  }
+
+  /* Reduce padding in card content */
+  .category-grid-responsive .p-5,
+  .category-grid-responsive .p-6,
+  .category-grid-responsive .p-4 {
+    padding: 0.75rem !important;
+  }
+
+  /* Make all images smaller */
+  .category-grid-responsive img {
+    transform: scale(0.9);
+    max-height: 5rem;
+  }
+
+  /* Reduce the overall container spacing */
+  .category-grid-responsive .space-y-5.lg\:space-y-7 {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+}

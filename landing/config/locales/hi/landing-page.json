@@ -1,0 +1,89 @@
+{
+  "trendingProducts": {
+    "fallbackTitle": "आपके पॉइंट्स के आधार पर",
+    "fallbackCta": "एक्सप्लोर करें"
+  },
+  "featuredVouchers": {
+    "fallbackTitle": "आपके लिए क्यूरेटेड",
+    "fallbackCta": "एक्सप्लोर करें",
+    "onwards": "से आगे",
+    "imageUnavailable": "छवि उपलब्ध नहीं",
+    "defaultTerms": "इन-स्टोर • ऑनलाइन"
+  },
+  "exclusiveDeals": {
+    "title": "विशेष डील्स",
+    "exploreButton": "एक्सप्लोर करें",
+    "tabs": {
+      "redeem": "रिडीम करें",
+      "earn": "कमाएं"
+    },
+    "descriptions": {
+      "redeem": "शीर्ष ब्रांड स्टोर पर अपने पॉइंट्स रिडीम करें।",
+      "earn": "इन पार्टनर स्टोर पर खरीदारी करते समय पॉइंट्स कमाएं।"
+    }
+  },
+  "pointsCategoryTriard": {
+    "banner": {
+      "alt": "पॉइंट्स बैकग्राउंड",
+      "mobileAlt": "मोबाइल पॉइंट्स बैकग्राउंड"
+    },
+    "preLogin": {
+      "title": "हर रिवॉर्ड के साथ और अधिक अनुभव करें",
+      "titleMobile": "हर रिवॉर्ड के साथ <br /> और अधिक अनुभव करें",
+      "loginButton": "लॉग इन या साइनअप करें"
+    },
+    "postLogin": {
+      "points": "पॉइंट्स",
+      "miles": "माइल्स",
+      "viewSummary": "सारांश देखें"
+    },
+    "promo": {
+      "creditCard": "<b>₹200</b> क्रेडिट कार्ड खर्च पर <b>10 पॉइंट्स</b> तक",
+      "debitCard": "<b>₹200</b> डेबिट कार्ड खर्च पर <b>10 पॉइंट्स</b> तक"
+    },
+    "categories": {
+      "store": {
+        "label": "स्टोर",
+        "icon": "/assets/CategoryPercentage.webp"
+      },
+      "vouchers": {
+        "label": "वाउचर",
+        "icon": "/assets/CategoryVouchers.webp"
+      },
+      "deals": {
+        "label": "पार्टनर डील्स",
+        "icon": "/assets/CategoryCart.webp"
+      },
+      "travel": {
+        "label": "ट्रैवल एज",
+        "icon": "/assets/Categorysuitcase.webp"
+      }
+    }
+  },
+  "swipeToRedeem": {
+    "text": "रिडीम करने के लिए स्वाइप करें"
+  },
+  "edgeRewardLanding": {
+    "debitCard": "डेबिट कार्ड",
+    "creditCard": "क्रेडिट कार्ड",
+    "earnUpTo": "कमाएं तक",
+    "forEverySpent": "{cardType} कार्ड पर खर्च किए गए प्रत्येक रु. 200 के लिए"
+  },
+  "circularCarousel": {
+    "defaultTitle": "सप्ताह की डील्स"
+  },
+  "similarProducts": {
+    "title": "समान उत्पाद",
+    "viewAll": "सभी देखें"
+  },
+  "viewAllCategory": {
+    "title": "सभी श्रेणियां",
+    "searchPlaceholder": "श्रेणियां खोजें...",
+    "noCategoriesAvailable": "कोई श्रेणी उपलब्ध नहीं है",
+    "noCategoriesFound": "\"{query}\" से मेल खाने वाली कोई श्रेणी नहीं मिली",
+    "showingCategories": "{count} {plural} दिखा रहे हैं",
+    "category": "श्रेणी",
+    "categories": "श्रेणियां",
+    "matching": "\"{query}\" से मेल खा रहे हैं"
+  }
+}

@@ -1,0 +1,145 @@
+name: Edge Reward NextJS Build
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: "Select Environment"
+        required: true
+        default: "uat"
+        type: choice
+        options:
+          - uat
+          - prod
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  build-and-upload:
+    runs-on: ubuntu-latest
+
+    environment: Axis
+
+    env:
+      AWS_REGION: ${{ vars.AWS_REGION }}
+      AWS_ROLE_ARN: ${{ vars.AWS_ROLE_ARN }}
+      S3_BUCKET: ${{ vars.S3_BUCKET }}
+
+    steps:
+
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.20.0
+
+      - name: Create Environment File
+        run: |
+          echo "Selected Environment: ${{ github.event.inputs.environment }}"
+
+          if [ "${{ github.event.inputs.environment }}" = "uat" ]; then
+            echo "${{ vars.UAT_PUBLIC_ENV }}" > .env
+
+          elif [ "${{ github.event.inputs.environment }}" = "prod" ]; then
+            echo "${{ vars.PROD_PUBLIC_ENV }}" > .env
+
+          else
+            echo "Invalid environment selected"
+            exit 1
+          fi
+
+      - name: Install Dependencies
+        run: npm install -f
+
+      - name: Build Next.js Application
+        run: npx next build
+
+      - name: Copy Static Files
+        run: |
+          cp -r .next/static .next/standalone/.next/static
+          cp -r public .next/standalone/public
+
+      - name: Install zip package
+        run: sudo apt-get update && sudo apt-get install -y zip
+
+      - name: Generate ZIP Name
+        run: |
+          DATE=$(date +"%Y%m%d")
+
+          FINAL_ZIP_NAME="${DATE}_Edge_Reward_Nextjs_${{ github.event.inputs.environment }}_${GITHUB_REF_NAME}_${GITHUB_RUN_NUMBER}.zip"
+
+          echo "FINAL_ZIP_NAME=${FINAL_ZIP_NAME}" >> $GITHUB_ENV
+
+          echo "Generated ZIP Name: ${FINAL_ZIP_NAME}"
+
+      - name: Create ZIP Artifact
+        run: |
+          cd .next/standalone
+          zip -r ../../${FINAL_ZIP_NAME} .
+
+      - name: Configure AWS Credentials using OIDC
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ env.AWS_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Copy Existing ZIP to Backup
+        run: |
+          EXISTING_FILES=$(aws s3 ls s3://${S3_BUCKET}/Edge_Reward_Nextjs/latest/ \
+            | awk '{print $4}' \
+            | grep '.zip$' || true)
+
+          if [ ! -z "$EXISTING_FILES" ]; then
+
+            for FILE in $EXISTING_FILES
+            do
+              echo "Copying $FILE to backup..."
+
+              aws s3 cp \
+                s3://${S3_BUCKET}/Edge_Reward_Nextjs/latest/${FILE} \
+                s3://${S3_BUCKET}/Edge_Reward_Nextjs/backup/${FILE}
+            done
+
+          else
+            echo "No existing ZIP found in latest/"
+          fi
+
+      - name: Upload Latest ZIP
+        run: |
+          aws s3 cp ${FINAL_ZIP_NAME} \
+          s3://${S3_BUCKET}/Edge_Reward_Nextjs/latest/${FINAL_ZIP_NAME}
+
+      - name: Retain Only Last 20 Backup ZIPs
+        run: |
+          BACKUP_COUNT=$(aws s3 ls s3://${S3_BUCKET}/Edge_Reward_Nextjs/backup/ \
+            | wc -l)
+
+          echo "Backup Count: ${BACKUP_COUNT}"
+
+          if [ "$BACKUP_COUNT" -gt 20 ]; then
+
+            FILES_TO_DELETE=$(aws s3 ls s3://${S3_BUCKET}/Edge_Reward_Nextjs/backup/ \
+              | sort \
+              | head -n -20 \
+              | awk '{print $4}')
+
+            for FILE in $FILES_TO_DELETE
+            do
+              echo "Deleting old backup file: ${FILE}"
+
+              aws s3 rm \
+                s3://${S3_BUCKET}/Edge_Reward_Nextjs/backup/${FILE}
+            done
+
+          else
+            echo "Backup retention within limit"
+          fi
+
+      - name: Print Uploaded Artifact Path
+        run: |
+          echo "Uploaded Artifact:"
+          echo "s3://${S3_BUCKET}/Edge_Reward_Nextjs/latest/${FINAL_ZIP_NAME}"

@@ -1,0 +1,40 @@
+{
+  "selectCategory": "Select Category",
+  "productsFound": "{totalProducts} products found",
+  "sortBy": "Sort by:",
+  "noProductsFound": "No products found for the selected filters.",
+  "tryAdjustingFilters": "Try adjusting your filters or browse other categories.",
+  "sortOptions": {
+    "relevance": "Popularity",
+    "newestFirst": "Newest first",
+    "priceLowToHigh": "Price: Low to High",
+    "priceHighToLow": "Price: High to Low"
+  },
+  "sort": {
+    "title": "Sort",
+    "button": "SORT"
+  },
+  "filters": {
+    "title": "Filters",
+    "button": "FILTER",
+    "clearAll": "Clear All",
+    "apply": "Apply",
+    "tabs": {
+      "categories": "Categories",
+      "brands": "Brands",
+      "priceRange": "Price Range"
+    },
+    "sections": {
+      "categories": "SUB CATEGORIES",
+      "brands": "BRANDS",
+      "priceRange": "PRICE RANGE"
+    },
+    "showLess": "- Show less",
+    "showMore": "+ {count} more"
+  },
+  "priceRange": {
+    "points": "Points",
+    "miles": "Miles",
+    "range": "{min} - {max} {currency}"
+  }
+}

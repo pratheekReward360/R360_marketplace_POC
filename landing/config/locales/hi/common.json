@@ -1,0 +1,117 @@
+{
+  "buttons": {
+    "login": "लॉग इन",
+    "logout": "लॉग आउट",
+    "search": "खोजें",
+    "addToCart": "कार्ट में जोड़ें",
+    "addToWishlist": "विशलिस्ट में जोड़ें",
+    "removeFromWishlist": "विशलिस्ट से हटाएं",
+    "proceedToCheckout": "चेकआउट पर जाएं",
+    "continueShopping": "खरीदारी जारी रखें",
+    "close": "बंद करें",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "save": "सहेजें",
+    "edit": "संपादित करें",
+    "delete": "हटाएं",
+    "viewAll": "सभी देखें",
+    "exploreNow": "अभी एक्सप्लोर करें",
+    "tryAgain": "पुनः प्रयास करें",
+    "ok": "ठीक है",
+    "goToCart": "कार्ट पर जाएं",
+    "viewCart": "कार्ट देखें",
+    "viewWishlist": "विशलिस्ट देखें",
+    "shopMore": "और खरीदारी करें"
+  },
+  "labels": {
+    "home": "होम",
+    "search": "खोजें",
+    "cart": "कार्ट",
+    "wishlist": "विशलिस्ट",
+    "orders": "मेरे ऑर्डर",
+    "pointsSummary": "पॉइंट्स सारांश",
+    "help": "सहायता",
+    "customerId": "ग्राहक आईडी",
+    "customerIdLabel": "ग्राहक आईडी:",
+    "lastLoggedInLabel": "अंतिम लॉग इन:",
+    "searchPlaceholder": "उत्पाद, ब्रांड खोजें",
+    "loading": "लोड हो रहा है...",
+    "noResults": "कोई परिणाम नहीं मिला",
+    "error": "त्रुटि",
+    "success": "सफल",
+    "userAccount": "उपयोगकर्ता खाता",
+    "points": "पॉइंट्स",
+    "miles": "माइल्स",
+    "quantity": "मात्रा",
+    "specifications": "विशिष्टताएं",
+    "logoutConfirmationTitle": "लॉग आउट की पुष्टि करें",
+    "logoutConfirmationMessage": "क्या आप वाकई लॉग आउट करना चाहते हैं?"
+  },
+  "messages": {
+    "addedToCart": "कार्ट में जोड़ा गया",
+    "removedFromCart": "कार्ट से हटाया गया",
+    "cartUpdateFailed": "कार्ट अपडेट नहीं हो सका। कृपया पुनः प्रयास करें।",
+    "addingToCart": "कार्ट में जोड़ा जा रहा है...",
+    "removingFromCart": "कार्ट से हटाया जा रहा है...",
+    "redirectingToCart": "कार्ट पर रीडायरेक्ट हो रहा है...",
+    "addedToWishlist": "विशलिस्ट में जोड़ा गया",
+    "removedFromWishlist": "विशलिस्ट से हटाया गया",
+    "wishlistUpdateFailed": "विशलिस्ट अपडेट नहीं हो सकी। कृपया पुनः प्रयास करें।",
+    "productUnavailable": "उत्पाद वर्तमान में उपलब्ध नहीं है",
+    "productNoLongerAvailable": "यह उत्पाद अब उपलब्ध नहीं है और खरीदा नहीं जा सकता।",
+    "voucherNoLongerAvailable": "यह वाउचर अब उपलब्ध नहीं है और खरीदा नहीं जा सकता।",
+    "previewModeLabel": "प्रीव्यू मोड",
+    "previewModeDescription": "विकल्प और विवरण देखें। खरीदारी क्रियाएं अक्षम हैं।",
+    "offlineBanner": "आप ऑफ़लाइन हैं और वेबसाइट का सहेजा हुआ संस्करण देख रहे हैं",
+    "failedToLoadContent": "सामग्री लोड नहीं हो सकी।",
+    "failedToLoadTermsAndConditions": "नियम और शर्तें सामग्री लोड नहीं हो सकी।"
+  },
+  "search": {
+    "placeholder": "उत्पाद या ब्रांड खोजें",
+    "searchResults": "खोज परिणाम",
+    "viewAll": "सभी देखें",
+    "noProductsFound": "\"{query}\" के लिए कोई उत्पाद नहीं मिला",
+    "tryDifferentSearch": "एक अलग खोज शब्द आज़माएं",
+    "somethingWentWrong": "आपकी खोज में कुछ गड़बड़ हुई",
+    "pleaseTryAgain": "कृपया बाद में पुनः प्रयास करें",
+    "recentSearches": "हाल की खोजें",
+    "discover": "खोजें"
+  },
+  "currency": {
+    "points": "पॉइंट्स",
+    "miles": "माइल्स",
+    "pointsPay": "पॉइंट्स + पे",
+    "milesPay": "माइल्स + पे"
+  },
+  "images": {
+    "rewardPointsBackground": "रिवॉर्ड पॉइंट्स पृष्ठभूमि",
+    "fromPointsPossibilities": "पॉइंट्स संभावनाओं से",
+    "circleRays": "सर्कल रेज़",
+    "dealsBackground": "डील्स बैकग्राउंड",
+    "mobileBackground": "मोबाइल बैकग्राउंड"
+  },
+  "localeSwitcher": {
+    "changeLanguage": "भाषा बदलें"
+  },
+  "metadata": {
+    "title": "Axis Edge Rewards",
+    "titleTemplate": "%s | Axis Edge Rewards",
+    "description": "Axis Edge Rewards - अपने क्रेडिट कार्ड पॉइंट्स और माइल्स को विशेष उत्पादों, वाउचर और डील्स के लिए रिडीम करें। शीर्ष ब्रांड्स से खरीदारी करें और अद्भुत रिवॉर्ड्स का आनंद लें।",
+    "keywords": "Axis Edge Rewards, क्रेडिट कार्ड रिवॉर्ड्स, पॉइंट्स रिडेम्प्शन, माइल्स रिडेम्प्शन, वाउचर, डील्स, ई-कॉमर्स, Axis Bank रिवॉर्ड्स",
+    "author": "Axis Bank",
+    "siteName": "Axis Edge Rewards"
+  },
+  "ui": {
+    "close": "बंद करें",
+    "previousSlide": "पिछला स्लाइड",
+    "nextSlide": "अगला स्लाइड",
+    "breadcrumb": {
+      "ariaLabel": "ब्रेडक्रम्ब",
+      "goBack": ""
+    },
+    "dropdown": {
+      "selectPlaceholder": "चुनें"
+    }
+  },
+  "showDownloadOnMobile": "false"
+}

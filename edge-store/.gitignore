@@ -1,0 +1,21 @@
+# dependencies
+node_modules
+
+# Next.js builds (incl. side-by-side review builds like .next-release)
+.next*/
+out
+.turbo
+dist
+coverage
+.vercel
+
+# TypeScript build info
+*.tsbuildinfo
+
+# env and secrets
+.env*
+*.pem
+
+# misc
+.DS_Store
+*.log

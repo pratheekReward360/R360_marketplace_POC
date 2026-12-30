@@ -1,0 +1,40 @@
+{
+  "breadcrumb": {
+    "home": "होम",
+    "store": "स्टोर"
+  },
+  "categoryGrid": {
+    "title": "श्रेणियां",
+    "searchPlaceholder": "श्रेणियां खोजें...",
+    "noCategoriesFound": "\"{query}\" से मेल खाने वाली कोई श्रेणी नहीं मिली",
+    "noCategoriesAvailable": "कोई श्रेणी उपलब्ध नहीं है",
+    "viewAll": "सभी देखें",
+    "discoverWhatSuitsYou": "खोजें कि आपके लिए क्या उपयुक्त है"
+  },
+  "dealsOfTheDay": {
+    "days": "दिन",
+    "hours": "घंटे",
+    "minutes": "मिनट",
+    "seconds": "सेकंड",
+    "unlockPrice": "कीमत अनलॉक करें"
+  },
+  "luxuryProducts": {
+    "imageAlt": "लक्ज़री उत्पाद",
+    "title": "लक्ज़री उत्पाद",
+    "explore": "एक्सप्लोर करें"
+  },
+  "productCarousel": {
+    "title": "खोजें कि नया क्या है",
+    "viewAll": "सभी देखें",
+    "noProductsAvailable": "इस समय कोई उत्पाद उपलब्ध नहीं है"
+  },
+  "voucherSection": {
+    "imageAlt": "वाउचर ऑफ़र",
+    "title": "वाउचर",
+    "viewAll": "सभी देखें",
+    "shopCuratedDeals": "क्यूरेटेड वाउचर डील्स खरीदें",
+    "exploreVouchers": "वाउचर एक्सप्लोर करें",
+    "unableToLoad": "अभी वाउचर ऑफ़र लोड करने में असमर्थ। कृपया बाद में पुनः प्रयास करें।",
+    "noVoucherOffers": "अभी कोई वाउचर ऑफ़र उपलब्ध नहीं है।"
+  }
+}

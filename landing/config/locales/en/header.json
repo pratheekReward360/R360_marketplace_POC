@@ -1,0 +1,23 @@
+{
+  "logo": {
+    "bankAlt": "Bank Logo",
+    "edgeRewardsAlt": "Edge Rewards",
+    "mobileBankAlt": "Bank Logo Mobile"
+  },
+  "menu": {
+    "myOrders": "My Orders",
+    "wishlist": "Wishlist",
+    "pointsSummary": "Points Summary",
+    "help": "Help",
+    "logout": "Logout"
+  },
+  "profile": {
+    "profileOptions": "Profile Options",
+    "closeProfile": "Close profile",
+    "userAccount": "User Account",
+    "shoppingCart": "Shopping Cart"
+  },
+  "currency": {
+    "toggleLabel": "Choose Points or Miles"
+  }
+}

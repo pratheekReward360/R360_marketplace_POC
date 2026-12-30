@@ -1,0 +1,32 @@
+{
+  "sortBy": "Sort by:",
+  "noDealsShort": "No deals available",
+  "HyperLink": {
+    "text": "View all deals",
+    "redirectionLink": "https://d2ng6fe1xcwb5e.cloudfront.net/MarketPlace/en-IN/axis/deals/In_Store_Redemption_List_Aug2026 (1).pdf"
+  },
+  "breadcrumb": {
+    "home": "Home",
+    "deals": "Deals",
+    "dealDetails": "Deal details"
+  },
+  "title": "In-store redemptions",
+  "descriptions": {
+    "redeem": "Redeem your points at top brand stores.",
+    "earn": "Earn points when you shop at these partner stores."
+  },
+  "noDeals": "No deals available at the moment.",
+  "dealDetail": {
+    "notFound": "Deal not found.",
+    "noImageAvailable": "No image available",
+    "proceedToBuy": "Proceed to buy",
+    "termsAndConditions": "Terms and Conditions",
+    "disclaimer": {
+      "title": "Disclaimer",
+      "description": "At your request, you are being redirected to a third party site. Please read and agree with the disclaimer before proceeding further.",
+      "content": "This is to inform you that by clicking on the hyper-link/accept, you will be accessing a website operated by a third party namely BERCOS. Such links are provided only for the convenience of the Client and Axis Bank does not control or endorse such websites, and is not responsible for their contents. The use of such websites would be subject to the terms and conditions of usage as stipulated in such websites and would take precedence over the terms and conditions of usage of {siteUrl} in case of conflict between them. Any actions taken or obligations created voluntarily by the person(s) accessing such websites shall be directly between such person and the owner of such websites and Axis Bank shall not be responsible directly or indirectly for such action so taken. Thank you for visiting {siteUrl}.",
+      "close": "Close",
+      "accept": "Accept"
+    }
+  }
+}

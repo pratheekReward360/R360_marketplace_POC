@@ -1,0 +1,14 @@
+{
+  "UNKNOWN": {
+    "imagePath": "https://d2t4zwtead1tg4.cloudfront.net/thumbnail_pos-machine.png",
+    "localeKey": "पार्टनर रिडेम्पशन"
+  },
+  "RTR_ONLINE": {
+    "imagePath": "https://d2t4zwtead1tg4.cloudfront.net/thumbnail_pos-machine.png",
+    "localeKey": "ऑनलाइन रिडेम्पशन"
+  },
+  "RTR_OFFLINE": {
+    "imagePath": "https://d2t4zwtead1tg4.cloudfront.net/thumbnail_pos-machine.png",
+    "localeKey": "पॉइंट ऑफ सेल रिडेम्पशन"
+  }
+}

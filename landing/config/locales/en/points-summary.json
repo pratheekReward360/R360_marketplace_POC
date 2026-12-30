@@ -1,0 +1,38 @@
+{
+  "breadcrumb": {
+    "home": "Home",
+    "pointsSummary": "Points Summary"
+  },
+  "pointsSummary": {
+    "currentBalance": "CURRENT BALANCE",
+    "pointsWillExpire": "{points} points will expire on {date}",
+    "willExpireOn": "{amount} {currency} will expire on {date}",
+    "expiresOnSuffix": "expires on {date}",
+    "lifetimeEarningsTitle": "Lifetime Earnings",
+    "pointsSuffix": "points",
+    "totalEarned": "TOTAL EARNED",
+    "pointsExpire": "points expire soon",
+    "breakdownByCard": "Breakdown by card",
+    "expiresOn": "expires on",
+    "lastEarnDate": "Last earn date",
+    "lastEarnedPoints": "Last earned points",
+    "pointsUpdatedTill": "Points are updated till"
+  },
+  "recentTransactions": {
+    "title": "Transactions",
+    "notAvailable": "N/A",
+    "converted": "({currency} converted)",
+    "filterAll": "All",
+    "filterEarned": "Credit",
+    "filterRedeemed": "Debit",
+    "noResultsForFilter": "No transactions match this filter",
+    "loadMore": "Load more",
+    "download": "DOWNLOAD"
+  },
+  "emptyState": {
+    "imageAlt": "No transactions illustration",
+    "title": "No transactions yet",
+    "description": "Your points will appear here once you make eligible spends using your card.",
+    "exploreStore": "Explore store"
+  }
+}

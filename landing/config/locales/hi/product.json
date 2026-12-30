@@ -1,0 +1,78 @@
+{
+  "redirect": {
+    "message": "उत्पाद विवरण पर पुनर्निर्देशित कर रहे हैं..."
+  },
+  "deliveryInfo": {
+    "truckAlt": "ट्रक",
+    "checkDelivery": "डिलीवरी जांचें",
+    "enterPincode": "पिनकोड दर्ज करें",
+    "edit": "संपादित करें",
+    "check": "जांचें",
+    "invalidPincode": "वैध पिन कोड दर्ज करें",
+    "notServiceable": "पिनकोड सेवा योग्य नहीं है",
+    "standardDelivery": "{days} दिनों में मानक डिलीवरी",
+    "pincodeTooltip": "डिलीवरी उपलब्धता और अनुमानित डिलीवरी समय जांचने के लिए अपना पिनकोड दर्ज करें।",
+    "benefits": {
+      "freeDelivery": "मुफ्त डिलीवरी",
+      "qualityAssured": "गुणवत्ता आश्वस्त",
+      "nonReturnable": "वापसी योग्य नहीं",
+      "returnable": "{days} दिनों के भीतर वापसी योग्य",
+      "codAvailable": "सीओडी उपलब्ध"
+    }
+  },
+  "productPage": {
+    "notFound": "उत्पाद नहीं मिला",
+    "notFoundDescription": "यह उत्पाद हटाया गया हो सकता है या लिंक पुराना हो सकता है।",
+    "backToListing": "उत्पादों की सूची पर वापस जाएं",
+    "error": "कुछ गलत हो गया",
+    "quantity": "मात्रा",
+    "addToCart": "कार्ट में जोड़ें",
+    "removeFromCart": "कार्ट से हटाएं",
+    "buyNow": "अभी खरीदें",
+    "addToWishlist": "विशलिस्ट में जोड़ें",
+    "removeFromWishlist": "विशलिस्ट से हटाएं",
+    "unavailable": "अनुपलब्ध",
+    "notifyMe": "मुझे सूचित करें",
+    "previous": "पिछला",
+    "next": "अगला",
+    "goToSlide": "स्लाइड {index} पर जाएं",
+    "productDetails": "उत्पाद विवरण",
+    "thumb": "थंब {index}",
+    "productImage": "उत्पाद {index}",
+    "imageViewer": {
+      "title": "उत्पाद छवि व्यूअर",
+      "close": "छवि व्यूअर बंद करें",
+      "chooseAngle": "एक अलग कोण चुनें",
+      "selected": "चयनित",
+      "showImage": "छवि {index} दिखाएं"
+    }
+  },
+  "productCard": {
+    "addToWishlist": "विशलिस्ट में जोड़ें",
+    "removeFromWishlist": "विशलिस्ट से हटाएं",
+    "new": "नया",
+    "off": "{discount}% छूट",
+    "outOfStock": "स्टॉक में नहीं",
+    "productNotFound": "उत्पाद नहीं मिला"
+  },
+  "productAttributes": {
+    "color": "रंग",
+    "size": "आकार",
+    "storage": "स्टोरेज",
+    "rating": "रेटिंग",
+    "reviews": "रिव्यू"
+  },
+  "productDetails": {
+    "shortDescription": "संक्षिप्त विवरण",
+    "longDescription": "विवरण",
+    "brand": "ब्रांड",
+    "specifications": "विशेष विवरण",
+    "configurable": "उत्पाद विकल्प",
+    "additionalInfo": "अतिरिक्त जानकारी",
+    "terms": "नियम एवं शर्तें",
+    "howToUse": "कैसे उपयोग करें",
+    "warranty": "वारंटी",
+    "returnPolicy": "वापसी नीति",
+    "packageContents": "पैकेज सामग्री"
+  }
+}

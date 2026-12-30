@@ -1,0 +1,112 @@
+{
+  "breadcrumb": {
+    "home": "Home",
+    "orderHistory": "Order History",
+    "orderDetails": "Order Details"
+  },
+  "tabs": {
+    "all": "All",
+    "completed": "Completed",
+    "processing": "Processing",
+    "cancelled": "Cancelled",
+    "returned": "Returned"
+  },
+  "placedOn": "Placed on {date}",
+  "noOrderDetails": "No Order Details Found",
+  "orderStatus": {
+    "title": "Order Status",
+    "placed": "Placed",
+    "shipped": "Shipped",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled",
+    "returned": "Returned",
+    "expectedToShip": "Expected to be shipped on {date}",
+    "placedOn": "Order Placed on {date}",
+    "shippedOn": "Order Shipped on {date}",
+    "deliveredOn": "Order Delivered on {date}",
+    "cancelledOn": "Order Cancelled on {date}",
+    "returnedOn": "Order Returned on {date}"
+  },
+  "orderStatusInfo": {
+    "placedReceived": "Your order has been Placed, we have recived your order",
+    "shippedCancellationClosed": "Your order has been shipped, cancellation window is now closed",
+    "refundInitiated": "Refund initiated, points will be credited within 5-7 business days"
+  },
+  "orderDetails": {
+    "orderReference": "Order Reference",
+    "itemCode": "Item Code",
+    "email": "Email Address",
+    "phone": "Mobile Number",
+    "shippedAddress": "Shipped Address",
+    "paymentMode": "Payment Mode",
+    "pointsUsed": "{currency} Used"
+  },
+  "paymentDetails": {
+    "title": "Payment Details",
+    "cartTotal": "Cart Total",
+    "redeemedPoints": "Redeemed {currency}",
+    "deliveryCharge": "Delivery Charge",
+    "free": "FREE",
+    "totalAmountPaid": "Total Amount Paid"
+  },
+  "helpLink": {
+    "text": "Need Help ?",
+    "modalTitle": "Need Help?"
+  },
+  "actions": {
+    "download": "Download"
+  },
+  "contact": {
+    "title": "Need help? Contact us",
+    "email": "E-mail",
+    "mobile": "Mobile"
+  },
+  "productImageAlt": "product image",
+  "orderInfo": {
+    "placedOn": "Placed on {date}",
+    "qty": "QTY :",
+    "voucherViewHint": "Click the arrow to view voucher details.",
+    "resendVoucher": "Resend Voucher",
+    "unavailable": "Unavailable"
+  },
+  "statusText": {
+    "orderDelivered": "Order Delivered on {date}",
+    "orderDeliveredAndReturned": "Order delivered and returned on {date}",
+    "orderCancelled": "Order Cancelled on {date}",
+    "willBeDelivered": "Will be delivered on {date}",
+    "awaitingConfirmation": "Awaiting Confirmation",
+    "orderFailed": "Order Failed on {date}"
+  },
+  "statusLabel": {
+    "confirmed": "Confirmed",
+    "processing": "Processing",
+    "failed": "Failed",
+    "cancelled": "Cancelled",
+    "returned": "Returned",
+    "awaitingConfirmation": "Awaiting Confirmation"
+  },
+  "qtyAndDate": "Qty: {qty} • {date}",
+  "loadingMore": "Loading more orders…",
+  "empty": {
+    "imageAlt": "Empty order history illustration",
+    "title": "No orders yet",
+    "filteredTitle": "No {tab} orders yet",
+    "description": "Once you place an order, you'll see all the details right here.",
+    "button": "Place your first order"
+  },
+  "resendVoucher": {
+    "text": "Get voucher details sent to your email and phone",
+    "button": "Send Details",
+    "successMessage": "Voucher resent successfully.",
+    "successMessageDescription": "The voucher details have been resent to your email and phone.",
+    "failedMessage": "Resending voucher failed",
+    "failedMessageDescription": "Failed to resend voucher. Please try again later."
+  },
+  "contactError": "Failed to load contact details.",
+  "noContactDetails": "No contact details available.",
+  "orderOverrides": {
+    "onlineSale": "Online Sale",
+    "offlineSale": "Offline Sale",
+    "thirdPartySale": "Third Party Sale"
+  }
+}

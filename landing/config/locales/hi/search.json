@@ -1,0 +1,39 @@
+{
+  "breadcrumb": {
+    "home": "होम",
+    "search": "खोज"
+  },
+  "backToHome": "होम पर वापस जाएं",
+  "title": "खोज परिणाम",
+  "placeholder": "उत्पाद या ब्रांड खोजें",
+  "searching": "खोज रहे हैं...",
+  "resultsCount": "\"{query}\" के लिए {total} {result} मिला",
+  "resultsCountWithRange": "\"{query}\" के लिए {total} {result} में से {range} दिखा रहे हैं",
+  "result": "परिणाम",
+  "results": "परिणाम",
+  "error": {
+    "title": "आपकी खोज में कुछ गड़बड़ हुई",
+    "description": "कृपया बाद में पुनः प्रयास करें"
+  },
+  "noResults": {
+    "imageAlt": "कोई परिणाम नहीं मिला",
+    "title": "\"{query}\" के लिए कोई परिणाम नहीं मिला",
+    "description": "एक अलग खोज शब्द आज़माएं या हमारी श्रेणियां ब्राउज़ करें",
+    "returnHome": "होम पेज पर वापस जाएं"
+  },
+  "emptyState": {
+    "title": "उत्पाद खोजने के लिए एक खोज शब्द दर्ज करें",
+    "description": "नाम, ब्रांड, या श्रेणी से उत्पाद खोजें"
+  },
+  "filters": {
+    "productTypeLabel": "उत्पाद प्रकार",
+    "productType": {
+      "all": "सभी",
+      "products": "उत्पाद",
+      "vouchers": "वाउचर"
+    },
+    "category": "श्रेणी",
+    "categoryAll": "सभी श्रेणियाँ",
+    "sortBy": "क्रमबद्ध करें"
+  }
+}

@@ -1,0 +1,459 @@
+No.,Product id,File names,Phase,Category,Sub-category,Brand,Product,Photos,Which photos,Brand site,Site check
+2,apple-iphone-16-pro-128-gb,apple-iphone-16-pro-128-gb.jpg,2,Electronics,Phones & laptops,Apple,iPhone 16 Pro,1,Front on white,apple.com/in,Opens
+3,apple-macbook-air-13-inch-m4-16-gb-256,apple-macbook-air-13-inch-m4-16-gb-256.jpg,2,Electronics,Phones & laptops,Apple,MacBook Air 13 M4,1,Front on white,apple.com/in,Opens
+4,apple-ipad-air-11-inch-m3-128-gb,apple-ipad-air-11-inch-m3-128-gb.jpg,2,Electronics,Phones & laptops,Apple,iPad Air 11 M3,1,Front on white,apple.com/in,Opens
+5,apple-ipad-11th-generation-128-gb,apple-ipad-11th-generation-128-gb.jpg,2,Electronics,Phones & laptops,Apple,iPad 11th gen,1,Front on white,apple.com/in,Opens
+6,samsung-galaxy-s25-ultra-256-gb,"samsung-galaxy-s25-ultra-256-gb.jpg, samsung-galaxy-s25-ultra-256-gb-2.jpg, samsung-galaxy-s25-ultra-256-gb-3.jpg",1,Electronics,Phones & laptops,Samsung,Galaxy S25 Ultra,3,Front on white; back or side; close detail,samsung.com/in,Opens
+7,samsung-galaxy-s25-256-gb,samsung-galaxy-s25-256-gb.jpg,2,Electronics,Phones & laptops,Samsung,Galaxy S25,1,Front on white,samsung.com/in,Opens
+8,samsung-galaxy-z-flip6-256-gb,samsung-galaxy-z-flip6-256-gb.jpg,2,Electronics,Phones & laptops,Samsung,Galaxy Z Flip6,1,Front on white,samsung.com/in,Opens
+9,samsung-galaxy-a56-5g-256-gb,samsung-galaxy-a56-5g-256-gb.jpg,2,Electronics,Phones & laptops,Samsung,Galaxy A56 5G,1,Front on white,samsung.com/in,Opens
+10,samsung-galaxy-tab-s10-fe-128-gb,samsung-galaxy-tab-s10-fe-128-gb.jpg,2,Electronics,Phones & laptops,Samsung,Galaxy Tab S10 FE,1,Front on white,samsung.com/in,Opens
+11,oneplus-13-256-gb,"oneplus-13-256-gb.jpg, oneplus-13-256-gb-2.jpg, oneplus-13-256-gb-3.jpg",1,Electronics,Phones & laptops,OnePlus,OnePlus 13,3,Front on white; back or side; close detail,oneplus.in,Opens
+12,oneplus-13r-256-gb,oneplus-13r-256-gb.jpg,2,Electronics,Phones & laptops,OnePlus,OnePlus 13R,1,Front on white,oneplus.in,Opens
+13,oneplus-pad-2-128-gb,oneplus-pad-2-128-gb.jpg,2,Electronics,Phones & laptops,OnePlus,OnePlus Pad 2,1,Front on white,oneplus.in,Opens
+14,google-pixel-9-pro-256-gb,google-pixel-9-pro-256-gb.jpg,1,Electronics,Phones & laptops,Google,Pixel 9 Pro,1,Front on white,store.google.com/in,Opens
+15,google-pixel-9a-256-gb,google-pixel-9a-256-gb.jpg,2,Electronics,Phones & laptops,Google,Pixel 9a,1,Front on white,store.google.com/in,Opens
+16,nothing-phone-3a-128-gb,nothing-phone-3a-128-gb.jpg,1,Electronics,Phones & laptops,Nothing,Phone (3a),1,Front on white,in.nothing.tech,Opens
+17,hp-pavilion-plus-14-laptop,hp-pavilion-plus-14-laptop.jpg,1,Electronics,Phones & laptops,HP,Pavilion Plus 14 laptop,1,Front on white,hp.com/in-en,Opens
+18,dell-xps-13-laptop,dell-xps-13-laptop.jpg,1,Electronics,Phones & laptops,Dell,XPS 13 laptop,1,Front on white,dell.com/en-in,Opens
+19,lenovo-yoga-slim-7-laptop,lenovo-yoga-slim-7-laptop.jpg,1,Electronics,Phones & laptops,Lenovo,Yoga Slim 7 laptop,1,Front on white,lenovo.com/in/en,Opens
+20,asus-zenbook-14-oled-laptop,asus-zenbook-14-oled-laptop.jpg,2,Electronics,Phones & laptops,ASUS,Zenbook 14 OLED laptop,1,Front on white,asus.com/in,Opens
+21,sony-wh-1000xm5,"sony-wh-1000xm5.jpg, sony-wh-1000xm5-2.jpg, sony-wh-1000xm5-3.jpg",1,Electronics,Audio,Sony,WH-1000XM5 headphones,3,Front on white; back or side; close detail,sony.co.in,Blocks automated visits
+22,sony-wh-ch720n,sony-wh-ch720n.jpg,2,Electronics,Audio,Sony,WH-CH720N headphones,1,Front on white,sony.co.in,Blocks automated visits
+23,sony-wf-1000xm5-noise-cancelling-earbuds,sony-wf-1000xm5-noise-cancelling-earbuds.jpg,2,Electronics,Audio,Sony,WF-1000XM5 earbuds,1,Front on white,sony.co.in,Blocks automated visits
+24,sony-ult-field-1-portable-speaker,sony-ult-field-1-portable-speaker.jpg,2,Electronics,Audio,Sony,ULT Field 1 speaker,1,Front on white,sony.co.in,Blocks automated visits
+25,apple-airpods-pro-2-with-usb-c-case,"apple-airpods-pro-2-with-usb-c-case.jpg, apple-airpods-pro-2-with-usb-c-case-2.jpg, apple-airpods-pro-2-with-usb-c-case-3.jpg",1,Electronics,Audio,Apple,AirPods Pro 2,3,Front on white; back or side; close detail,apple.com/in,Opens
+26,apple-airpods-4,apple-airpods-4.jpg,2,Electronics,Audio,Apple,AirPods 4,1,Front on white,apple.com/in,Opens
+27,apple-airpods-max-usb-c,apple-airpods-max-usb-c.jpg,2,Electronics,Audio,Apple,AirPods Max,1,Front on white,apple.com/in,Opens
+28,bose-quietcomfort-ultra-headphones,"bose-quietcomfort-ultra-headphones.jpg, bose-quietcomfort-ultra-headphones-2.jpg, bose-quietcomfort-ultra-headphones-3.jpg",1,Electronics,Audio,Bose,QuietComfort Ultra headphones,3,Front on white; back or side; close detail,boseindia.com,Opens
+29,bose-soundlink-flex-2-speaker,bose-soundlink-flex-2-speaker.jpg,2,Electronics,Audio,Bose,SoundLink Flex 2 speaker,1,Front on white,boseindia.com,Opens
+30,jbl-flip-7-portable-speaker,jbl-flip-7-portable-speaker.jpg,1,Electronics,Audio,JBL,Flip 7 speaker,1,Front on white,in.jbl.com,Blocks automated visits
+31,jbl-charge-6-portable-speaker,jbl-charge-6-portable-speaker.jpg,2,Electronics,Audio,JBL,Charge 6 speaker,1,Front on white,in.jbl.com,Blocks automated visits
+32,jbl-tune-770nc-headphones,jbl-tune-770nc-headphones.jpg,2,Electronics,Audio,JBL,Tune 770NC headphones,1,Front on white,in.jbl.com,Blocks automated visits
+33,boat-rockerz-450,boat-rockerz-450.jpg,1,Electronics,Audio,boAt,Rockerz 450 headphones,1,Front on white,boat-lifestyle.com,Opens
+34,boat-airdopes-141-earbuds,boat-airdopes-141-earbuds.jpg,2,Electronics,Audio,boAt,Airdopes 141 earbuds,1,Front on white,boat-lifestyle.com,Opens
+35,boat-stone-1200,boat-stone-1200.jpg,2,Electronics,Audio,boAt,Stone 1200 speaker,1,Front on white,boat-lifestyle.com,Opens
+38,sennheiser-momentum-4-wireless-headphones,sennheiser-momentum-4-wireless-headphones.jpg,1,Electronics,Audio,Sennheiser,Momentum 4 Wireless headphones,1,Front on white,sennheiser-hearing.com,"Busy, not confirmed"
+39,samsung-galaxy-buds3-pro,samsung-galaxy-buds3-pro.jpg,1,Electronics,Audio,Samsung,Galaxy Buds3 Pro,1,Front on white,samsung.com/in,Opens
+40,nothing-ear-a-earbuds,nothing-ear-a-earbuds.jpg,2,Electronics,Audio,Nothing,Ear (a) earbuds,1,Front on white,in.nothing.tech,Opens
+41,apple-watch-series-10-42-mm,"apple-watch-series-10-42-mm.jpg, apple-watch-series-10-42-mm-2.jpg, apple-watch-series-10-42-mm-3.jpg",1,Electronics,Smartwatches,Apple,Watch Series 10,3,Front on white; back or side; close detail,apple.com/in,Opens
+42,apple-watch-se-44,apple-watch-se-44.jpg,2,Electronics,Smartwatches,Apple,Watch SE 2nd gen,1,Front on white,apple.com/in,Opens
+43,apple-watch-ultra-2-49-mm,apple-watch-ultra-2-49-mm.jpg,2,Electronics,Smartwatches,Apple,Watch Ultra 2,1,Front on white,apple.com/in,Opens
+44,samsung-galaxy-watch7-44-mm,"samsung-galaxy-watch7-44-mm.jpg, samsung-galaxy-watch7-44-mm-2.jpg, samsung-galaxy-watch7-44-mm-3.jpg",1,Electronics,Smartwatches,Samsung,Galaxy Watch7,3,Front on white; back or side; close detail,samsung.com/in,Opens
+45,samsung-galaxy-watch-ultra-47-mm,samsung-galaxy-watch-ultra-47-mm.jpg,2,Electronics,Smartwatches,Samsung,Galaxy Watch Ultra,1,Front on white,samsung.com/in,Opens
+46,samsung-galaxy-fit3-band,samsung-galaxy-fit3-band.jpg,2,Electronics,Smartwatches,Samsung,Galaxy Fit3,1,Front on white,samsung.com/in,Opens
+47,garmin-forerunner-165,"garmin-forerunner-165.jpg, garmin-forerunner-165-2.jpg, garmin-forerunner-165-3.jpg",1,Electronics,Smartwatches,Garmin,Forerunner 165,3,Front on white; back or side; close detail,garmin.co.in,"Busy, not confirmed"
+48,garmin-venu-3,garmin-venu-3.jpg,2,Electronics,Smartwatches,Garmin,Venu 3,1,Front on white,garmin.co.in,"Busy, not confirmed"
+49,garmin-fenix-8-47-mm,garmin-fenix-8-47-mm.jpg,2,Electronics,Smartwatches,Garmin,Fenix 8,1,Front on white,garmin.co.in,"Busy, not confirmed"
+50,garmin-instinct-3-45-mm,garmin-instinct-3-45-mm.jpg,2,Electronics,Smartwatches,Garmin,Instinct 3,1,Front on white,garmin.co.in,"Busy, not confirmed"
+51,fitbit-charge-6-band,fitbit-charge-6-band.jpg,1,Electronics,Smartwatches,Fitbit,Charge 6,1,Front on white,store.google.com/in,Opens
+52,fitbit-versa-4-smartwatch,fitbit-versa-4-smartwatch.jpg,2,Electronics,Smartwatches,Fitbit,Versa 4,1,Front on white,store.google.com/in,Opens
+53,amazfit-gtr-4-smartwatch,amazfit-gtr-4-smartwatch.jpg,1,Electronics,Smartwatches,Amazfit,GTR 4,1,Front on white,in.amazfit.com,Opens
+54,amazfit-balance-smartwatch,amazfit-balance-smartwatch.jpg,2,Electronics,Smartwatches,Amazfit,Balance,1,Front on white,in.amazfit.com,Opens
+55,amazfit-bip-6-smartwatch,amazfit-bip-6-smartwatch.jpg,2,Electronics,Smartwatches,Amazfit,Bip 6,1,Front on white,in.amazfit.com,Opens
+56,noise-colorfit-pro-5,noise-colorfit-pro-5.jpg,1,Electronics,Smartwatches,Noise,ColorFit Pro 5,1,Front on white,gonoise.com,Opens
+57,noisefit-halo-smartwatch,noisefit-halo-smartwatch.jpg,2,Electronics,Smartwatches,Noise,NoiseFit Halo,1,Front on white,gonoise.com,Opens
+58,boat-lunar-discovery-smartwatch,boat-lunar-discovery-smartwatch.jpg,1,Electronics,Smartwatches,boAt,Lunar Discovery,1,Front on white,boat-lifestyle.com,Opens
+59,oneplus-watch-2r,oneplus-watch-2r.jpg,1,Electronics,Smartwatches,OnePlus,Watch 2R,1,Front on white,oneplus.in,Opens
+60,titan-smart-3,titan-smart-3.jpg,2,Electronics,Smartwatches,Titan,Titan Smart 3,1,Front on white,titan.co.in,Blocks automated visits
+62,sony-playstation-5-slim,sony-playstation-5-slim.jpg,2,Electronics,TV & gaming,Sony,PlayStation 5 Slim,1,Front on white,sony.co.in,Blocks automated visits
+63,sony-dualsense-wireless-controller,sony-dualsense-wireless-controller.jpg,2,Electronics,TV & gaming,Sony,DualSense controller,1,Front on white,sony.co.in,Blocks automated visits
+64,sony-playstation-portal-remote-player,sony-playstation-portal-remote-player.jpg,2,Electronics,TV & gaming,Sony,PlayStation Portal,1,Front on white,sony.co.in,Blocks automated visits
+65,samsung-the-frame-55-inch-qled-tv,"samsung-the-frame-55-inch-qled-tv.jpg, samsung-the-frame-55-inch-qled-tv-2.jpg, samsung-the-frame-55-inch-qled-tv-3.jpg",1,Electronics,TV & gaming,Samsung,The Frame 55-inch TV,3,Front on white; back or side; close detail,samsung.com/in,Opens
+66,samsung-neo-qled-qn90d-55-inch-tv,samsung-neo-qled-qn90d-55-inch-tv.jpg,2,Electronics,TV & gaming,Samsung,Neo QLED QN90D 55-inch TV,1,Front on white,samsung.com/in,Opens
+67,samsung-hw-q990d-soundbar-system,samsung-hw-q990d-soundbar-system.jpg,2,Electronics,TV & gaming,Samsung,HW-Q990D soundbar,1,Front on white,samsung.com/in,Opens
+70,xbox-series-x-1-tb,xbox-series-x-1-tb.jpg,1,Electronics,TV & gaming,Xbox,Series X,1,Front on white,xbox.com/en-IN,Opens
+71,xbox-wireless-controller,xbox-wireless-controller.jpg,2,Electronics,TV & gaming,Xbox,"Wireless Controller, Robot White",1,Front on white,xbox.com/en-IN,Opens
+73,nintendo-switch-2,nintendo-switch-2.jpg,2,Electronics,TV & gaming,Nintendo,Switch 2,1,Front on white,nintendo.com,Opens
+74,logitech-g502-x-gaming-mouse,logitech-g502-x-gaming-mouse.jpg,1,Electronics,TV & gaming,Logitech,G502 X mouse,1,Front on white,logitechg.com/en-in,Opens
+75,logitech-g-pro-x-gaming-headset,logitech-g-pro-x-gaming-headset.jpg,2,Electronics,TV & gaming,Logitech,G Pro X headset,1,Front on white,logitechg.com/en-in,Opens
+76,logitech-g29-racing-wheel-and-pedals,logitech-g29-racing-wheel-and-pedals.jpg,2,Electronics,TV & gaming,Logitech,G29 racing wheel,1,Front on white,logitechg.com/en-in,Opens
+77,razer-deathadder-v3-gaming-mouse,razer-deathadder-v3-gaming-mouse.jpg,1,Electronics,TV & gaming,Razer,DeathAdder V3 mouse,1,Front on white,razer.com,Opens
+78,razer-blackwidow-v4-mechanical-keyboard,razer-blackwidow-v4-mechanical-keyboard.jpg,2,Electronics,TV & gaming,Razer,BlackWidow V4 keyboard,1,Front on white,razer.com,Opens
+79,meta-quest-3s-headset-128-gb,meta-quest-3s-headset-128-gb.jpg,1,Electronics,TV & gaming,Meta,Quest 3S headset,1,Front on white,meta.com,Opens
+80,xiaomi-smart-tv-x-pro-55-inch,xiaomi-smart-tv-x-pro-55-inch.jpg,2,Electronics,TV & gaming,Xiaomi,Smart TV X Pro 55-inch,1,Front on white,mi.com/in,Opens
+81,canon-eos-r50-with-18-45-mm-lens,"canon-eos-r50-with-18-45-mm-lens.jpg, canon-eos-r50-with-18-45-mm-lens-2.jpg, canon-eos-r50-with-18-45-mm-lens-3.jpg",1,Electronics,Cameras,Canon,EOS R50 with 18-45 mm lens,3,Front on white; back or side; close detail,in.canon,Opens
+82,canon-eos-r10-body,canon-eos-r10-body.jpg,1,Electronics,Cameras,Canon,EOS R10,1,Front on white,in.canon,Opens
+83,canon-eos-r6-mark-ii-body,canon-eos-r6-mark-ii-body.jpg,2,Electronics,Cameras,Canon,EOS R6 Mark II,1,Front on white,in.canon,Opens
+84,canon-pixma-g3010-wireless-printer,canon-pixma-g3010-wireless-printer.jpg,2,Electronics,Cameras,Canon,PIXMA G3010 printer,1,Front on white,in.canon,Opens
+85,nikon-z50-ii-body,"nikon-z50-ii-body.jpg, nikon-z50-ii-body-2.jpg, nikon-z50-ii-body-3.jpg",1,Electronics,Cameras,Nikon,Z50 II,3,Front on white; back or side; close detail,nikon.co.in,Opens
+86,nikon-z-fc-with-16-50-mm-lens,nikon-z-fc-with-16-50-mm-lens.jpg,2,Electronics,Cameras,Nikon,Z fc,1,Front on white,nikon.co.in,Opens
+87,nikon-z6-iii-body,nikon-z6-iii-body.jpg,2,Electronics,Cameras,Nikon,Z6 III,1,Front on white,nikon.co.in,Opens
+88,nikon-d7500-kit,nikon-d7500-kit.jpg,2,Electronics,Cameras,Nikon,D7500 with 18-140 mm lens,1,Front on white,nikon.co.in,Opens
+89,sony-alpha-zv-e10-ii-body,"sony-alpha-zv-e10-ii-body.jpg, sony-alpha-zv-e10-ii-body-2.jpg, sony-alpha-zv-e10-ii-body-3.jpg",1,Electronics,Cameras,Sony,Alpha ZV-E10 II,3,Front on white; back or side; close detail,sony.co.in,Blocks automated visits
+90,sony-alpha-7-iv-body,sony-alpha-7-iv-body.jpg,2,Electronics,Cameras,Sony,Alpha 7 IV,1,Front on white,sony.co.in,Blocks automated visits
+91,sony-zv-1f-vlog-camera,sony-zv-1f-vlog-camera.jpg,2,Electronics,Cameras,Sony,ZV-1F,1,Front on white,sony.co.in,Blocks automated visits
+92,fujifilm-instax-mini-12,fujifilm-instax-mini-12.jpg,1,Electronics,Cameras,Fujifilm,Instax Mini 12,1,Front on white,instax.in,Opens
+93,fujifilm-instax-mini-evo-hybrid-camera,fujifilm-instax-mini-evo-hybrid-camera.jpg,2,Electronics,Cameras,Fujifilm,Instax Mini Evo,1,Front on white,instax.in,Opens
+94,fujifilm-x-t50-body,fujifilm-x-t50-body.jpg,2,Electronics,Cameras,Fujifilm,X-T50,1,Front on white,instax.in,Opens
+95,fujifilm-x100vi,fujifilm-x100vi.jpg,2,Electronics,Cameras,Fujifilm,X100VI,1,Front on white,instax.in,Opens
+96,gopro-hero13-black,gopro-hero13-black.jpg,1,Electronics,Cameras,GoPro,HERO13 Black,1,Front on white,gopro.com,Opens
+97,dji-osmo-pocket-3,dji-osmo-pocket-3.jpg,1,Electronics,Cameras,DJI,Osmo Pocket 3,1,Front on white,dji.com,Opens
+99,dji-osmo-action-5-pro,dji-osmo-action-5-pro.jpg,2,Electronics,Cameras,DJI,Osmo Action 5 Pro,1,Front on white,dji.com,Opens
+100,insta360-x4-360-camera,insta360-x4-360-camera.jpg,1,Electronics,Cameras,Insta360,X4,1,Front on white,insta360.com,Blocks automated visits
+101,philips-air-fryer-essential-xl,"philips-air-fryer-essential-xl.jpg, philips-air-fryer-essential-xl-2.jpg, philips-air-fryer-essential-xl-3.jpg",1,Home & kitchen,Appliances,Philips,Air Fryer Essential XL,3,Front on white; back or side; close detail,philips.co.in,Opens
+102,philips-series-3200-lattego-espresso-machine,philips-series-3200-lattego-espresso-machine.jpg,2,Home & kitchen,Appliances,Philips,Series 3200 LatteGo espresso machine,1,Front on white,philips.co.in,Opens
+103,philips-viva-collection-hand-blender,philips-viva-collection-hand-blender.jpg,2,Home & kitchen,Appliances,Philips,Viva Collection hand blender,1,Front on white,philips.co.in,Opens
+104,philips-air-purifier-2000i,philips-air-purifier-2000i.jpg,2,Home & kitchen,Appliances,Philips,Air Purifier 2000i,1,Front on white,philips.co.in,Opens
+105,dyson-v12-detect-slim-vacuum,"dyson-v12-detect-slim-vacuum.jpg, dyson-v12-detect-slim-vacuum-2.jpg, dyson-v12-detect-slim-vacuum-3.jpg",1,Home & kitchen,Appliances,Dyson,V12 Detect Slim vacuum,3,Front on white; back or side; close detail,dyson.in,Blocks automated visits
+106,dyson-purifier-cool-tp07,dyson-purifier-cool-tp07.jpg,2,Home & kitchen,Appliances,Dyson,Purifier Cool TP07,1,Front on white,dyson.in,Blocks automated visits
+107,dyson-v15-detect-vacuum,dyson-v15-detect-vacuum.jpg,2,Home & kitchen,Appliances,Dyson,V15 Detect vacuum,1,Front on white,dyson.in,Blocks automated visits
+108,morphy-richards-25-litre-oven-toaster-grill,"morphy-richards-25-litre-oven-toaster-grill.jpg, morphy-richards-25-litre-oven-toaster-grill-2.jpg, morphy-richards-25-litre-oven-toaster-grill-3.jpg",1,Home & kitchen,Appliances,Morphy Richards,25-litre oven toaster grill,3,Front on white; back or side; close detail,morphyrichardsindia.com,"Busy, not confirmed"
+109,prestige-stylo-750-w-mixer-grinder,prestige-stylo-750-w-mixer-grinder.jpg,1,Home & kitchen,Appliances,Prestige,Stylo V2 750 W mixer grinder,1,Front on white,shop.ttkprestige.com,Opens
+110,preethi-zodiac-mixer-grinder,preethi-zodiac-mixer-grinder.jpg,1,Home & kitchen,Appliances,Preethi,Zodiac mixer grinder,1,Front on white,preethi.in,"Busy, not confirmed"
+111,wonderchef-nutri-blend-mixer,wonderchef-nutri-blend-mixer.jpg,1,Home & kitchen,Appliances,Wonderchef,Nutri-Blend,1,Front on white,wonderchef.com,"Busy, not confirmed"
+112,wonderchef-regalia-espresso-machine,wonderchef-regalia-espresso-machine.jpg,2,Home & kitchen,Appliances,Wonderchef,Regalia espresso machine,1,Front on white,wonderchef.com,"Busy, not confirmed"
+115,kitchenaid-artisan-stand-mixer-4-8-litre,kitchenaid-artisan-stand-mixer-4-8-litre.jpg,1,Home & kitchen,Appliances,KitchenAid,Artisan stand mixer,1,Front on white,kitchenaid.in,"Busy, not confirmed"
+116,nespresso-vertuo-pop-coffee-machine,nespresso-vertuo-pop-coffee-machine.jpg,2,Home & kitchen,Appliances,Nespresso,Vertuo Pop coffee machine,1,Front on white,nespresso.com,Opens
+117,delonghi-dedica-espresso-machine,delonghi-dedica-espresso-machine.jpg,2,Home & kitchen,Appliances,De'Longhi,Dedica espresso machine,1,Front on white,delonghi.com,Address to confirm
+118,havells-prolife-grande-air-fryer,havells-prolife-grande-air-fryer.jpg,2,Home & kitchen,Appliances,Havells,Prolife Grande air fryer,1,Front on white,havells.com,Opens
+119,eureka-forbes-robo-vac-n-mop,eureka-forbes-robo-vac-n-mop.jpg,2,Home & kitchen,Appliances,Eureka Forbes,Robo Vac N Mop,1,Front on white,eurekaforbes.com,Opens
+120,instant-pot-duo-7-in-1-pressure-cooker-5,instant-pot-duo-7-in-1-pressure-cooker-5.jpg,2,Home & kitchen,Appliances,Instant Pot,Duo 7-in-1 pressure cooker,1,Front on white,instantpot.com,Opens
+121,milton-aura-thermosteel-750,"milton-aura-thermosteel-750.jpg, milton-aura-thermosteel-750-2.jpg, milton-aura-thermosteel-750-3.jpg",1,Home & kitchen,Cookware & dining,Milton,Aura Thermosteel 750 ml,3,Front on white; back or side; close detail,milton.in,"Busy, not confirmed"
+122,milton-thermosteel-flip-lid-flask-1-litre,milton-thermosteel-flip-lid-flask-1-litre.jpg,2,Home & kitchen,Cookware & dining,Milton,Thermosteel Flip Lid 1 litre,1,Front on white,milton.in,"Busy, not confirmed"
+123,borosil-vision-glass-set-of-6,"borosil-vision-glass-set-of-6.jpg, borosil-vision-glass-set-of-6-2.jpg, borosil-vision-glass-set-of-6-3.jpg",1,Home & kitchen,Cookware & dining,Borosil,Vision glass set,3,Front on white; back or side; close detail,myborosil.com,"Busy, not confirmed"
+124,borosil-hydra-trek-steel-bottle-700-ml,borosil-hydra-trek-steel-bottle-700-ml.jpg,2,Home & kitchen,Cookware & dining,Borosil,Hydra Trek bottle,1,Front on white,myborosil.com,"Busy, not confirmed"
+125,borosil-glass-mixing-bowls-set-of-3,borosil-glass-mixing-bowls-set-of-3.jpg,2,Home & kitchen,Cookware & dining,Borosil,glass mixing bowl set,1,Front on white,myborosil.com,"Busy, not confirmed"
+126,le-creuset-signature-round-casserole-24-cm,"le-creuset-signature-round-casserole-24-cm.jpg, le-creuset-signature-round-casserole-24-cm-2.jpg, le-creuset-signature-round-casserole-24-cm-3.jpg",1,Home & kitchen,Cookware & dining,Le Creuset,Signature round casserole,3,Front on white; back or side; close detail,lecreuset.in,Opens
+127,le-creuset-stoneware-mug-350-ml,le-creuset-stoneware-mug-350-ml.jpg,2,Home & kitchen,Cookware & dining,Le Creuset,stoneware mug,1,Front on white,lecreuset.in,Opens
+128,hawkins-contura-pressure-cooker-3-litre,hawkins-contura-pressure-cooker-3-litre.jpg,1,Home & kitchen,Cookware & dining,Hawkins,Contura pressure cooker,1,Front on white,hawkinscookers.com,Opens
+130,prestige-svachh-pressure-cooker-3-litre,prestige-svachh-pressure-cooker-3-litre.jpg,1,Home & kitchen,Cookware & dining,Prestige,Svachh pressure cooker,1,Front on white,shop.ttkprestige.com,Opens
+131,stanley-quencher-h2-0-tumbler-1-18-litre,stanley-quencher-h2-0-tumbler-1-18-litre.jpg,1,Home & kitchen,Cookware & dining,Stanley,Quencher H2.0 tumbler,1,Front on white,stanley1913.com,"Busy, not confirmed"
+132,corelle-livingware-dinner-set-14-piece,corelle-livingware-dinner-set-14-piece.jpg,1,Home & kitchen,Cookware & dining,Corelle,Livingware dinner set,1,Front on white,corelle.com,Opens
+134,ellementry-ceramic-serving-bowl,ellementry-ceramic-serving-bowl.jpg,2,Home & kitchen,Cookware & dining,Ellementry,ceramic serving bowl,1,Front on white,ellementry.com,Opens
+135,wonderchef-granite-cookware-set-4-piece,wonderchef-granite-cookware-set-4-piece.jpg,2,Home & kitchen,Cookware & dining,Wonderchef,Granite cookware set,1,Front on white,wonderchef.com,"Busy, not confirmed"
+136,meyer-trivantage-kadhai-24-cm,meyer-trivantage-kadhai-24-cm.jpg,2,Home & kitchen,Cookware & dining,Meyer,Trivantage kadhai,1,Front on white,potsandpans.in,"Busy, not confirmed"
+137,tupperware-aquasafe-bottles-set-of-4,tupperware-aquasafe-bottles-set-of-4.jpg,2,Home & kitchen,Cookware & dining,Tupperware,Aquasafe bottle set,1,Front on white,tupperwareindia.com,"Busy, not confirmed"
+138,bialetti-moka-express-6-cup,bialetti-moka-express-6-cup.jpg,2,Home & kitchen,Cookware & dining,Bialetti,Moka Express 6-cup,1,Front on white,bialetti.com,Opens
+139,victorinox-swiss-classic-kitchen-knife-set,victorinox-swiss-classic-kitchen-knife-set.jpg,2,Home & kitchen,Cookware & dining,Victorinox,Swiss Classic knife set,1,Front on white,victorinox.com,Blocks automated visits
+140,fissler-original-profi-steel-stew-pot-20-cm,fissler-original-profi-steel-stew-pot-20-cm.jpg,2,Home & kitchen,Cookware & dining,Fissler,Original-Profi steel pot,1,Front on white,fissler.com,Opens
+141,philips-smart-wifi-hero,"philips-smart-wifi-hero.jpg, philips-smart-wifi-hero-2.jpg, philips-smart-wifi-hero-3.jpg",1,Home & kitchen,Lighting & décor,Philips,Smart Wi-Fi Hero table lamp,3,Front on white; back or side; close detail,philips.co.in,Opens
+142,philips-hue-go-portable-table-lamp,philips-hue-go-portable-table-lamp.jpg,2,Home & kitchen,Lighting & décor,Philips,Hue Go portable lamp,1,Front on white,philips.co.in,Opens
+143,philips-hue-white-and-colour-starter-kit,philips-hue-white-and-colour-starter-kit.jpg,2,Home & kitchen,Lighting & décor,Philips,Hue White and Colour starter kit,1,Front on white,philips.co.in,Opens
+144,ikea-fado-table-lamp-white,"ikea-fado-table-lamp-white.jpg, ikea-fado-table-lamp-white-2.jpg, ikea-fado-table-lamp-white-3.jpg",1,Home & kitchen,Lighting & décor,IKEA,FADO table lamp,3,Front on white; back or side; close detail,ikea.com/in/en,Opens
+145,ikea-tertial-work-lamp,ikea-tertial-work-lamp.jpg,2,Home & kitchen,Lighting & décor,IKEA,TERTIAL work lamp,1,Front on white,ikea.com/in/en,Opens
+146,ikea-sinnerlig-pendant-lamp,ikea-sinnerlig-pendant-lamp.jpg,2,Home & kitchen,Lighting & décor,IKEA,SINNERLIG pendant,1,Front on white,ikea.com/in/en,Opens
+147,ikea-stockholm-cushion-cover,ikea-stockholm-cushion-cover.jpg,2,Home & kitchen,Lighting & décor,IKEA,STOCKHOLM cushion cover,1,Front on white,ikea.com/in/en,Opens
+148,ugaoo-fiddle-leaf-fig,"ugaoo-fiddle-leaf-fig.jpg, ugaoo-fiddle-leaf-fig-2.jpg, ugaoo-fiddle-leaf-fig-3.jpg",1,Home & kitchen,Lighting & décor,Ugaoo,fiddle leaf fig,3,Front on white; back or side; close detail,ugaoo.com,"Busy, not confirmed"
+149,ugaoo-aloe-vera,ugaoo-aloe-vera.jpg,2,Home & kitchen,Lighting & décor,Ugaoo,aloe vera in ceramic pot,1,Front on white,ugaoo.com,"Busy, not confirmed"
+150,ugaoo-peace-lily-in-a-self-watering-pot,ugaoo-peace-lily-in-a-self-watering-pot.jpg,2,Home & kitchen,Lighting & décor,Ugaoo,peace lily,1,Front on white,ugaoo.com,"Busy, not confirmed"
+151,ugaoo-snake-plant-in-a-white-pot,ugaoo-snake-plant-in-a-white-pot.jpg,2,Home & kitchen,Lighting & décor,Ugaoo,snake plant,1,Front on white,ugaoo.com,"Busy, not confirmed"
+152,yankee-candle-clean-cotton-large-jar-candle,yankee-candle-clean-cotton-large-jar-candle.jpg,1,Home & kitchen,Lighting & décor,Yankee Candle,Clean Cotton large jar,1,Front on white,yankeecandle.in,Address to confirm
+153,yankee-candle-pink-sands-large-jar-candle,yankee-candle-pink-sands-large-jar-candle.jpg,2,Home & kitchen,Lighting & décor,Yankee Candle,Pink Sands large jar,1,Front on white,yankeecandle.in,Address to confirm
+154,chumbak-printed-cushion-covers-set-of-2,chumbak-printed-cushion-covers-set-of-2.jpg,1,Home & kitchen,Lighting & décor,Chumbak,printed cushion set,1,Front on white,chumbak.com,Opens
+155,ellementry-ceramic-table-planter,ellementry-ceramic-table-planter.jpg,1,Home & kitchen,Lighting & décor,Ellementry,ceramic planter,1,Front on white,ellementry.com,Opens
+156,nestasia-ceramic-vase-white,nestasia-ceramic-vase-white.jpg,1,Home & kitchen,Lighting & décor,Nestasia,ceramic vase,1,Front on white,nestasia.in,Blocks automated visits
+157,nestasia-cotton-table-runner,nestasia-cotton-table-runner.jpg,2,Home & kitchen,Lighting & décor,Nestasia,table runner,1,Front on white,nestasia.in,Blocks automated visits
+158,home-centre-round-wall-mirror,home-centre-round-wall-mirror.jpg,1,Home & kitchen,Lighting & décor,Home Centre,wall mirror,1,Front on white,homecentre.in,Opens
+161,titan-edge-ceramic-watch,"titan-edge-ceramic-watch.jpg, titan-edge-ceramic-watch-2.jpg, titan-edge-ceramic-watch-3.jpg",1,Fashion,Watches,Titan,Edge Ceramic,3,Front on white; back or side; close detail,titan.co.in,Blocks automated visits
+162,titan-raga-viva-watch,titan-raga-viva-watch.jpg,2,Fashion,Watches,Titan,Raga Viva,1,Front on white,titan.co.in,Blocks automated visits
+163,titan-neo-splash-chronograph,titan-neo-splash-chronograph.jpg,2,Fashion,Watches,Titan,Neo Splash chronograph,1,Front on white,titan.co.in,Blocks automated visits
+164,fossil-grant-chronograph-leather-strap,"fossil-grant-chronograph-leather-strap.jpg, fossil-grant-chronograph-leather-strap-2.jpg, fossil-grant-chronograph-leather-strap-3.jpg",1,Fashion,Watches,Fossil,Grant chronograph,3,Front on white; back or side; close detail,fossil.in,Blocks automated visits
+165,fossil-carlie-watch,fossil-carlie-watch.jpg,2,Fashion,Watches,Fossil,Carlie,1,Front on white,fossil.in,Blocks automated visits
+166,casio-vintage-a158wa,"casio-vintage-a158wa.jpg, casio-vintage-a158wa-2.jpg, casio-vintage-a158wa-3.jpg",1,Fashion,Watches,Casio,Vintage A158WA,3,Front on white; back or side; close detail,casio.com/in,Blocks automated visits
+167,casio-g-shock-ga-2100,casio-g-shock-ga-2100.jpg,2,Fashion,Watches,Casio,G-Shock GA-2100,1,Front on white,casio.com/in,Blocks automated visits
+168,casio-edifice-efr-526-chronograph,casio-edifice-efr-526-chronograph.jpg,2,Fashion,Watches,Casio,Edifice EFR-526,1,Front on white,casio.com/in,Blocks automated visits
+169,tissot-prx-quartz-40-mm,tissot-prx-quartz-40-mm.jpg,1,Fashion,Watches,Tissot,PRX Quartz,1,Front on white,tissotwatches.com,Opens
+170,tissot-le-locle-powermatic-80,tissot-le-locle-powermatic-80.jpg,2,Fashion,Watches,Tissot,Le Locle Powermatic 80,1,Front on white,tissotwatches.com,Opens
+171,tissot-t-touch-connect-solar,tissot-t-touch-connect-solar.jpg,2,Fashion,Watches,Tissot,T-Touch Connect,1,Front on white,tissotwatches.com,Opens
+172,seiko-5-sports-srpd-automatic,seiko-5-sports-srpd-automatic.jpg,1,Fashion,Watches,Seiko,5 Sports SRPD,1,Front on white,seikowatches.co.in,"Busy, not confirmed"
+173,seiko-presage-cocktail-time,seiko-presage-cocktail-time.jpg,2,Fashion,Watches,Seiko,Presage Cocktail Time,1,Front on white,seikowatches.co.in,"Busy, not confirmed"
+174,citizen-eco-drive-promaster-diver,citizen-eco-drive-promaster-diver.jpg,1,Fashion,Watches,Citizen,Eco-Drive Promaster,1,Front on white,citizenwatches.co.in,Opens
+175,daniel-wellington-petite-sterling-watch,daniel-wellington-petite-sterling-watch.jpg,1,Fashion,Watches,Daniel Wellington,Petite Sterling,1,Front on white,danielwellington.com,Opens
+176,swatch-big-bold-watch,swatch-big-bold-watch.jpg,1,Fashion,Watches,Swatch,Big Bold,1,Front on white,swatch.com,Opens
+177,swatch-skin-classic-watch,swatch-skin-classic-watch.jpg,2,Fashion,Watches,Swatch,Skin Classic,1,Front on white,swatch.com,Opens
+178,fastrack-reflex-analogue-watch,fastrack-reflex-analogue-watch.jpg,2,Fashion,Watches,Fastrack,Reflex analogue,1,Front on white,fastrack.in,Blocks automated visits
+179,michael-kors-lexington-chronograph,michael-kors-lexington-chronograph.jpg,2,Fashion,Watches,Michael Kors,Lexington,1,Front on white,michaelkors.global,Blocks automated visits
+180,longines-hydroconquest-automatic,longines-hydroconquest-automatic.jpg,2,Fashion,Watches,Longines,HydroConquest,1,Front on white,longines.com,Opens
+181,nike-air-max-1,"nike-air-max-1.jpg, nike-air-max-1-2.jpg, nike-air-max-1-3.jpg",1,Fashion,Footwear,Nike,Air Max 1,3,Front on white; back or side; close detail,nike.com/in,Blocks automated visits
+182,nike-air-force-1-07-sneakers,nike-air-force-1-07-sneakers.jpg,2,Fashion,Footwear,Nike,Air Force 1 '07,1,Front on white,nike.com/in,Blocks automated visits
+183,nike-pegasus-41-running-shoes,nike-pegasus-41-running-shoes.jpg,2,Fashion,Footwear,Nike,Pegasus 41,1,Front on white,nike.com/in,Blocks automated visits
+184,nike-dunk-low-sneakers,nike-dunk-low-sneakers.jpg,2,Fashion,Footwear,Nike,Dunk Low,1,Front on white,nike.com/in,Blocks automated visits
+185,nike-air-jordan-1-low-sneakers,nike-air-jordan-1-low-sneakers.jpg,2,Fashion,Footwear,Nike,Air Jordan 1 Low,1,Front on white,nike.com/in,Blocks automated visits
+186,adidas-samba-og-shoes,"adidas-samba-og-shoes.jpg, adidas-samba-og-shoes-2.jpg, adidas-samba-og-shoes-3.jpg",1,Fashion,Footwear,adidas,Samba OG,3,Front on white; back or side; close detail,adidas.co.in,Blocks automated visits
+187,adidas-ultraboost-light-running-shoes,adidas-ultraboost-light-running-shoes.jpg,2,Fashion,Footwear,adidas,Ultraboost Light,1,Front on white,adidas.co.in,Blocks automated visits
+188,adidas-gazelle-shoes,adidas-gazelle-shoes.jpg,2,Fashion,Footwear,adidas,Gazelle,1,Front on white,adidas.co.in,Blocks automated visits
+189,adidas-stan-smith-shoes,adidas-stan-smith-shoes.jpg,2,Fashion,Footwear,adidas,Stan Smith,1,Front on white,adidas.co.in,Blocks automated visits
+190,puma-softride-enzo,"puma-softride-enzo.jpg, puma-softride-enzo-2.jpg, puma-softride-enzo-3.jpg",1,Fashion,Footwear,Puma,Softride Enzo,3,Front on white; back or side; close detail,in.puma.com,Opens
+191,puma-velocity-nitro-3-running-shoes,puma-velocity-nitro-3-running-shoes.jpg,2,Fashion,Footwear,Puma,Velocity Nitro 3,1,Front on white,in.puma.com,Opens
+192,puma-suede-classic-sneakers,puma-suede-classic-sneakers.jpg,2,Fashion,Footwear,Puma,Suede Classic,1,Front on white,in.puma.com,Opens
+193,new-balance-997h,new-balance-997h.jpg,1,Fashion,Footwear,New Balance,997H,1,Front on white,newbalance.co.in,Address to confirm
+194,new-balance-574-sneakers,new-balance-574-sneakers.jpg,2,Fashion,Footwear,New Balance,574,1,Front on white,newbalance.co.in,Address to confirm
+195,new-balance-fresh-foam-x-1080-running-shoes,new-balance-fresh-foam-x-1080-running-shoes.jpg,2,Fashion,Footwear,New Balance,Fresh Foam 1080,1,Front on white,newbalance.co.in,Address to confirm
+196,asics-gel-kayano-31-running-shoes,asics-gel-kayano-31-running-shoes.jpg,1,Fashion,Footwear,ASICS,Gel-Kayano 31,1,Front on white,asics.co.in,Opens
+197,asics-gel-nimbus-26-running-shoes,asics-gel-nimbus-26-running-shoes.jpg,2,Fashion,Footwear,ASICS,Gel-Nimbus 26,1,Front on white,asics.co.in,Opens
+198,skechers-go-walk-7-walking-shoes,skechers-go-walk-7-walking-shoes.jpg,1,Fashion,Footwear,Skechers,Go Walk 7,1,Front on white,skechers.in,Opens
+199,crocs-classic-clog,crocs-classic-clog.jpg,1,Fashion,Footwear,Crocs,Classic Clog,1,Front on white,crocs.in,Opens
+200,birkenstock-arizona-sandals-black,birkenstock-arizona-sandals-black.jpg,1,Fashion,Footwear,Birkenstock,"Arizona, black",1,Front on white,birkenstock.in,Opens
+201,coach-sydney-satchel,"coach-sydney-satchel.jpg, coach-sydney-satchel-2.jpg, coach-sydney-satchel-3.jpg",1,Fashion,Bags & wallets,Coach,Sydney satchel,3,Front on white; back or side; close detail,coach.com,Blocks automated visits
+202,coach-tabby-shoulder-bag-26,coach-tabby-shoulder-bag-26.jpg,2,Fashion,Bags & wallets,Coach,Tabby shoulder bag,1,Front on white,coach.com,Blocks automated visits
+203,coach-willow-tote,coach-willow-tote.jpg,2,Fashion,Bags & wallets,Coach,Willow tote,1,Front on white,coach.com,Blocks automated visits
+204,kate-spade-round-crossbody,"kate-spade-round-crossbody.jpg, kate-spade-round-crossbody-2.jpg, kate-spade-round-crossbody-3.jpg",1,Fashion,Bags & wallets,Kate Spade,round crossbody,3,Front on white; back or side; close detail,katespade.com,Blocks automated visits
+205,kate-spade-knott-medium-satchel,kate-spade-knott-medium-satchel.jpg,2,Fashion,Bags & wallets,Kate Spade,Knott medium satchel,1,Front on white,katespade.com,Blocks automated visits
+206,michael-kors-jet-set-travel-tote,"michael-kors-jet-set-travel-tote.jpg, michael-kors-jet-set-travel-tote-2.jpg, michael-kors-jet-set-travel-tote-3.jpg",1,Fashion,Bags & wallets,Michael Kors,Jet Set tote,3,Front on white; back or side; close detail,michaelkors.global,Blocks automated visits
+207,michael-kors-mercer-crossbody-bag,michael-kors-mercer-crossbody-bag.jpg,2,Fashion,Bags & wallets,Michael Kors,Mercer crossbody,1,Front on white,michaelkors.global,Blocks automated visits
+208,hidesign-leather-work-bag-black,hidesign-leather-work-bag-black.jpg,1,Fashion,Bags & wallets,Hidesign,"leather work bag, black",1,Front on white,hidesign.com,Opens
+209,hidesign-leather-bifold-wallet-black,hidesign-leather-bifold-wallet-black.jpg,2,Fashion,Bags & wallets,Hidesign,"bifold wallet, black",1,Front on white,hidesign.com,Opens
+210,lavie-betula-satchel,lavie-betula-satchel.jpg,1,Fashion,Bags & wallets,Lavie,Betula satchel,1,Front on white,lavieworld.com,"Busy, not confirmed"
+211,lavie-sherry-tote,lavie-sherry-tote.jpg,2,Fashion,Bags & wallets,Lavie,Sherry tote,1,Front on white,lavieworld.com,"Busy, not confirmed"
+212,caprese-nora-large-tote,caprese-nora-large-tote.jpg,1,Fashion,Bags & wallets,Caprese,"Nora large tote, green",1,Front on white,vipbags.com,Opens
+214,baggit-everyday-hobo-bag,baggit-everyday-hobo-bag.jpg,1,Fashion,Bags & wallets,Baggit,hobo bag,1,Front on white,baggit.com,Opens
+215,da-milano-leather-laptop-bag,da-milano-leather-laptop-bag.jpg,1,Fashion,Bags & wallets,Da Milano,leather laptop bag,1,Front on white,damilano.com,Opens
+216,tommy-hilfiger-leather-bifold-wallet,tommy-hilfiger-leather-bifold-wallet.jpg,2,Fashion,Bags & wallets,Tommy Hilfiger,leather bifold wallet,1,Front on white,tommyhilfiger.nnnow.com,Opens
+217,tommy-hilfiger-crossbody-bag,tommy-hilfiger-crossbody-bag.jpg,2,Fashion,Bags & wallets,Tommy Hilfiger,crossbody bag,1,Front on white,tommyhilfiger.nnnow.com,Opens
+218,levis-leather-bifold-wallet,levis-leather-bifold-wallet.jpg,2,Fashion,Bags & wallets,Levi's,leather bifold wallet,1,Front on white,levi.in,"Busy, not confirmed"
+219,fossil-derrick-leather-wallet,fossil-derrick-leather-wallet.jpg,2,Fashion,Bags & wallets,Fossil,Derrick wallet,1,Front on white,fossil.in,Blocks automated visits
+220,guess-noelle-crossbody-bag,guess-noelle-crossbody-bag.jpg,2,Fashion,Bags & wallets,Guess,Noelle crossbody,1,Front on white,guess.in,Opens
+221,ray-ban-aviator-classic-sunglasses,"ray-ban-aviator-classic-sunglasses.jpg, ray-ban-aviator-classic-sunglasses-2.jpg, ray-ban-aviator-classic-sunglasses-3.jpg",1,Fashion,Jewellery & accessories,Ray-Ban,Aviator Classic,3,Front on white; back or side; close detail,india.ray-ban.com,Blocks automated visits
+222,ray-ban-original-wayfarer-sunglasses,ray-ban-original-wayfarer-sunglasses.jpg,2,Fashion,Jewellery & accessories,Ray-Ban,Wayfarer,1,Front on white,india.ray-ban.com,Blocks automated visits
+223,ray-ban-meta-wayfarer-smart-glasses,ray-ban-meta-wayfarer-smart-glasses.jpg,2,Fashion,Jewellery & accessories,Ray-Ban,Meta Wayfarer smart glasses,1,Front on white,india.ray-ban.com,Blocks automated visits
+224,oakley-holbrook-sunglasses,"oakley-holbrook-sunglasses.jpg, oakley-holbrook-sunglasses-2.jpg, oakley-holbrook-sunglasses-3.jpg",1,Fashion,Jewellery & accessories,Oakley,Holbrook,3,Front on white; back or side; close detail,oakley.com,Blocks automated visits
+225,vincent-chase-aviator-sunglasses,"vincent-chase-aviator-sunglasses.jpg, vincent-chase-aviator-sunglasses-2.jpg, vincent-chase-aviator-sunglasses-3.jpg",1,Fashion,Jewellery & accessories,Vincent Chase,aviator sunglasses,3,Front on white; back or side; close detail,lenskart.com,Opens
+226,fastrack-wayfarer-sunglasses,fastrack-wayfarer-sunglasses.jpg,1,Fashion,Jewellery & accessories,Fastrack,wayfarer sunglasses,1,Front on white,fastrack.in,Blocks automated visits
+227,swarovski-matrix-tennis-bracelet,swarovski-matrix-tennis-bracelet.jpg,1,Fashion,Jewellery & accessories,Swarovski,Matrix tennis bracelet,1,Front on white,swarovski.com,Blocks automated visits
+228,swarovski-attract-stud-earrings,swarovski-attract-stud-earrings.jpg,2,Fashion,Jewellery & accessories,Swarovski,Attract stud earrings,1,Front on white,swarovski.com,Blocks automated visits
+229,swarovski-infinity-heart-necklace,swarovski-infinity-heart-necklace.jpg,2,Fashion,Jewellery & accessories,Swarovski,Infinity necklace,1,Front on white,swarovski.com,Blocks automated visits
+230,pandora-moments-snake-chain-bracelet,pandora-moments-snake-chain-bracelet.jpg,1,Fashion,Jewellery & accessories,Pandora,Moments snake chain bracelet,1,Front on white,pandora.net,Opens
+231,pandora-sparkling-halo-ring,pandora-sparkling-halo-ring.jpg,2,Fashion,Jewellery & accessories,Pandora,Sparkling Halo ring,1,Front on white,pandora.net,Opens
+232,tanishq-gold-stud-earrings-22-kt,tanishq-gold-stud-earrings-22-kt.jpg,1,Fashion,Jewellery & accessories,Tanishq,gold stud earrings,1,Front on white,tanishq.co.in,Blocks automated visits
+233,caratlane-diamond-pendant-18-kt-gold,caratlane-diamond-pendant-18-kt-gold.jpg,1,Fashion,Jewellery & accessories,CaratLane,diamond pendant,1,Front on white,caratlane.com,Blocks automated visits
+234,caratlane-butterfly-earrings-18-kt-gold,caratlane-butterfly-earrings-18-kt-gold.jpg,2,Fashion,Jewellery & accessories,CaratLane,Butterfly earrings,1,Front on white,caratlane.com,Blocks automated visits
+236,giva-silver-pendant-set,giva-silver-pendant-set.jpg,2,Fashion,Jewellery & accessories,Giva,silver pendant set,1,Front on white,giva.co,Opens
+237,giva-silver-anklet,giva-silver-anklet.jpg,2,Fashion,Jewellery & accessories,Giva,silver anklet,1,Front on white,giva.co,Opens
+238,puma-essentials-cap,puma-essentials-cap.jpg,2,Fashion,Jewellery & accessories,Puma,Essentials cap,1,Front on white,in.puma.com,Opens
+239,tommy-hilfiger-reversible-leather-belt-black,tommy-hilfiger-reversible-leather-belt-black.jpg,2,Fashion,Jewellery & accessories,Tommy Hilfiger,"reversible leather belt, black",1,Front on white,tommyhilfiger.nnnow.com,Opens
+241,dior-sauvage-eau-de-toilette-100-ml,"dior-sauvage-eau-de-toilette-100-ml.jpg, dior-sauvage-eau-de-toilette-100-ml-2.jpg, dior-sauvage-eau-de-toilette-100-ml-3.jpg",1,Beauty & wellness,Fragrance,Dior,Sauvage Eau de Toilette,3,Front on white; back or side; close detail,dior.com,Blocks automated visits
+242,dior-miss-dior-eau-de-parfum-50-ml,dior-miss-dior-eau-de-parfum-50-ml.jpg,2,Beauty & wellness,Fragrance,Dior,Miss Dior,1,Front on white,dior.com,Blocks automated visits
+243,chanel-bleu-de-chanel-eau-de-parfum-100-ml,"chanel-bleu-de-chanel-eau-de-parfum-100-ml.jpg, chanel-bleu-de-chanel-eau-de-parfum-100-ml-2.jpg, chanel-bleu-de-chanel-eau-de-parfum-100-ml-3.jpg",1,Beauty & wellness,Fragrance,Chanel,Bleu de Chanel,3,Front on white; back or side; close detail,chanel.com,Blocks automated visits
+244,chanel-coco-mademoiselle-eau-de-parfum-50-ml,chanel-coco-mademoiselle-eau-de-parfum-50-ml.jpg,2,Beauty & wellness,Fragrance,Chanel,Coco Mademoiselle,1,Front on white,chanel.com,Blocks automated visits
+245,versace-bright-crystal-eau-de-toilette-90-ml,"versace-bright-crystal-eau-de-toilette-90-ml.jpg, versace-bright-crystal-eau-de-toilette-90-ml-2.jpg, versace-bright-crystal-eau-de-toilette-90-ml-3.jpg",1,Beauty & wellness,Fragrance,Versace,Bright Crystal,3,Front on white; back or side; close detail,versace.com,Blocks automated visits
+246,versace-dylan-blue-eau-de-toilette-100-ml,versace-dylan-blue-eau-de-toilette-100-ml.jpg,2,Beauty & wellness,Fragrance,Versace,Dylan Blue,1,Front on white,versace.com,Blocks automated visits
+247,calvin-klein-ck-one-eau-de-toilette-100-ml,calvin-klein-ck-one-eau-de-toilette-100-ml.jpg,1,Beauty & wellness,Fragrance,Calvin Klein,CK One,1,Front on white,calvinklein.com,Address to confirm
+248,calvin-klein-eternity-for-men-100-ml,calvin-klein-eternity-for-men-100-ml.jpg,2,Beauty & wellness,Fragrance,Calvin Klein,Eternity for Men,1,Front on white,calvinklein.com,Address to confirm
+249,skinn-titan-celeste,skinn-titan-celeste.jpg,1,Beauty & wellness,Fragrance,Skinn by Titan,Celeste,1,Front on white,skinn.in,Blocks automated visits
+250,skinn-by-titan-raw-eau-de-parfum-for-men,skinn-by-titan-raw-eau-de-parfum-for-men.jpg,2,Beauty & wellness,Fragrance,Skinn by Titan,Raw,1,Front on white,skinn.in,Blocks automated visits
+251,skinn-by-titan-nude-eau-de-parfum-for-women,skinn-by-titan-nude-eau-de-parfum-for-women.jpg,2,Beauty & wellness,Fragrance,Skinn by Titan,Nude,1,Front on white,skinn.in,Blocks automated visits
+252,davidoff-cool-water-eau-de-toilette-125-ml,davidoff-cool-water-eau-de-toilette-125-ml.jpg,1,Beauty & wellness,Fragrance,Davidoff,Cool Water,1,Front on white,zinodavidoff.com,Opens
+253,jo-malone-london-english-pear-and-freesia-cologne-50,jo-malone-london-english-pear-and-freesia-cologne-50.jpg,1,Beauty & wellness,Fragrance,Jo Malone London,English Pear & Freesia,1,Front on white,jomalone.in,Opens
+254,gucci-flora-gorgeous-gardenia-100-ml,gucci-flora-gorgeous-gardenia-100-ml.jpg,1,Beauty & wellness,Fragrance,Gucci,"Flora Gorgeous Gardenia, 100 ml",1,Front on white,gucci.com,Opens
+255,hugo-boss-boss-bottled-eau-de-toilette-100-ml,hugo-boss-boss-bottled-eau-de-toilette-100-ml.jpg,2,Beauty & wellness,Fragrance,Hugo Boss,Boss Bottled,1,Front on white,hugoboss.com,Blocks automated visits
+256,armani-acqua-di-gio-eau-de-toilette-100-ml,armani-acqua-di-gio-eau-de-toilette-100-ml.jpg,2,Beauty & wellness,Fragrance,Armani,Acqua di Giò,1,Front on white,armanibeauty.com,Blocks automated visits
+257,armani-my-way-eau-de-parfum-50-ml,armani-my-way-eau-de-parfum-50-ml.jpg,2,Beauty & wellness,Fragrance,Armani,My Way,1,Front on white,armanibeauty.com,Blocks automated visits
+258,forest-essentials-jasmine-and-saffron-body-mist-130-ml,forest-essentials-jasmine-and-saffron-body-mist-130-ml.jpg,2,Beauty & wellness,Fragrance,Forest Essentials,"Jasmine and Saffron body mist, 130 ml",1,Front on white,forestessentialsindia.com,Opens
+260,adidas-vibes-chill-zone-edp,adidas-vibes-chill-zone-edp.jpg,2,Beauty & wellness,Fragrance,adidas,Vibes Chill Zone,1,Front on white,adidas.co.in,Blocks automated visits
+261,dyson-airwrap-multi-styler,"dyson-airwrap-multi-styler.jpg, dyson-airwrap-multi-styler-2.jpg, dyson-airwrap-multi-styler-3.jpg",1,Beauty & wellness,Hair & grooming,Dyson,Airwrap,3,Front on white; back or side; close detail,dyson.in,Blocks automated visits
+262,dyson-supersonic-hair-dryer,dyson-supersonic-hair-dryer.jpg,2,Beauty & wellness,Hair & grooming,Dyson,Supersonic hair dryer,1,Front on white,dyson.in,Blocks automated visits
+263,dyson-airstrait-straightener,dyson-airstrait-straightener.jpg,2,Beauty & wellness,Hair & grooming,Dyson,Airstrait straightener,1,Front on white,dyson.in,Blocks automated visits
+264,philips-oneblade-trimmer-and-shaver,"philips-oneblade-trimmer-and-shaver.jpg, philips-oneblade-trimmer-and-shaver-2.jpg, philips-oneblade-trimmer-and-shaver-3.jpg",1,Beauty & wellness,Hair & grooming,Philips,OneBlade,3,Front on white; back or side; close detail,philips.co.in,Opens
+265,philips-series-9000-electric-shaver,philips-series-9000-electric-shaver.jpg,2,Beauty & wellness,Hair & grooming,Philips,Series 9000 shaver,1,Front on white,philips.co.in,Opens
+266,philips-heated-hair-straightener-brush,philips-heated-hair-straightener-brush.jpg,2,Beauty & wellness,Hair & grooming,Philips,hair straightener brush,1,Front on white,philips.co.in,Opens
+267,philips-multigroom-7000,philips-multigroom-7000.jpg,2,Beauty & wellness,Hair & grooming,Philips,Multigroom 7000,1,Front on white,philips.co.in,Opens
+268,philips-lumea-ipl-hair-removal,philips-lumea-ipl-hair-removal.jpg,2,Beauty & wellness,Hair & grooming,Philips,Lumea IPL,1,Front on white,philips.co.in,Opens
+269,braun-series-9-pro-electric-shaver,"braun-series-9-pro-electric-shaver.jpg, braun-series-9-pro-electric-shaver-2.jpg, braun-series-9-pro-electric-shaver-3.jpg",1,Beauty & wellness,Hair & grooming,Braun,Series 9 Pro shaver,3,Front on white; back or side; close detail,in.braun.com,Opens
+270,braun-silk-epil-9-epilator,braun-silk-epil-9-epilator.jpg,2,Beauty & wellness,Hair & grooming,Braun,Silk-épil 9,1,Front on white,in.braun.com,Opens
+271,oral-b-io-series-5-electric-toothbrush,oral-b-io-series-5-electric-toothbrush.jpg,1,Beauty & wellness,Hair & grooming,Oral-B,iO Series 5 toothbrush,1,Front on white,oralb.co.in,Address to confirm
+273,vega-professional-hair-dryer,vega-professional-hair-dryer.jpg,1,Beauty & wellness,Hair & grooming,Vega,Pro hair dryer,1,Front on white,vega.co.in,Opens
+275,vega-pro-clip-cordless-hair-clipper,vega-pro-clip-cordless-hair-clipper.jpg,1,Beauty & wellness,Hair & grooming,Vega,Professional Pro Clip cordless hair clipper,1,Front on white,vegaindia.com,Opens
+276,gillette-labs-exfoliating-razor,gillette-labs-exfoliating-razor.jpg,1,Beauty & wellness,Hair & grooming,Gillette,Labs razor,1,Front on white,gillette.co.in,Opens
+277,bombay-shaving-company-shaving-kit,bombay-shaving-company-shaving-kit.jpg,1,Beauty & wellness,Hair & grooming,Bombay Shaving Company,shaving kit,1,Front on white,bombayshavingcompany.com,Opens
+278,beardo-beard-trimmer,beardo-beard-trimmer.jpg,2,Beauty & wellness,Hair & grooming,Beardo,trimmer,1,Front on white,beardo.in,Opens
+279,havells-compact-hair-dryer,havells-compact-hair-dryer.jpg,2,Beauty & wellness,Hair & grooming,Havells,compact hair dryer,1,Front on white,havells.com,Opens
+280,panasonic-beard-and-hair-trimmer,panasonic-beard-and-hair-trimmer.jpg,2,Beauty & wellness,Hair & grooming,Panasonic,beard trimmer,1,Front on white,panasonic.com/in,Blocks automated visits
+281,kama-kumkumadi-oil,"kama-kumkumadi-oil.jpg, kama-kumkumadi-oil-2.jpg, kama-kumkumadi-oil-3.jpg",1,Beauty & wellness,Skincare,Kama Ayurveda,Kumkumadi face oil,3,Front on white; back or side; close detail,kamaayurveda.in,Opens
+282,kama-ayurveda-pure-rose-water-200-ml,kama-ayurveda-pure-rose-water-200-ml.jpg,2,Beauty & wellness,Skincare,Kama Ayurveda,Pure Rose Water,1,Front on white,kamaayurveda.in,Opens
+283,forest-essentials-soundarya-radiance-cream-50-g,"forest-essentials-soundarya-radiance-cream-50-g.jpg, forest-essentials-soundarya-radiance-cream-50-g-2.jpg, forest-essentials-soundarya-radiance-cream-50-g-3.jpg",1,Beauty & wellness,Skincare,Forest Essentials,Soundarya cream,3,Front on white; back or side; close detail,forestessentialsindia.com,Blocks automated visits
+284,forest-essentials-facial-tonic-mist-130-ml,forest-essentials-facial-tonic-mist-130-ml.jpg,2,Beauty & wellness,Skincare,Forest Essentials,Facial Tonic Mist,1,Front on white,forestessentialsindia.com,Blocks automated visits
+285,minimalist-10-vitamin-c-face-serum-30-ml,"minimalist-10-vitamin-c-face-serum-30-ml.jpg, minimalist-10-vitamin-c-face-serum-30-ml-2.jpg, minimalist-10-vitamin-c-face-serum-30-ml-3.jpg",1,Beauty & wellness,Skincare,Minimalist,10% Vitamin C serum,3,Front on white; back or side; close detail,beminimalist.co,Opens
+286,minimalist-10-niacinamide-face-serum-30-ml,minimalist-10-niacinamide-face-serum-30-ml.jpg,2,Beauty & wellness,Skincare,Minimalist,10% Niacinamide serum,1,Front on white,beminimalist.co,Opens
+287,the-ordinary-hyaluronic-acid-2-b5-30-ml,the-ordinary-hyaluronic-acid-2-b5-30-ml.jpg,1,Beauty & wellness,Skincare,The Ordinary,Hyaluronic Acid 2% + B5,1,Front on white,theordinary.com,Opens
+288,the-ordinary-glycolic-acid-7-toning-solution-240-ml,the-ordinary-glycolic-acid-7-toning-solution-240-ml.jpg,2,Beauty & wellness,Skincare,The Ordinary,Glycolic Acid toner,1,Front on white,theordinary.com,Opens
+289,clinique-moisture-surge-100h-50-ml,clinique-moisture-surge-100h-50-ml.jpg,1,Beauty & wellness,Skincare,Clinique,Moisture Surge,1,Front on white,clinique.in,Opens
+290,clinique-dramatically-different-lotion-125-ml,clinique-dramatically-different-lotion-125-ml.jpg,2,Beauty & wellness,Skincare,Clinique,Dramatically Different lotion,1,Front on white,clinique.in,Opens
+291,estee-lauder-advanced-night-repair-serum-30-ml,estee-lauder-advanced-night-repair-serum-30-ml.jpg,1,Beauty & wellness,Skincare,Estée Lauder,Advanced Night Repair,1,Front on white,esteelauder.in,Opens
+292,loreal-paris-revitalift-hyaluronic-acid-serum-30-ml,loreal-paris-revitalift-hyaluronic-acid-serum-30-ml.jpg,1,Beauty & wellness,Skincare,L'Oréal Paris,Revitalift hyaluronic serum,1,Front on white,lorealparis.co.in,Opens
+293,cetaphil-gentle-skin-cleanser-250-ml,cetaphil-gentle-skin-cleanser-250-ml.jpg,1,Beauty & wellness,Skincare,Cetaphil,Gentle Skin Cleanser,1,Front on white,cetaphil.in,Opens
+294,cerave-moisturising-cream-340-g,cerave-moisturising-cream-340-g.jpg,2,Beauty & wellness,Skincare,CeraVe,Moisturising Cream,1,Front on white,cerave.in,Address to confirm
+295,neutrogena-hydro-boost-water-gel-50-g,neutrogena-hydro-boost-water-gel-50-g.jpg,2,Beauty & wellness,Skincare,Neutrogena,Hydro Boost gel,1,Front on white,neutrogena.in,Blocks automated visits
+296,laneige-lip-sleeping-mask-20-g,laneige-lip-sleeping-mask-20-g.jpg,2,Beauty & wellness,Skincare,Laneige,Lip Sleeping Mask,1,Front on white,laneige.com,Opens
+299,kiehls-ultra-facial-cream-50-ml,kiehls-ultra-facial-cream-50-ml.jpg,2,Beauty & wellness,Skincare,Kiehl's,Ultra Facial Cream,1,Front on white,kiehls.in,Opens
+301,loreal-lash-paradise,"loreal-lash-paradise.jpg, loreal-lash-paradise-2.jpg, loreal-lash-paradise-3.jpg",1,Beauty & wellness,Makeup,L'Oréal Paris,Lash Paradise mascara,3,Front on white; back or side; close detail,lorealparis.co.in,Opens
+302,loreal-paris-infallible-24h-foundation-30-ml,loreal-paris-infallible-24h-foundation-30-ml.jpg,2,Beauty & wellness,Makeup,L'Oréal Paris,Infallible foundation,1,Front on white,lorealparis.co.in,Opens
+303,lakme-9to5-lipstick,"lakme-9to5-lipstick.jpg, lakme-9to5-lipstick-2.jpg, lakme-9to5-lipstick-3.jpg",1,Beauty & wellness,Makeup,Lakmé,9to5 Primer + Matte lipstick,3,Front on white; back or side; close detail,lakmeindia.com,"Busy, not confirmed"
+304,lakme-eyeconic-kajal-black,lakme-eyeconic-kajal-black.jpg,2,Beauty & wellness,Makeup,Lakmé,Eyeconic kajal,1,Front on white,lakmeindia.com,"Busy, not confirmed"
+305,lakme-absolute-matte-compact,lakme-absolute-matte-compact.jpg,2,Beauty & wellness,Makeup,Lakmé,Absolute compact,1,Front on white,lakmeindia.com,"Busy, not confirmed"
+306,mac-ruby-woo-matte-lipstick,"mac-ruby-woo-matte-lipstick.jpg, mac-ruby-woo-matte-lipstick-2.jpg, mac-ruby-woo-matte-lipstick-3.jpg",1,Beauty & wellness,Makeup,MAC,Ruby Woo lipstick,3,Front on white; back or side; close detail,maccosmetics.in,Opens
+307,mac-studio-fix-powder-plus-foundation,mac-studio-fix-powder-plus-foundation.jpg,2,Beauty & wellness,Makeup,MAC,Studio Fix powder,1,Front on white,maccosmetics.in,Opens
+308,mac-prep-prime-fix-setting-spray-100-ml,mac-prep-prime-fix-setting-spray-100-ml.jpg,2,Beauty & wellness,Makeup,MAC,Prep + Prime Fix+,1,Front on white,maccosmetics.in,Opens
+309,maybelline-superstay-matte-ink-liquid-lipstick,maybelline-superstay-matte-ink-liquid-lipstick.jpg,1,Beauty & wellness,Makeup,Maybelline,Superstay Matte Ink,1,Front on white,maybelline.co.in,Opens
+310,maybelline-fit-me-matte-foundation-30-ml,maybelline-fit-me-matte-foundation-30-ml.jpg,2,Beauty & wellness,Makeup,Maybelline,Fit Me foundation,1,Front on white,maybelline.co.in,Opens
+311,maybelline-colossal-kajal,maybelline-colossal-kajal.jpg,2,Beauty & wellness,Makeup,Maybelline,Colossal kajal,1,Front on white,maybelline.co.in,Opens
+312,huda-beauty-easy-bake-loose-powder-20-g,huda-beauty-easy-bake-loose-powder-20-g.jpg,1,Beauty & wellness,Makeup,Huda Beauty,Easy Bake powder,1,Front on white,hudabeauty.com,Opens
+313,huda-beauty-nude-eyeshadow-palette,huda-beauty-nude-eyeshadow-palette.jpg,2,Beauty & wellness,Makeup,Huda Beauty,Nude eyeshadow palette,1,Front on white,hudabeauty.com,Opens
+314,bobbi-brown-vitamin-enriched-face-base-50-ml,bobbi-brown-vitamin-enriched-face-base-50-ml.jpg,1,Beauty & wellness,Makeup,Bobbi Brown,Vitamin Enriched Face Base,1,Front on white,bobbibrown.in,Opens
+315,charlotte-tilbury-pillow-talk-matte-revolution-lipstick,charlotte-tilbury-pillow-talk-matte-revolution-lipstick.jpg,1,Beauty & wellness,Makeup,Charlotte Tilbury,Pillow Talk lipstick,1,Front on white,charlottetilbury.com,Opens
+316,charlotte-tilbury-hollywood-flawless-filter-30-ml,charlotte-tilbury-hollywood-flawless-filter-30-ml.jpg,2,Beauty & wellness,Makeup,Charlotte Tilbury,Hollywood Flawless Filter,1,Front on white,charlottetilbury.com,Opens
+319,nykaa-cosmetics-matte-to-last-liquid-lipstick,nykaa-cosmetics-matte-to-last-liquid-lipstick.jpg,2,Beauty & wellness,Makeup,Nykaa Cosmetics,Matte to Last lipstick,1,Front on white,nykaa.com,Blocks automated visits
+320,kay-beauty-matteinee-matte-lipstick,kay-beauty-matteinee-matte-lipstick.jpg,2,Beauty & wellness,Makeup,Kay Beauty,matte lipstick,1,Front on white,kaybeauty.com,Opens
+321,mokobara-transit-cabin,"mokobara-transit-cabin.jpg, mokobara-transit-cabin-2.jpg, mokobara-transit-cabin-3.jpg",1,Travel gear,Suitcases,Mokobara,The Transit cabin,3,Front on white; back or side; close detail,mokobara.com,"Busy, not confirmed"
+322,mokobara-em-trunk,mokobara-em-trunk.jpg,2,Travel gear,Suitcases,Mokobara,The Em Trunk 66 cm,1,Front on white,mokobara.com,"Busy, not confirmed"
+323,mokobara-the-cabin-pro-suitcase-55-cm,mokobara-the-cabin-pro-suitcase-55-cm.jpg,2,Travel gear,Suitcases,Mokobara,The Cabin Pro,1,Front on white,mokobara.com,"Busy, not confirmed"
+324,safari-bravon-check-in-trolley,"safari-bravon-check-in-trolley.jpg, safari-bravon-check-in-trolley-2.jpg, safari-bravon-check-in-trolley-3.jpg",1,Travel gear,Suitcases,Safari,Bravon medium check-in trolley,3,Front on white; back or side; close detail,safaribags.com,Opens
+325,safari-select-aerolite-cabin-trolley,safari-select-aerolite-cabin-trolley.jpg,2,Travel gear,Suitcases,Safari,"Select Aerolite cabin trolley, black",1,Front on white,safaribags.com,Opens
+326,american-tourister-fastforward-trolley-68-cm,"american-tourister-fastforward-trolley-68-cm.jpg, american-tourister-fastforward-trolley-68-cm-2.jpg, american-tourister-fastforward-trolley-68-cm-3.jpg",1,Travel gear,Suitcases,American Tourister,"Fastforward trolley, 68 cm",3,Front on white; back or side; close detail,americantourister.in,Opens
+327,american-tourister-curio-cabin-trolley-55-cm,american-tourister-curio-cabin-trolley-55-cm.jpg,2,Travel gear,Suitcases,American Tourister,Curio cabin,1,Front on white,americantourister.in,Opens
+328,american-tourister-linex-check-in-trolley-66-cm,american-tourister-linex-check-in-trolley-66-cm.jpg,2,Travel gear,Suitcases,American Tourister,Linex 66 cm,1,Front on white,americantourister.in,Opens
+329,samsonite-c-lite-spinner-55-cm,samsonite-c-lite-spinner-55-cm.jpg,1,Travel gear,Suitcases,Samsonite,C-Lite Spinner,1,Front on white,samsonite.in,Blocks automated visits
+330,samsonite-proxis-cabin-spinner-55-cm,samsonite-proxis-cabin-spinner-55-cm.jpg,2,Travel gear,Suitcases,Samsonite,Proxis cabin,1,Front on white,samsonite.in,Blocks automated visits
+331,samsonite-scure-spinner-69-cm,samsonite-scure-spinner-69-cm.jpg,2,Travel gear,Suitcases,Samsonite,S'Cure 69 cm,1,Front on white,samsonite.in,Blocks automated visits
+332,vip-skybags-trooper-trolley-65-cm,vip-skybags-trooper-trolley-65-cm.jpg,1,Travel gear,Suitcases,VIP,Skybags Trooper,1,Front on white,vipbags.com,"Busy, not confirmed"
+333,vip-pod-nxt-check-in-trolley-67-cm,vip-pod-nxt-check-in-trolley-67-cm.jpg,2,Travel gear,Suitcases,VIP,"Pod NXT check-in trolley, 67 cm",1,Front on white,vipbags.com,Opens
+334,delsey-chatelet-air-2-0-cabin-55-cm,delsey-chatelet-air-2-0-cabin-55-cm.jpg,1,Travel gear,Suitcases,Delsey,Chatelet Air 2.0,1,Front on white,delsey.com,Opens
+335,delsey-turenne-cabin-55-cm,delsey-turenne-cabin-55-cm.jpg,2,Travel gear,Suitcases,Delsey,Turenne cabin,1,Front on white,delsey.com,Opens
+336,tommy-hilfiger-hard-shell-trolley-28-inch,tommy-hilfiger-hard-shell-trolley-28-inch.jpg,1,Travel gear,Suitcases,Tommy Hilfiger,"Hard-shell trolley, 28 inch",1,Front on white,usa.tommy.com,Opens
+337,uppercase-jfk-cabin-trolley-55-cm,uppercase-jfk-cabin-trolley-55-cm.jpg,1,Travel gear,Suitcases,Uppercase,JFK cabin,1,Front on white,uppercase.co.in,"Busy, not confirmed"
+338,uppercase-bullet-check-in-trolley-66-cm,uppercase-bullet-check-in-trolley-66-cm.jpg,2,Travel gear,Suitcases,Uppercase,Bullet check-in,1,Front on white,uppercase.co.in,"Busy, not confirmed"
+339,nasher-miles-istanbul-hard-sided-set-of-3,nasher-miles-istanbul-hard-sided-set-of-3.jpg,2,Travel gear,Suitcases,Nasher Miles,Istanbul set of 3,1,Front on white,nashermiles.com,"Busy, not confirmed"
+340,rimowa-essential-sleeve-cabin-suitcase,rimowa-essential-sleeve-cabin-suitcase.jpg,2,Travel gear,Suitcases,Rimowa,"Essential Sleeve Cabin suitcase, matte black",1,Front on white,rimowa.com,Opens
+341,mokobara-daypack,"mokobara-daypack.jpg, mokobara-daypack-2.jpg, mokobara-daypack-3.jpg",1,Travel gear,Backpacks & duffels,Mokobara,The Daypack,3,Front on white; back or side; close detail,mokobara.com,"Busy, not confirmed"
+342,mokobara-the-transit-backpack-30-l,mokobara-the-transit-backpack-30-l.jpg,2,Travel gear,Backpacks & duffels,Mokobara,The Transit Backpack,1,Front on white,mokobara.com,"Busy, not confirmed"
+343,mokobara-the-weekender-duffel,mokobara-the-weekender-duffel.jpg,2,Travel gear,Backpacks & duffels,Mokobara,The Weekender,1,Front on white,mokobara.com,"Busy, not confirmed"
+344,hidesign-leather-weekender,"hidesign-leather-weekender.jpg, hidesign-leather-weekender-2.jpg, hidesign-leather-weekender-3.jpg",1,Travel gear,Backpacks & duffels,Hidesign,"leather weekender, black",3,Front on white; back or side; close detail,hidesign.com,Opens
+346,wildcraft-laptop-backpack-28-l,wildcraft-laptop-backpack-28-l.jpg,2,Travel gear,Backpacks & duffels,Wildcraft,laptop backpack,1,Front on white,wildcraft.com,Opens
+347,american-tourister-laptop-backpack-32-l,american-tourister-laptop-backpack-32-l.jpg,1,Travel gear,Backpacks & duffels,American Tourister,laptop backpack,1,Front on white,americantourister.in,Opens
+348,american-tourister-wheeled-duffel-55-cm,american-tourister-wheeled-duffel-55-cm.jpg,2,Travel gear,Backpacks & duffels,American Tourister,duffel,1,Front on white,americantourister.in,Opens
+349,the-north-face-borealis-backpack-28-l,the-north-face-borealis-backpack-28-l.jpg,1,Travel gear,Backpacks & duffels,The North Face,Borealis backpack,1,Front on white,thenorthface.com,Blocks automated visits
+350,the-north-face-base-camp-duffel-medium,the-north-face-base-camp-duffel-medium.jpg,2,Travel gear,Backpacks & duffels,The North Face,Base Camp duffel,1,Front on white,thenorthface.com,Blocks automated visits
+351,osprey-farpoint-40-travel-pack,osprey-farpoint-40-travel-pack.jpg,1,Travel gear,Backpacks & duffels,Osprey,Farpoint 40,1,Front on white,osprey.com,Blocks automated visits
+352,herschel-little-america-backpack,herschel-little-america-backpack.jpg,1,Travel gear,Backpacks & duffels,Herschel,Little America backpack,1,Front on white,herschel.com,Opens
+353,herschel-novel-duffel,herschel-novel-duffel.jpg,2,Travel gear,Backpacks & duffels,Herschel,Novel duffel,1,Front on white,herschel.com,Opens
+354,samsonite-guardit-2-0-laptop-backpack,samsonite-guardit-2-0-laptop-backpack.jpg,1,Travel gear,Backpacks & duffels,Samsonite,Guardit 2.0 backpack,1,Front on white,samsonite.in,Blocks automated visits
+355,nike-brasilia-duffel-medium,nike-brasilia-duffel-medium.jpg,2,Travel gear,Backpacks & duffels,Nike,Brasilia duffel,1,Front on white,nike.com/in,Blocks automated visits
+356,adidas-linear-duffel-medium,adidas-linear-duffel-medium.jpg,2,Travel gear,Backpacks & duffels,adidas,Linear duffel,1,Front on white,adidas.co.in,Blocks automated visits
+357,decathlon-quechua-nh-arpenaz-backpack-20-l,decathlon-quechua-nh-arpenaz-backpack-20-l.jpg,2,Travel gear,Backpacks & duffels,Decathlon,Quechua NH Arpenaz 20 L,1,Front on white,decathlon.in,Opens
+358,decathlon-forclaz-travel-backpack-40-l,decathlon-forclaz-travel-backpack-40-l.jpg,2,Travel gear,Backpacks & duffels,Decathlon,Forclaz Travel 40 L,1,Front on white,decathlon.in,Opens
+359,skybags-brat-backpack,skybags-brat-backpack.jpg,2,Travel gear,Backpacks & duffels,Skybags,Brat backpack,1,Front on white,skybags.co.in,"Busy, not confirmed"
+360,fjallraven-kanken-backpack-16-l,fjallraven-kanken-backpack-16-l.jpg,2,Travel gear,Backpacks & duffels,Fjällräven,Kånken backpack,1,Front on white,fjallraven.com,Blocks automated visits
+361,mokobara-card-sleeve,"mokobara-card-sleeve.jpg, mokobara-card-sleeve-2.jpg, mokobara-card-sleeve-3.jpg",1,Travel gear,Travel accessories,Mokobara,The Card Sleeve,3,Front on white; back or side; close detail,mokobara.com,"Busy, not confirmed"
+362,mokobara-the-packing-cubes-set-of-4,mokobara-the-packing-cubes-set-of-4.jpg,2,Travel gear,Travel accessories,Mokobara,The Packing Cubes,1,Front on white,mokobara.com,"Busy, not confirmed"
+363,mokobara-the-passport-wallet,mokobara-the-passport-wallet.jpg,2,Travel gear,Travel accessories,Mokobara,The Passport Wallet,1,Front on white,mokobara.com,"Busy, not confirmed"
+365,samsonite-memory-foam-neck-pillow,"samsonite-memory-foam-neck-pillow.jpg, samsonite-memory-foam-neck-pillow-2.jpg, samsonite-memory-foam-neck-pillow-3.jpg",1,Travel gear,Travel accessories,Samsonite,neck pillow,3,Front on white; back or side; close detail,samsonite.in,Blocks automated visits
+366,samsonite-tsa-combination-lock,samsonite-tsa-combination-lock.jpg,2,Travel gear,Travel accessories,Samsonite,TSA luggage lock,1,Front on white,samsonite.in,Blocks automated visits
+367,samsonite-digital-luggage-scale,samsonite-digital-luggage-scale.jpg,2,Travel gear,Travel accessories,Samsonite,luggage scale,1,Front on white,samsonite.in,Blocks automated visits
+368,american-tourister-toiletry-pouch,"american-tourister-toiletry-pouch.jpg, american-tourister-toiletry-pouch-2.jpg, american-tourister-toiletry-pouch-3.jpg",1,Travel gear,Travel accessories,American Tourister,toiletry pouch,3,Front on white; back or side; close detail,americantourister.in,Opens
+369,hidesign-leather-passport-holder-black,hidesign-leather-passport-holder-black.jpg,1,Travel gear,Travel accessories,Hidesign,"passport holder, black",1,Front on white,hidesign.com,Opens
+370,dailyobjects-tech-organiser,dailyobjects-tech-organiser.jpg,1,Travel gear,Travel accessories,DailyObjects,tech organiser,1,Front on white,dailyobjects.com,Opens
+371,dailyobjects-passport-cover,dailyobjects-passport-cover.jpg,2,Travel gear,Travel accessories,DailyObjects,passport cover,1,Front on white,dailyobjects.com,Opens
+372,apple-airtag,apple-airtag.jpg,1,Travel gear,Travel accessories,Apple,AirTag,1,Front on white,apple.com/in,Opens
+373,apple-airtag-4-pack,apple-airtag-4-pack.jpg,2,Travel gear,Travel accessories,Apple,AirTag 4 pack,1,Front on white,apple.com/in,Opens
+374,anker-20000-mah-power-bank,anker-20000-mah-power-bank.jpg,1,Travel gear,Travel accessories,Anker,20000 mAh power bank,1,Front on white,anker.com,Opens
+375,anker-nano-travel-adapter,anker-nano-travel-adapter.jpg,2,Travel gear,Travel accessories,Anker,Nano travel adapter,1,Front on white,anker.com,Opens
+376,trtl-travel-pillow,trtl-travel-pillow.jpg,1,Travel gear,Travel accessories,Trtl,travel pillow,1,Front on white,trtltravel.com,"Busy, not confirmed"
+377,cabeau-evolution-s3-neck-pillow,cabeau-evolution-s3-neck-pillow.jpg,2,Travel gear,Travel accessories,Cabeau,Evolution S3 pillow,1,Front on white,cabeau.com,Opens
+378,decathlon-packing-cubes-set-of-3,decathlon-packing-cubes-set-of-3.jpg,2,Travel gear,Travel accessories,Decathlon,packing cubes,1,Front on white,decathlon.in,Opens
+379,decathlon-microfibre-travel-towel,decathlon-microfibre-travel-towel.jpg,2,Travel gear,Travel accessories,Decathlon,microfibre towel,1,Front on white,decathlon.in,Opens
+380,wildcraft-waist-pouch,wildcraft-waist-pouch.jpg,2,Travel gear,Travel accessories,Wildcraft,waist pouch,1,Front on white,wildcraft.com,Opens
+381,hamleys-plush-bear,"hamleys-plush-bear.jpg, hamleys-plush-bear-2.jpg, hamleys-plush-bear-3.jpg",1,Kids,Toys,Hamleys,cuddly bear,3,Front on white; back or side; close detail,hamleys.in,Opens
+382,hamleys-remote-control-helicopter,hamleys-remote-control-helicopter.jpg,2,Kids,Toys,Hamleys,remote-control helicopter,1,Front on white,hamleys.in,Opens
+384,barbie-fashionistas-doll,barbie-fashionistas-doll.jpg,2,Kids,Toys,Barbie,Fashionistas doll,1,Front on white,shop.mattel.com,"Busy, not confirmed"
+385,hot-wheels-city-ultimate-garage,"hot-wheels-city-ultimate-garage.jpg, hot-wheels-city-ultimate-garage-2.jpg, hot-wheels-city-ultimate-garage-3.jpg",1,Kids,Toys,Hot Wheels,Ultimate Garage,3,Front on white; back or side; close detail,shop.mattel.com,"Busy, not confirmed"
+386,hot-wheels-10-car-gift-pack,hot-wheels-10-car-gift-pack.jpg,2,Kids,Toys,Hot Wheels,10-car pack,1,Front on white,shop.mattel.com,"Busy, not confirmed"
+387,hot-wheels-elite-64-mercedes-benz-300-sl,hot-wheels-elite-64-mercedes-benz-300-sl.jpg,1,Kids,Toys,Hot Wheels,Elite 64 Mercedes-Benz 300 SL,1,Front on white,creations.mattel.com,Opens
+388,maisto-lamborghini-die-cast-model-1-24,maisto-lamborghini-die-cast-model-1-24.jpg,2,Kids,Toys,Maisto,Lamborghini 1:24,1,Front on white,maisto.com,Opens
+390,fisher-price-kick-and-play-piano-gym,fisher-price-kick-and-play-piano-gym.jpg,1,Kids,Toys,Fisher-Price,Kick & Play piano gym,1,Front on white,shop.mattel.com,"Busy, not confirmed"
+391,fisher-price-laugh-and-learn-puppy,fisher-price-laugh-and-learn-puppy.jpg,2,Kids,Toys,Fisher-Price,Laugh & Learn puppy,1,Front on white,shop.mattel.com,"Busy, not confirmed"
+392,nerf-elite-2-0-commander-blaster,nerf-elite-2-0-commander-blaster.jpg,1,Kids,Toys,Nerf,Elite 2.0 Commander,1,Front on white,hasbro.com,Opens
+393,play-doh-kitchen-creations-set,play-doh-kitchen-creations-set.jpg,1,Kids,Toys,Play-Doh,Kitchen Creations set,1,Front on white,hasbro.com,Opens
+394,play-doh-10-colour-pack,play-doh-10-colour-pack.jpg,2,Kids,Toys,Play-Doh,10-pack,1,Front on white,hasbro.com,Opens
+395,disney-elsa-doll,disney-elsa-doll.jpg,2,Kids,Toys,Disney,Elsa doll,1,Front on white,disneystore.com,Opens
+396,disney-mickey-mouse-plush,disney-mickey-mouse-plush.jpg,2,Kids,Toys,Disney,Mickey Mouse plush,1,Front on white,disneystore.com,Opens
+397,jellycat-bashful-bunny-medium,jellycat-bashful-bunny-medium.jpg,2,Kids,Toys,Jellycat,Bashful Bunny,1,Front on white,jellycat.com,Blocks automated visits
+398,funskool-giggles-stacking-ring,funskool-giggles-stacking-ring.jpg,2,Kids,Toys,Funskool,Giggles stacking ring,1,Front on white,funskoolindia.com,Opens
+399,transformers-optimus-prime-figure,transformers-optimus-prime-figure.jpg,2,Kids,Toys,Transformers,Optimus Prime figure,1,Front on white,hasbro.com,Opens
+400,marvel-spider-man-figure-30-cm,marvel-spider-man-figure-30-cm.jpg,2,Kids,Toys,Marvel,Spider-Man figure,1,Front on white,hasbro.com,Opens
+401,lego-classic-large-creative-brick-box,"lego-classic-large-creative-brick-box.jpg, lego-classic-large-creative-brick-box-2.jpg, lego-classic-large-creative-brick-box-3.jpg",1,Kids,Puzzles & building,LEGO,Classic Creative Brick Box,3,Front on white; back or side; close detail,lego.com,Blocks automated visits
+402,lego-city-police-station,lego-city-police-station.jpg,2,Kids,Puzzles & building,LEGO,City Police Station,1,Front on white,lego.com,Blocks automated visits
+403,lego-technic-race-car,lego-technic-race-car.jpg,2,Kids,Puzzles & building,LEGO,Technic race car,1,Front on white,lego.com,Blocks automated visits
+404,lego-friends-heartlake-house,lego-friends-heartlake-house.jpg,2,Kids,Puzzles & building,LEGO,Friends Heartlake house,1,Front on white,lego.com,Blocks automated visits
+405,lego-minifigures-series,lego-minifigures-series.jpg,2,Kids,Puzzles & building,LEGO,Minifigures Series 25,1,Front on white,lego.com,Blocks automated visits
+406,lego-speed-champions-car,lego-speed-champions-car.jpg,2,Kids,Puzzles & building,LEGO,Speed Champions car,1,Front on white,lego.com,Blocks automated visits
+408,funskool-rubiks-cube,"funskool-rubiks-cube.jpg, funskool-rubiks-cube-2.jpg, funskool-rubiks-cube-3.jpg",1,Kids,Puzzles & building,Funskool,Rubik's Cube 3x3,3,Front on white; back or side; close detail,funskoolindia.com,Opens
+409,funskool-sequence-classic,funskool-sequence-classic.jpg,2,Kids,Puzzles & building,Funskool,Sequence Classic,1,Front on white,funskoolindia.com,Opens
+410,hasbro-monopoly-classic,"hasbro-monopoly-classic.jpg, hasbro-monopoly-classic-2.jpg, hasbro-monopoly-classic-3.jpg",1,Kids,Puzzles & building,Hasbro,Monopoly,3,Front on white; back or side; close detail,hasbro.com,Opens
+411,hasbro-jenga-classic,hasbro-jenga-classic.jpg,2,Kids,Puzzles & building,Hasbro,Jenga,1,Front on white,hasbro.com,Opens
+412,hasbro-connect-4,hasbro-connect-4.jpg,2,Kids,Puzzles & building,Hasbro,Connect 4,1,Front on white,hasbro.com,Opens
+413,mattel-scrabble,mattel-scrabble.jpg,1,Kids,Puzzles & building,Mattel,Scrabble,1,Front on white,shop.mattel.com,"Busy, not confirmed"
+414,mattel-uno-card-game,mattel-uno-card-game.jpg,2,Kids,Puzzles & building,Mattel,UNO,1,Front on white,shop.mattel.com,"Busy, not confirmed"
+415,mattel-pictionary,mattel-pictionary.jpg,2,Kids,Puzzles & building,Mattel,Pictionary,1,Front on white,shop.mattel.com,"Busy, not confirmed"
+416,ravensburger-1000-piece-jigsaw-puzzle,ravensburger-1000-piece-jigsaw-puzzle.jpg,1,Kids,Puzzles & building,Ravensburger,1000-piece puzzle,1,Front on white,ravensburger.com,Opens
+418,smartivity-hydraulic-crane-kit,smartivity-hydraulic-crane-kit.jpg,1,Kids,Puzzles & building,Smartivity,hydraulic crane kit,1,Front on white,smartivity.com,"Busy, not confirmed"
+419,skillmatics-guess-in-10-card-game,skillmatics-guess-in-10-card-game.jpg,1,Kids,Puzzles & building,Skillmatics,Guess in 10,1,Front on white,skillmaticsworld.com,"Busy, not confirmed"
+420,magna-tiles-clear-colors-32-piece,magna-tiles-clear-colors-32-piece.jpg,1,Kids,Puzzles & building,Magna-Tiles,Clear Colors 32-piece,1,Front on white,magnatiles.com,"Busy, not confirmed"
+421,decathlon-btwin-14-inch-kids-bike,"decathlon-btwin-14-inch-kids-bike.jpg, decathlon-btwin-14-inch-kids-bike-2.jpg, decathlon-btwin-14-inch-kids-bike-3.jpg",1,Kids,Ride-ons,Decathlon,Btwin 14-inch kids' bike,3,Front on white; back or side; close detail,decathlon.in,Opens
+422,decathlon-btwin-16-inch-kids-bike,decathlon-btwin-16-inch-kids-bike.jpg,2,Kids,Ride-ons,Decathlon,Btwin 16-inch kids' bike,1,Front on white,decathlon.in,Opens
+423,decathlon-oxelo-b1-kids-scooter,decathlon-oxelo-b1-kids-scooter.jpg,2,Kids,Ride-ons,Decathlon,Oxelo B1 scooter,1,Front on white,decathlon.in,Opens
+424,decathlon-runride-balance-bike,decathlon-runride-balance-bike.jpg,2,Kids,Ride-ons,Decathlon,Runride balance bike,1,Front on white,decathlon.in,Opens
+425,micro-mini-micro-deluxe-scooter,"micro-mini-micro-deluxe-scooter.jpg, micro-mini-micro-deluxe-scooter-2.jpg, micro-mini-micro-deluxe-scooter-3.jpg",1,Kids,Ride-ons,Micro,Mini Micro Deluxe scooter,3,Front on white; back or side; close detail,micro-mobility.com,Opens
+426,micro-sprite-scooter,micro-sprite-scooter.jpg,2,Kids,Ride-ons,Micro,Sprite scooter,1,Front on white,micro-mobility.com,Opens
+427,globber-primo-foldable-scooter,"globber-primo-foldable-scooter.jpg, globber-primo-foldable-scooter-2.jpg, globber-primo-foldable-scooter-3.jpg",1,Kids,Ride-ons,Globber,Primo foldable scooter,3,Front on white; back or side; close detail,globber.com,Opens
+428,globber-go-up-4-in-1-scooter,globber-go-up-4-in-1-scooter.jpg,2,Kids,Ride-ons,Globber,Go Up 4-in-1,1,Front on white,globber.com,Opens
+429,strider-12-sport-balance-bike,strider-12-sport-balance-bike.jpg,1,Kids,Ride-ons,Strider,12 Sport balance bike,1,Front on white,striderbikes.com,Opens
+430,hero-sprint-kids-bike-16-inch,hero-sprint-kids-bike-16-inch.jpg,1,Kids,Ride-ons,Hero,Sprint kids' bike,1,Front on white,herocycles.com,Opens
+431,radio-flyer-classic-red-wagon,radio-flyer-classic-red-wagon.jpg,1,Kids,Ride-ons,Radio Flyer,classic red wagon,1,Front on white,radioflyer.com,"Busy, not confirmed"
+432,radio-flyer-4-in-1-stroll-n-trike,radio-flyer-4-in-1-stroll-n-trike.jpg,2,Kids,Ride-ons,Radio Flyer,4-in-1 trike,1,Front on white,radioflyer.com,"Busy, not confirmed"
+433,chicco-red-bullet-balance-bike,chicco-red-bullet-balance-bike.jpg,1,Kids,Ride-ons,Chicco,Red Bullet balance bike,1,Front on white,chicco.in,Opens
+434,little-tikes-cozy-coupe,little-tikes-cozy-coupe.jpg,1,Kids,Ride-ons,Little Tikes,Cozy Coupe,1,Front on white,littletikes.com,"Busy, not confirmed"
+435,smoby-be-move-tricycle,smoby-be-move-tricycle.jpg,2,Kids,Ride-ons,Smoby,Be Move tricycle,1,Front on white,smoby.com,Opens
+436,r-for-rabbit-tiny-toes-tricycle,r-for-rabbit-tiny-toes-tricycle.jpg,2,Kids,Ride-ons,R for Rabbit,Tiny Toes tricycle,1,Front on white,rforrabbit.com,"Busy, not confirmed"
+437,luvlap-baby-tricycle,luvlap-baby-tricycle.jpg,2,Kids,Ride-ons,LuvLap,baby tricycle,1,Front on white,luvlap.in,Address to confirm
+438,razor-a5-lux-scooter,razor-a5-lux-scooter.jpg,2,Kids,Ride-ons,Razor,A5 Lux scooter,1,Front on white,razor.com,Opens
+439,baybee-electric-ride-on-car,baybee-electric-ride-on-car.jpg,2,Kids,Ride-ons,Baybee,electric ride-on car,1,Front on white,baybee.co.in,Opens
+441,decathlon-domyos-yoga-mat-8-mm,"decathlon-domyos-yoga-mat-8-mm.jpg, decathlon-domyos-yoga-mat-8-mm-2.jpg, decathlon-domyos-yoga-mat-8-mm-3.jpg",1,Sports & fitness,Yoga & weights,Decathlon,Domyos yoga mat 8 mm,3,Front on white; back or side; close detail,decathlon.in,Opens
+443,decathlon-corength-adjustable-dumbbell-set-20-kg,decathlon-corength-adjustable-dumbbell-set-20-kg.jpg,2,Sports & fitness,Yoga & weights,Decathlon,Corength adjustable dumbbells,1,Front on white,decathlon.in,Opens
+444,decathlon-domyos-resistance-bands-set-of-3,decathlon-domyos-resistance-bands-set-of-3.jpg,2,Sports & fitness,Yoga & weights,Decathlon,Domyos resistance bands,1,Front on white,decathlon.in,Opens
+445,decathlon-domyos-gym-ball-65-cm,decathlon-domyos-gym-ball-65-cm.jpg,2,Sports & fitness,Yoga & weights,Decathlon,Domyos gym ball,1,Front on white,decathlon.in,Opens
+447,boldfit-yoga-mat-6-mm,"boldfit-yoga-mat-6-mm.jpg, boldfit-yoga-mat-6-mm-2.jpg, boldfit-yoga-mat-6-mm-3.jpg",1,Sports & fitness,Yoga & weights,Boldfit,yoga mat,3,Front on white; back or side; close detail,boldfit.com,Opens
+449,boldfit-gym-gloves,boldfit-gym-gloves.jpg,2,Sports & fitness,Yoga & weights,Boldfit,gym gloves,1,Front on white,boldfit.com,Opens
+450,boldfit-shaker-bottle-700-ml,boldfit-shaker-bottle-700-ml.jpg,2,Sports & fitness,Yoga & weights,Boldfit,shaker bottle,1,Front on white,boldfit.com,Opens
+451,nike-yoga-mat-5-mm,"nike-yoga-mat-5-mm.jpg, nike-yoga-mat-5-mm-2.jpg, nike-yoga-mat-5-mm-3.jpg",1,Sports & fitness,Yoga & weights,Nike,yoga mat,3,Front on white; back or side; close detail,nike.com/in,Blocks automated visits
+453,adidas-yoga-mat-8-mm,adidas-yoga-mat-8-mm.jpg,1,Sports & fitness,Yoga & weights,adidas,yoga mat,1,Front on white,adidas.co.in,Blocks automated visits
+454,adidas-foam-roller,adidas-foam-roller.jpg,2,Sports & fitness,Yoga & weights,adidas,foam roller,1,Front on white,adidas.co.in,Blocks automated visits
+455,nivia-fitness-dumbbells-2-x-2-kg,nivia-fitness-dumbbells-2-x-2-kg.jpg,1,Sports & fitness,Yoga & weights,Nivia,"Fitness dumbbells, 2 x 2 kg",1,Front on white,niviasports.com,Opens
+456,bowflex-selecttech-552-adjustable-dumbbells,bowflex-selecttech-552-adjustable-dumbbells.jpg,1,Sports & fitness,Yoga & weights,Bowflex,SelectTech 552 dumbbells,1,Front on white,bowflex.com,Opens
+457,theragun-mini-massage-gun,theragun-mini-massage-gun.jpg,1,Sports & fitness,Yoga & weights,Theragun,Mini massage gun,1,Front on white,therabody.com,"Busy, not confirmed"
+459,cosco-exercise-cycle,cosco-exercise-cycle.jpg,2,Sports & fitness,Yoga & weights,Cosco,exercise cycle,1,Front on white,cosco.in,Opens
+460,flexnest-adjustable-kettlebell,flexnest-adjustable-kettlebell.jpg,2,Sports & fitness,Yoga & weights,Flexnest,adjustable kettlebell,1,Front on white,flexnest.in,Address to confirm
+461,sg-english-willow-cricket-bat,"sg-english-willow-cricket-bat.jpg, sg-english-willow-cricket-bat-2.jpg, sg-english-willow-cricket-bat-3.jpg",1,Sports & fitness,Cricket & racquets,SG,English willow bat,3,Front on white; back or side; close detail,shop.teamsg.in,"Busy, not confirmed"
+462,sg-batting-pads,sg-batting-pads.jpg,2,Sports & fitness,Cricket & racquets,SG,batting pads,1,Front on white,shop.teamsg.in,"Busy, not confirmed"
+463,sg-cricket-kit-bag-with-wheels,sg-cricket-kit-bag-with-wheels.jpg,2,Sports & fitness,Cricket & racquets,SG,cricket kit bag,1,Front on white,shop.teamsg.in,"Busy, not confirmed"
+465,ss-ton-english-willow-bat,"ss-ton-english-willow-bat.jpg, ss-ton-english-willow-bat-2.jpg, ss-ton-english-willow-bat-3.jpg",1,Sports & fitness,Cricket & racquets,SS,Ton English willow bat,3,Front on white; back or side; close detail,sstoncricket.com,"Busy, not confirmed"
+466,ss-wicket-keeping-gloves,ss-wicket-keeping-gloves.jpg,2,Sports & fitness,Cricket & racquets,SS,wicket-keeping gloves,1,Front on white,sstoncricket.com,"Busy, not confirmed"
+467,kookaburra-turf-cricket-ball,kookaburra-turf-cricket-ball.jpg,1,Sports & fitness,Cricket & racquets,Kookaburra,Turf cricket ball,1,Front on white,kookaburrasport.com.au,Opens
+468,kookaburra-kahuna-cricket-bat,kookaburra-kahuna-cricket-bat.jpg,2,Sports & fitness,Cricket & racquets,Kookaburra,Kahuna bat,1,Front on white,kookaburrasport.com.au,Opens
+469,yonex-astrox-88d-badminton-racket,yonex-astrox-88d-badminton-racket.jpg,1,Sports & fitness,Cricket & racquets,Yonex,Astrox 88D racket,1,Front on white,yonex.com,"Busy, not confirmed"
+470,yonex-nanoflare-1000-game-racket,yonex-nanoflare-1000-game-racket.jpg,2,Sports & fitness,Cricket & racquets,Yonex,Nanoflare 1000 Game racket,1,Front on white,yonex.com,Opens
+471,yonex-mavis-350-shuttlecocks-6-pack,yonex-mavis-350-shuttlecocks-6-pack.jpg,2,Sports & fitness,Cricket & racquets,Yonex,Mavis 350 shuttlecocks,1,Front on white,yonex.com,"Busy, not confirmed"
+472,yonex-badminton-kit-bag,yonex-badminton-kit-bag.jpg,2,Sports & fitness,Cricket & racquets,Yonex,badminton kit bag,1,Front on white,yonex.com,"Busy, not confirmed"
+474,wilson-clash-100-tennis-racket,wilson-clash-100-tennis-racket.jpg,1,Sports & fitness,Cricket & racquets,Wilson,Clash 100 tennis racket,1,Front on white,wilson.com,"Busy, not confirmed"
+475,wilson-us-open-tennis-balls-3-pack,wilson-us-open-tennis-balls-3-pack.jpg,2,Sports & fitness,Cricket & racquets,Wilson,US Open tennis balls,1,Front on white,wilson.com,"Busy, not confirmed"
+476,babolat-pure-drive-tennis-racket,babolat-pure-drive-tennis-racket.jpg,1,Sports & fitness,Cricket & racquets,Babolat,Pure Drive tennis racket,1,Front on white,babolat.com,Opens
+477,head-speed-mp-tennis-racket,head-speed-mp-tennis-racket.jpg,2,Sports & fitness,Cricket & racquets,Head,Speed MP tennis racket,1,Front on white,head.com,"Busy, not confirmed"
+478,stiga-table-tennis-bat,stiga-table-tennis-bat.jpg,2,Sports & fitness,Cricket & racquets,Stiga,table tennis bat,1,Front on white,stigasports.com,Opens
+479,nivia-storm-football-size-5,nivia-storm-football-size-5.jpg,2,Sports & fitness,Cricket & racquets,Nivia,Storm football,1,Front on white,niviasports.com,"Busy, not confirmed"
+480,cosco-tennis-cricket-balls-6-pack,cosco-tennis-cricket-balls-6-pack.jpg,2,Sports & fitness,Cricket & racquets,Cosco,tennis ball cricket pack,1,Front on white,cosco.in,Opens
+481,decathlon-rockrider-st100-mountain-bike,"decathlon-rockrider-st100-mountain-bike.jpg, decathlon-rockrider-st100-mountain-bike-2.jpg, decathlon-rockrider-st100-mountain-bike-3.jpg",1,Sports & fitness,Outdoor rides,Decathlon,Rockrider ST100 mountain bike,3,Front on white; back or side; close detail,decathlon.in,Opens
+482,decathlon-triban-rc100-road-bike,decathlon-triban-rc100-road-bike.jpg,2,Sports & fitness,Outdoor rides,Decathlon,Triban RC100 road bike,1,Front on white,decathlon.in,Opens
+483,decathlon-riverside-120-hybrid-bike,decathlon-riverside-120-hybrid-bike.jpg,2,Sports & fitness,Outdoor rides,Decathlon,Btwin Riverside 120 hybrid,1,Front on white,decathlon.in,Opens
+484,decathlon-oxelo-town-7-adult-scooter,decathlon-oxelo-town-7-adult-scooter.jpg,2,Sports & fitness,Outdoor rides,Decathlon,Oxelo Town 7 scooter,1,Front on white,decathlon.in,Opens
+485,decathlon-cycling-helmet,decathlon-cycling-helmet.jpg,2,Sports & fitness,Outdoor rides,Decathlon,cycling helmet,1,Front on white,decathlon.in,Opens
+486,decathlon-quechua-3-person-tent,decathlon-quechua-3-person-tent.jpg,2,Sports & fitness,Outdoor rides,Decathlon,Quechua 3-person tent,1,Front on white,decathlon.in,Opens
+487,decathlon-itiwit-inflatable-kayak-2-person,decathlon-itiwit-inflatable-kayak-2-person.jpg,2,Sports & fitness,Outdoor rides,Decathlon,Itiwit inflatable kayak,1,Front on white,decathlon.in,Opens
+488,hero-lectro-y5-electric-cycle,"hero-lectro-y5-electric-cycle.jpg, hero-lectro-y5-electric-cycle-2.jpg, hero-lectro-y5-electric-cycle-3.jpg",1,Sports & fitness,Outdoor rides,Hero,Lectro Y5 electric cycle,3,Front on white; back or side; close detail,herolectro.com,Opens
+489,hero-sprint-mountain-bike-26-inch,hero-sprint-mountain-bike-26-inch.jpg,2,Sports & fitness,Outdoor rides,Hero,Sprint mountain bike,1,Front on white,herocycles.com,Opens
+490,firefox-charger-mountain-bike,"firefox-charger-mountain-bike.jpg, firefox-charger-mountain-bike-2.jpg, firefox-charger-mountain-bike-3.jpg",1,Sports & fitness,Outdoor rides,Firefox,Charger mountain bike,3,Front on white; back or side; close detail,firefoxbikes.com,Opens
+491,firefox-pirate-3-gravel-bike,firefox-pirate-3-gravel-bike.jpg,2,Sports & fitness,Outdoor rides,Firefox,Pirate 3.0 gravel bike,1,Front on white,firefoxbikes.com,Opens
+492,trek-marlin-5-mountain-bike,trek-marlin-5-mountain-bike.jpg,1,Sports & fitness,Outdoor rides,Trek,Marlin 5 mountain bike,1,Front on white,trekbikes.com,Opens
+493,trek-fx-1-hybrid-bike,trek-fx-1-hybrid-bike.jpg,2,Sports & fitness,Outdoor rides,Trek,FX 1 hybrid,1,Front on white,trekbikes.com,Opens
+494,giant-escape-3-hybrid-bike,giant-escape-3-hybrid-bike.jpg,1,Sports & fitness,Outdoor rides,Giant,Escape 3 hybrid,1,Front on white,giant-bicycles.com,Opens
+498,montra-downtown-hybrid-bike,montra-downtown-hybrid-bike.jpg,1,Sports & fitness,Outdoor rides,Montra,Downtown hybrid,1,Front on white,montrabikes.com,Address to confirm
+499,garmin-edge-540-bike-computer,garmin-edge-540-bike-computer.jpg,2,Sports & fitness,Outdoor rides,Garmin,Edge 540 bike computer,1,Front on white,garmin.co.in,"Busy, not confirmed"
+500,emotorad-x1-electric-cycle,emotorad-x1-electric-cycle.jpg,2,Sports & fitness,Outdoor rides,EMotorad,X1 electric cycle,1,Front on white,emotorad.com,Opens

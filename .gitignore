@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env*
+!.env.example
+logs/
+*.tsbuildinfo
+.DS_Store
+
+# Local copy of the store from before 30 December 2026
+edge-store_backup_*/
+
+*.log

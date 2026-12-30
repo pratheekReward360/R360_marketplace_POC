@@ -1,0 +1,117 @@
+{
+  "buttons": {
+    "login": "Login",
+    "logout": "Logout",
+    "search": "Search",
+    "addToCart": "Add to Cart",
+    "addToWishlist": "Add to Wishlist",
+    "removeFromWishlist": "Remove from Wishlist",
+    "proceedToCheckout": "Proceed to Checkout",
+    "continueShopping": "Continue Shopping",
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "viewAll": "View All",
+    "exploreNow": "Explore Now",
+    "tryAgain": "Try again",
+    "ok": "OK",
+    "goToCart": "Go to Cart",
+    "viewCart": "View Cart",
+    "viewWishlist": "View Wishlist",
+    "shopMore": "Shop More"
+  },
+  "labels": {
+    "home": "Home",
+    "search": "Search",
+    "cart": "Cart",
+    "wishlist": "Wishlist",
+    "orders": "My Orders",
+    "pointsSummary": "Points Summary",
+    "help": "Help",
+    "customerId": "Customer ID",
+    "customerIdLabel": "Customer ID:",
+    "lastLoggedInLabel": "Last logged in:",
+    "searchPlaceholder": "Search products, brands",
+    "loading": "Loading...",
+    "noResults": "No results found",
+    "error": "Error",
+    "success": "Success",
+    "userAccount": "User Account",
+    "points": "Points",
+    "miles": "Miles",
+    "quantity": "Quantity",
+    "specifications": "Specifications",
+    "logoutConfirmationTitle": "Confirm Logout",
+    "logoutConfirmationMessage": "Are you sure you want to logout?"
+  },
+  "messages": {
+    "addedToCart": "Added to cart",
+    "removedFromCart": "Removed from cart",
+    "cartUpdateFailed": "Could not update cart. Please try again.",
+    "addingToCart": "Updating...",
+    "removingFromCart": "Updating...",
+    "redirectingToCart": "Redirecting to cart...",
+    "addedToWishlist": "Added to wishlist",
+    "removedFromWishlist": "Removed from wishlist",
+    "wishlistUpdateFailed": "Could not update wishlist. Please try again.",
+    "productUnavailable": "Product is currently unavailable",
+    "productNoLongerAvailable": "This product is no longer available and cannot be purchased.",
+    "voucherNoLongerAvailable": "This voucher is no longer available and cannot be purchased.",
+    "previewModeLabel": "Preview mode",
+    "previewModeDescription": "Browse options and details. Purchase actions are disabled.",
+    "offlineBanner": "You are offline and seeing the saved version of the website",
+    "failedToLoadContent": "Failed to load content.",
+    "failedToLoadTermsAndConditions": "Failed to load terms and conditions content."
+  },
+  "search": {
+    "placeholder": "Search products or brands",
+    "searchResults": "Search Results",
+    "viewAll": "View all",
+    "noProductsFound": "Oops! We couldn't find anything matching your search.",
+    "tryDifferentSearch": "Try a different search term",
+    "somethingWentWrong": "Something went wrong with your search",
+    "pleaseTryAgain": "Please try again later",
+    "recentSearches": "Recent Searches",
+    "discover": "Discover"
+  },
+  "currency": {
+    "points": "Points",
+    "miles": "Miles",
+    "pointsPay": "Points + Pay",
+    "milesPay": "Miles + Pay"
+  },
+  "images": {
+    "rewardPointsBackground": "Reward Points Background",
+    "fromPointsPossibilities": "From Points Possibilities",
+    "circleRays": "Circle Rays",
+    "dealsBackground": "Deals background",
+    "mobileBackground": "Mobile background"
+  },
+  "localeSwitcher": {
+    "changeLanguage": "Change language"
+  },
+  "metadata": {
+    "title": "Axis Edge Rewards",
+    "titleTemplate": "%s | Axis Edge Rewards",
+    "description": "Axis Edge Rewards - Redeem your credit card points and miles for exclusive products, vouchers, and deals. Shop from top brands and enjoy amazing rewards.",
+    "keywords": "Axis Edge Rewards, credit card rewards, points redemption, miles redemption, vouchers, deals, e-commerce, Axis Bank rewards",
+    "author": "Axis Bank",
+    "siteName": "Axis Edge Rewards"
+  },
+  "ui": {
+    "close": "Close",
+    "previousSlide": "Previous slide",
+    "nextSlide": "Next slide",
+    "breadcrumb": {
+      "ariaLabel": "Breadcrumb",
+      "goBack": "Go Back"
+    },
+    "dropdown": {
+      "selectPlaceholder": "Select"
+    }
+  },
+  "showDownloadOnMobile": "false"
+}

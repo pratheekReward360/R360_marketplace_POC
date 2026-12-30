@@ -1,0 +1,94 @@
+{
+  "tabs": {
+    "howToRedeem": "कैसे रिडीम करें",
+    "termsOfUse": "उपयोग की शर्तें",
+    "helpline": "हेल्पलाइन"
+  },
+  "voucherCategoryTabs": {
+    "both": "दोनों",
+    "inStoreOnline": "इन-स्टोर • ऑनलाइन",
+    "inStore": "इन-स्टोर",
+    "online": "ऑनलाइन",
+    "redeemAtLabel": "रिडीम करें",
+    "all": "सभी",
+    "unitPoints": "पॉइंट्स",
+    "unitMiles": "माइल्स",
+    "onwards": "से आगे",
+    "from": "से",
+    "noVouchers": "इस समय इस श्रेणी में कोई वाउचर उपलब्ध नहीं है।",
+    "checkBackSoon": "नए ऑफर के लिए जल्द ही वापस जांचें।",
+    "loadCategoriesError": "इस समय वाउचर श्रेणियाँ लोड नहीं हो सकीं। कृपया बाद में पुनः प्रयास करें।",
+    "loadVouchersError": "वाउचर लोड नहीं हो सके। कृपया बाद में पुनः प्रयास करें।",
+    "noRedemptionDetails": "कोई अतिरिक्त रिडेम्पशन विवरण उपलब्ध नहीं है।"
+  },
+  "voucherPage": {
+    "breadcrumb": {
+      "home": "होम",
+      "vouchers": "वाउचर",
+      "voucher": "वाउचर"
+    },
+    "bannerAlt": "बैनर",
+    "mobileBannerAlt": "मोबाइल बैनर",
+    "bannerLink": ""
+  },
+  "discoverProducts": {
+    "title": "उत्पाद खोजें",
+    "exploreAll": "सभी देखें",
+    "scrollLeft": "उत्पाद बाईं ओर स्क्रॉल करें",
+    "scrollRight": "उत्पाद दाईं ओर स्क्रॉल करें"
+  },
+  "voucherDetail": {
+    "price": "कीमत",
+    "redeemFor": "रिडीम करें",
+    "forUse": "उपयोग हेतु",
+    "notFound": "वाउचर नहीं मिला",
+    "notFoundDescription": "यह वाउचर हटाया गया हो सकता है या लिंक पुराना हो सकता है।",
+    "backToVouchers": "वाउचर सूची पर वापस जाएं",
+    "voucherValue": "वाउचर मूल्य",
+    "quantity": "मात्रा",
+    "addToCart": "कार्ट में जोड़ें",
+    "removeFromCart": "कार्ट से हटाएं",
+    "buyNow": "अभी खरीदें",
+    "addToWishlist": "विशलिस्ट में जोड़ें",
+    "removeFromWishlist": "विशलिस्ट से हटाएं",
+    "removedFromCart": "कार्ट से हटाया गया!",
+    "addedToCart": "कार्ट में जोड़ा गया!",
+    "addingToCart": "कार्ट में जोड़ा जा रहा है...",
+    "removingFromCart": "कार्ट से हटाया जा रहा है...",
+    "redirectingToCart": "कार्ट पर रीडायरेक्ट हो रहा है...",
+    "itemAddedToWishlist": "आइटम विशलिस्ट में जोड़ा गया!",
+    "itemRemovedFromWishlist": "आइटम विशलिस्ट से हटाया गया!",
+    "validFor": "{months} {monthLabel} के लिए <br /> वैध",
+    "validForMonth": "महीना",
+    "validForMonths": "महीने",
+    "redeemOnline": "ऑनलाइन रिडीम करें",
+    "redeemInStore": "इन-स्टोर रिडीम करें",
+    "redeemOnlineOrInstore": "ऑनलाइन या <br /> इन-स्टोर रिडीम करें",
+    "clubWithBrandOffers": "ब्रांड <br /> ऑफर के साथ जोड़ें",
+    "cannotClubWithBrandOffers": "ब्रांड ऑफर के <br /> साथ जोड़ा नहीं जा सकता",
+    "reusableTillBalance": "बैलेंस खत्म होने तक <br /> पुन: उपयोग करने योग्य",
+    "oneTimeUse": "एक बार उपयोग",
+    "rating": "रेटिंग: {rating}",
+    "reviews": "{count} समीक्षाएं",
+    "showDetails": "विवरण दिखाएं",
+    "hideDetails": "विवरण छिपाएं",
+    "share": "साझा करें"
+  },
+  "voucherFilters": {
+    "title": "फ़िल्टर",
+    "button": "फ़िल्टर",
+    "redeemAt": "रिडीम करें",
+    "pointsRange": "पॉइंट्स रेंज",
+    "both": "दोनों",
+    "inStore": "इन-स्टोर",
+    "online": "ऑनलाइन",
+    "showingVouchers": "{min} - {max} पॉइंट्स के बीच वाउचर दिखा रहे हैं",
+    "clearAll": "सभी साफ़ करें",
+    "apply": "लागू करें"
+  },
+  "voucherSort": {
+    "sortByPrefix": "क्रमबद्ध करें:",
+    "title": "क्रमबद्ध करें",
+    "button": "क्रमबद्ध करें"
+  }
+}

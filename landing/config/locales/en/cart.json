@@ -1,0 +1,87 @@
+{
+  "breadcrumb": {
+    "home": "Home",
+    "cart": "Cart"
+  },
+  "items": {
+    "title": "Items",
+    "emptyCart": "Your cart is empty",
+    "continueShopping": "Continue Shopping"
+  },
+  "orderSummary": {
+    "title": "Order Details",
+    "cartTotal": "Cart Total",
+    "pointsUsed": "{currency} Used",
+    "deliveryCharge": "Delivery Charge",
+    "free": "FREE",
+    "orderTotal": "Order Total",
+    "proceed": "Proceed",
+    "cartIsEmpty": "Cart is Empty",
+    "outOfStockCannotAdd": "This product is out of stock and cannot be added to cart.",
+    "outOfStockCannotProceed": "Please remove out-of-stock items from your cart to proceed to payment.",
+    "mobile": {
+      "totalCartValue": "Total cart value",
+      "proceedToPay": "Proceed To Pay"
+    }
+  },
+  "cartItem": {
+    "deliveryInDays": "Delivery in 5 days",
+    "deliveryIn": "Delivery in",
+    "deliveryDays": "5 days",
+    "removeItem": "Remove item",
+    "decreaseQuantity": "Decrease quantity",
+    "increaseQuantity": "Increase quantity",
+    "outOfStock": "OUT OF STOCK",
+    "notAvailable": "NOT AVAILABLE",
+    "updatingCart": "Updating",
+    "updatingCartDescription": "Please wait while we update your cart...",
+    "quantityIncreased": "Quantity increased",
+    "quantityIncreasedDescription": "Item quantity has been updated in your cart",
+    "quantityDecreased": "Quantity decreased",
+    "quantityDecreasedDescription": "Item quantity has been updated in your cart",
+    "updateFailed": "Update failed",
+    "updateFailedDescription": "Failed to update cart. Please try again.",
+    "addToCartFailed": "Add to Cart Failed",
+    "addToCartFailedDescription": "An error occurred while adding to cart"
+  },
+  "voucherRedemptionDialog": {
+    "title": "Check Voucher Redemption",
+    "description": "Please check whether your vouchers are valid online, in-store, or both before continuing.",
+    "backToCart": "Back to Cart",
+    "continue": "Continue"
+  },
+  "unavailableCartItemDialog": {
+    "title": "Item unavailable",
+    "unavailableDescription": "{productName} is no longer available and cannot be purchased.",
+    "outOfStockDescription": "{productName} is currently out of stock.",
+    "removeFromCart": "Remove from cart",
+    "continueShopping": "Continue shopping"
+  },
+  "removeFromCartDialog": {
+    "itemAlt": "Item",
+    "title": "Remove from Cart?",
+    "description": "You can move it to your Wishlist to buy later.",
+    "remove": "Remove",
+    "moveToWishlist": "Move to Wishlist"
+  },
+  "addressSection": {
+    "change": "Change",
+    "deliverTo": "Deliver to",
+    "selectAddress": "Select Address",
+    "selectShippingAddressError": "Please select your shipping address"
+  },
+  "voucherDeliverySection": {
+    "title": "Send details to",
+    "emailAddress": "Email address",
+    "phoneNumber": "Phone number",
+    "selectEmailError": "Please select an email address",
+    "selectPhoneError": "Please select a phone number"
+  },
+  "emptyCart": {
+    "title": "Your cart awaits!",
+    "description": "Explore available products and begin your selection",
+    "continueShopping": "Continue Shopping",
+    "addFromWishlist": "Add from Wishlist",
+    "imageAlt": "Empty cart"
+  }
+}

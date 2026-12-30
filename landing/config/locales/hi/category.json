@@ -1,0 +1,40 @@
+{
+  "selectCategory": "श्रेणी चुनें",
+  "productsFound": "{totalProducts} उत्पाद मिले",
+  "sortBy": "क्रमबद्ध करें:",
+  "noProductsFound": "चयनित फ़िल्टर के लिए कोई उत्पाद नहीं मिला।",
+  "tryAdjustingFilters": "अपने फ़िल्टर समायोजित करें या अन्य श्रेणियां ब्राउज़ करें।",
+  "sortOptions": {
+    "relevance": "प्रासंगिकता",
+    "newestFirst": "नवीनतम पहले",
+    "priceLowToHigh": "कीमत: कम से अधिक",
+    "priceHighToLow": "कीमत: अधिक से कम"
+  },
+  "sort": {
+    "title": "क्रमबद्ध करें",
+    "button": "क्रमबद्ध करें"
+  },
+  "filters": {
+    "title": "फ़िल्टर",
+    "button": "फ़िल्टर",
+    "clearAll": "सभी साफ़ करें",
+    "apply": "लागू करें",
+    "tabs": {
+      "categories": "श्रेणियां",
+      "brands": "ब्रांड",
+      "priceRange": "कीमत रेंज"
+    },
+    "sections": {
+      "categories": "उप श्रेणियां",
+      "brands": "ब्रांड",
+      "priceRange": "कीमत रेंज"
+    },
+    "showLess": "- कम दिखाएं",
+    "showMore": "+ {count} और"
+  },
+  "priceRange": {
+    "points": "पॉइंट्स",
+    "miles": "माइल्स",
+    "range": "{min} - {max} {currency}"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "breadcrumb": {
+    "home": "Home",
+    "orderConfirmation": "Order Confirmation"
+  },
+  "confirmingPayment": "Confirming payment with the bank. Please do not close this window.",
+  "messages": {
+    "paymentConfirmationFailed": "Payment Confirmation Failed",
+    "paymentConfirmationFailedDescription": "An error occurred while confirming your payment."
+  },
+  "frequentlyPairedTogether": {
+    "title": "Frequently Paired Together",
+    "viewAll": "View All"
+  },
+  "paymentStatus": {
+    "failure": {
+      "title": "Oops, payment failed!",
+      "message": "It looks like something went wrong with your payment. Don't worry, you can try again!",
+      "orderId": "Order ID",
+      "orderHistory": "Order history",
+      "retryPayment": "Buy now"
+    },
+    "success": {
+      "title": "Order Placed!",
+      "description": "A confirmation email with all the details has been sent to your inbox",
+      "orderId": "Order ID:",
+      "pointsRedeemed": "{points} {currency} Redeemed",
+      "milesRedeemed": "{points} {currency} Redeemed",
+      "orderHistory": "Order History",
+      "continueShopping": "Continue Shopping",
+      "viewFaq": "View FAQ",
+      "itemsInOrder": "Items in Your Order",
+      "vouchersReady": "Your voucher is ready to be used!",
+      "deliveryInDays": "Delivery in 5 days"
+    }
+  }
+}

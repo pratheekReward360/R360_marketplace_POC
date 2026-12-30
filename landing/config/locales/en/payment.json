@@ -1,0 +1,80 @@
+{
+  "breadcrumb": {
+    "home": "Home",
+    "payment": "Payment"
+  },
+  "messages": {
+    "pointsRedeemedSuccessfully": "{currency} Redeemed Successfully",
+    "redemptionFailed": "Redemption Failed",
+    "redemptionFailedDescription": "An error occurred while redeeming points. Please try again.",
+    "failedToInitiateOrder": "Failed to initiate order",
+    "failedToInitiateOrderDescription": "An error occurred while initiating the order. Please try again.",
+    "redirectToCart": "Redirected to Cart",
+    "redirectToCartDescription": "Please proceed to payment from the cart page to complete your order.",
+    "redirectToPayment": "You will be redirected to the payment page",
+    "redirectToPaymentDescription": "You'll be redirected to the payment screen to make the balance payment",
+    "currencyChanged": "Currency Changed",
+    "currencyChangedDescription": "You have switched currency. Please proceed to payment from the cart page."
+  },
+  "redeemPoints": {
+    "placingOrderCountdown": "Placing your order in {countdown}s ...",
+    "didntIntendToRedeem": "Didn't intend to redeem?",
+    "cancelRedemption": "CANCEL REDEMPTION",
+    "title": "{currency} to redeem",
+    "youWillPay": "You'll pay",
+    "byRedeeming": "by redeeming",
+    "agreementRequired": "Agreement Required",
+    "agreementRequiredDescription": "Please agree to the Terms and Conditions and Privacy Policy to proceed",
+    "termsAndConditions": "Terms and Conditions",
+    "privacyPolicy": "Privacy Policy",
+    "agreementPrefix": "By redeeming {currency}, you agree to",
+    "agreementConjunction": "and",
+    "min": "Min:",
+    "max": "Max:",
+    "invalidAmount": "Invalid Amount",
+    "invalidAmountDescription": "Please enter a valid amount within the allowed range.",
+    "minAmountRequired": "Minimum Amount Required",
+    "minAmountRequiredDescription": "The redemption amount must be at least {min} {currency}.",
+    "maxAmountExceeded": "Maximum Amount Exceeded",
+    "maxAmountExceededDescription": "The redemption amount cannot exceed {max} {currency}.",
+    "balanceAmountToPay": "Balance amount to pay:",
+    "noBalancePayable": "100% Redemption, no balance payable",
+    "confirmAndProceed": "Confirm & proceed to pay",
+    "confirmAndPlaceOrder": "Confirm & place order",
+    "failedToLoadContent": "Failed to load content."
+  },
+  "orderSummary": {
+    "title": "Order Details",
+    "totalPayableTitle": "Total payable",
+    "subtotalLabel": "Subtotal",
+    "taxesAndFees": "Taxes & Fees",
+    "cartTotal": "Cart Total",
+    "pointsUsed": "{currency} Used",
+    "deliveryCharge": "Delivery Charge",
+    "redemptionFee": "Redemption Fee",
+    "orderTotal": "Order Total",
+    "balancePayable": "Balance Payable",
+    "free": "FREE",
+    "itemSummaryTitle": "Item summary",
+    "itemSummaryFallback": "Cart value - {amount}",
+    "secureRedemptions": "100% SECURE REDEMPTIONS"
+  },
+  "redemptionSuccess": {
+    "successfullyRedeemed": "Successfully redeemed!",
+    "completeBalancePayment": "Complete balance payment of {amount} to finish placing your order",
+    "payBalance": "Pay balance {amount}"
+  },
+  "swipeToRedeem": {
+    "swipeToRedeem": "Swipe to redeem",
+    "redeemed": "Redeemed!"
+  },
+  "redirectModal": {
+    "title": "Redirecting you securely...",
+    "description": "Please don't refresh or close this page. We're taking you to a secure destination.",
+    "instruction": "Don't refresh or close this page."
+  },
+  "processingModal": {
+    "title": "We're processing your order...",
+    "description": "Please don't refresh or close this page. We're taking you to a secure destination."
+  }
+}

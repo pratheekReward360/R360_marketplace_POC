@@ -1,0 +1,39 @@
+{
+  "breadcrumb": {
+    "home": "Home",
+    "search": "Search"
+  },
+  "backToHome": "Back to Home",
+  "title": "Search Results",
+  "placeholder": "Search products or brands",
+  "searching": "Searching...",
+  "resultsCount": "Found {total} {result} for \"{query}\"",
+  "resultsCountWithRange": "Showing {range} of {total} {result} for \"{query}\"",
+  "result": "result",
+  "results": "results",
+  "error": {
+    "title": "Something went wrong with your search",
+    "description": "Please try again later"
+  },
+  "noResults": {
+    "imageAlt": "No results found",
+    "title": "No results found for \"{query}\"",
+    "description": "Try a different search term or browse our categories",
+    "returnHome": "Return to home page"
+  },
+  "emptyState": {
+    "title": "Enter a search term to find products",
+    "description": "Search for products by name, brand, or category"
+  },
+  "filters": {
+    "productTypeLabel": "Product Type",
+    "productType": {
+      "all": "All",
+      "products": "Products",
+      "vouchers": "Vouchers"
+    },
+    "category": "Category",
+    "categoryAll": "All Categories",
+    "sortBy": "Sort by"
+  }
+}

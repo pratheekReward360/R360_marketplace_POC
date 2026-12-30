@@ -1,0 +1,78 @@
+{
+  "redirect": {
+    "message": "Redirecting to product details..."
+  },
+  "deliveryInfo": {
+    "truckAlt": "Truck",
+    "checkDelivery": "Check delivery",
+    "enterPincode": "Enter Pincode",
+    "edit": "EDIT",
+    "check": "CHECK",
+    "invalidPincode": "Enter valid pin code",
+    "notServiceable": "Pincode is not serviceable",
+    "standardDelivery": "Delivery within {days} Days",
+    "pincodeTooltip": "Enter your pincode to check delivery availability and estimated delivery time.",
+    "benefits": {
+      "freeDelivery": "Free Delivery",
+      "qualityAssured": "Quality Assured",
+      "nonReturnable": "Non Returnable",
+      "returnable": "Returnable within {days} Days",
+      "codAvailable": "COD Available"
+    }
+  },
+  "productPage": {
+    "notFound": "Product not found",
+    "notFoundDescription": "This product may have been removed or the link might be outdated.",
+    "backToListing": "Back to products",
+    "error": "Something went wrong",
+    "quantity": "Quantity",
+    "addToCart": "Add to Cart",
+    "removeFromCart": "Remove from Cart",
+    "buyNow": "Redeem Now",
+    "addToWishlist": "Add to wishlist",
+    "removeFromWishlist": "Remove from wishlist",
+    "unavailable": "Unavailable",
+    "notifyMe": "Notify me",
+    "previous": "Previous",
+    "next": "Next",
+    "goToSlide": "Go to slide {index}",
+    "productDetails": "Product Details",
+    "thumb": "Thumb {index}",
+    "productImage": "Product {index}",
+    "imageViewer": {
+      "title": "Product image viewer",
+      "close": "Close image viewer",
+      "chooseAngle": "Choose a different angle",
+      "selected": "Selected",
+      "showImage": "Show image {index}"
+    }
+  },
+  "productCard": {
+    "addToWishlist": "Add to wishlist",
+    "removeFromWishlist": "Remove from wishlist",
+    "new": "NEW",
+    "off": "{discount}% OFF",
+    "outOfStock": "OUT OF STOCK",
+    "productNotFound": "PRODUCT NOT FOUND"
+  },
+  "productAttributes": {
+    "color": "Color",
+    "size": "Size",
+    "storage": "Storage",
+    "rating": "Rating",
+    "reviews": "Reviews"
+  },
+  "productDetails": {
+    "shortDescription": "Short Description",
+    "longDescription": "Description",
+    "brand": "Brand",
+    "specifications": "Specifications",
+    "configurable": "Product Options",
+    "additionalInfo": "Additional Information",
+    "terms": "Terms & Conditions",
+    "howToUse": "How to Use",
+    "warranty": "Warranty",
+    "returnPolicy": "Return Policy",
+    "packageContents": "Package Contents"
+  }
+}

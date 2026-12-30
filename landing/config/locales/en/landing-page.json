@@ -1,0 +1,89 @@
+{
+  "trendingProducts": {
+    "fallbackTitle": "Based on your points",
+    "fallbackCta": "Explore"
+  },
+  "featuredVouchers": {
+    "fallbackTitle": "Curated for you",
+    "fallbackCta": "Explore",
+    "onwards": "Onwards",
+    "imageUnavailable": "Image unavailable",
+    "defaultTerms": "In-Store • Online"
+  },
+  "exclusiveDeals": {
+    "title": "Exclusive Deals",
+    "exploreButton": "Explore",
+    "tabs": {
+      "redeem": "REDEEM",
+      "earn": "EARN"
+    },
+    "descriptions": {
+      "redeem": "Redeem your points at top brand stores.",
+      "earn": "Earn points when you shop at these partner stores."
+    }
+  },
+  "pointsCategoryTriard": {
+    "banner": {
+      "alt": "Points Background",
+      "mobileAlt": "Mobile Points Background"
+    },
+    "preLogin": {
+      "title": "Experience more with every reward",
+      "titleMobile": "Experience more <br /> with every reward",
+      "loginButton": "Login"
+    },
+    "postLogin": {
+      "points": "POINTS",
+      "miles": "MILES",
+      "viewSummary": "View Summary"
+    },
+    "promo": {
+      "creditCard": "Up to <b>10 Points</b> per <b>₹200</b> Credit Card spend",
+      "debitCard": "Up to <b>10 Points</b> per <b>₹200</b> Debit Card spend"
+    },
+    "categories": {
+      "store": {
+        "label": "Store",
+        "icon": "/assets/CategoryPercentage.webp"
+      },
+      "vouchers": {
+        "label": "Vouchers",
+        "icon": "/assets/CategoryVouchers.webp"
+      },
+      "deals": {
+        "label": "Partner Deals",
+        "icon": "/assets/CategoryCart.webp"
+      },
+      "travel": {
+        "label": "Travel EDGE",
+        "icon": "/assets/Categorysuitcase.webp"
+      }
+    }
+  },
+  "swipeToRedeem": {
+    "text": "Swipe to redeem"
+  },
+  "edgeRewardLanding": {
+    "debitCard": "DEBIT CARD",
+    "creditCard": "CREDIT CARD",
+    "earnUpTo": "EARN UP TO",
+    "forEverySpent": "for every Rs. 200 spent on {cardType} cards"
+  },
+  "circularCarousel": {
+    "defaultTitle": "Deals of the month"
+  },
+  "similarProducts": {
+    "title": "Similar Products",
+    "viewAll": "View All"
+  },
+  "viewAllCategory": {
+    "title": "All Categories",
+    "searchPlaceholder": "Search categories...",
+    "noCategoriesAvailable": "No categories available",
+    "noCategoriesFound": "No categories found matching \"{query}\"",
+    "showingCategories": "Showing {count} {plural}",
+    "category": "category",
+    "categories": "categories",
+    "matching": "matching \"{query}\""
+  }
+}

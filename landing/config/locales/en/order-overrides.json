@@ -1,0 +1,14 @@
+{
+  "UNKNOWN": {
+    "imagePath": "https://d2t4zwtead1tg4.cloudfront.net/thumbnail_pos-machine.png",
+    "localeKey": "Partner Redemption"
+  },
+  "RTR_ONLINE": {
+    "imagePath": "https://d2t4zwtead1tg4.cloudfront.net/thumbnail_pos-machine.png",
+    "localeKey": "Online Redemption"
+  },
+  "RTR_OFFLINE": {
+    "imagePath": "https://d2t4zwtead1tg4.cloudfront.net/thumbnail_pos-machine.png",
+    "localeKey": "Point of Sale Redemption"
+  }
+}

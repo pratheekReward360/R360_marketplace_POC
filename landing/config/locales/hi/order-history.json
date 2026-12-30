@@ -1,0 +1,112 @@
+{
+  "breadcrumb": {
+    "home": "होम",
+    "orderHistory": "ऑर्डर इतिहास",
+    "orderDetails": "ऑर्डर विवरण"
+  },
+  "tabs": {
+    "all": "सभी",
+    "completed": "पूर्ण",
+    "processing": "प्रसंस्करण",
+    "cancelled": "रद्द",
+    "returned": "वापस किया गया"
+  },
+  "placedOn": "{date} को दिया गया",
+  "noOrderDetails": "कोई ऑर्डर विवरण नहीं मिला",
+  "orderStatus": {
+    "title": "ऑर्डर स्थिति",
+    "placed": "दिया गया",
+    "shipped": "शिप किया गया",
+    "delivered": "डिलीवर किया गया",
+    "cancelled": "रद्द",
+    "returned": "वापस किया गया",
+    "expectedToShip": "{date} को शिप होने की उम्मीद है",
+    "placedOn": "{date} को ऑर्डर दिया गया",
+    "shippedOn": "{date} को ऑर्डर शिप किया गया",
+    "deliveredOn": "{date} को ऑर्डर डिलीवर किया गया",
+    "cancelledOn": "{date} को ऑर्डर रद्द किया गया",
+    "returnedOn": "{date} को ऑर्डर वापस किया गया"
+  },
+  "orderStatusInfo": {
+    "placedReceived": "आपका ऑर्डर प्राप्त हो गया है, हमने आपका ऑर्डर प्राप्त कर लिया है",
+    "shippedCancellationClosed": "आपका ऑर्डर शिप हो गया है, अब रद्द करने की अवधि बंद है",
+    "refundInitiated": "रिफंड शुरू कर दिया गया है, पॉइंट्स 5–7 कार्यदिवसों में क्रेडिट हो जाएंगे"
+  },
+  "orderDetails": {
+    "orderReference": "ऑर्डर रेफरेंस",
+    "itemCode": "आइटम कोड",
+    "email": "ईमेल पता",
+    "phone": "मोबाइल नंबर",
+    "shippedAddress": "शिप किया गया पता",
+    "paymentMode": "भुगतान का तरीका",
+    "pointsUsed": "उपयोग किए गए {currency}"
+  },
+  "paymentDetails": {
+    "title": "भुगतान विवरण",
+    "cartTotal": "कार्ट कुल",
+    "redeemedPoints": "रिडीम किए गए {currency}",
+    "deliveryCharge": "डिलीवरी शुल्क",
+    "free": "मुफ्त",
+    "totalAmountPaid": "कुल भुगतान राशि"
+  },
+  "helpLink": {
+    "text": "सहायता चाहिए?",
+    "modalTitle": "सहायता चाहिए?"
+  },
+  "actions": {
+    "download": "डाउनलोड"
+  },
+  "contact": {
+    "title": "मदद चाहिए? संपर्क करें",
+    "email": "ईमेल",
+    "mobile": "मोबाइल"
+  },
+  "productImageAlt": "उत्पाद छवि",
+  "orderInfo": {
+    "placedOn": "{date} को दिया गया",
+    "qty": "मात्रा:",
+    "voucherViewHint": "वाउचर विवरण देखने के लिए तीर पर क्लिक करें।",
+    "resendVoucher": "वाउचर पुनः भेजें",
+    "unavailable": "अनुपलब्ध"
+  },
+  "statusText": {
+    "orderDelivered": "ऑर्डर {date} को डिलीवर किया गया",
+    "orderDeliveredAndReturned": "ऑर्डर {date} को डिलीवर और वापस किया गया",
+    "orderCancelled": "ऑर्डर {date} को रद्द किया गया",
+    "willBeDelivered": "{date} को डिलीवर किया जाएगा",
+    "awaitingConfirmation": "पुष्टि की प्रतीक्षा",
+    "orderFailed": "ऑर्डर {date} को विफल हुआ"
+  },
+  "statusLabel": {
+    "confirmed": "पुष्टि",
+    "processing": "प्रसंस्करण",
+    "failed": "विफल",
+    "cancelled": "रद्द",
+    "returned": "वापस किया गया",
+    "awaitingConfirmation": "पुष्टि की प्रतीक्षा"
+  },
+  "qtyAndDate": "मात्रा: {qty} • {date}",
+  "loadingMore": "अधिक ऑर्डर लोड हो रहे हैं…",
+  "empty": {
+    "imageAlt": "खाली ऑर्डर इतिहास चित्रण",
+    "title": "अभी तक कोई ऑर्डर नहीं",
+    "filteredTitle": "अभी तक कोई {tab} ऑर्डर नहीं",
+    "description": "एक बार जब आप कोई ऑर्डर देते हैं, तो आप सभी विवरण यहां देखेंगे।",
+    "button": "अपना पहला ऑर्डर दें"
+  },
+  "resendVoucher": {
+    "text": "वाउचर विवरण आपके ईमेल और फोन पर भेजें",
+    "button": "विवरण भेजें",
+    "successMessage": "वाउचर सफलतापूर्वक पुनः भेजा गया।",
+    "successMessageDescription": "वाउचर विवरण आपके ईमेल और फोन पर पुनः भेज दिए गए हैं।",
+    "failedMessage": "वाउचर पुनः भेजना विफल रहा",
+    "failedMessageDescription": "वाउचर पुनः भेजने में विफल। कृपया बाद में पुनः प्रयास करें।"
+  },
+  "contactError": "संपर्क विवरण लोड करने में विफल।",
+  "noContactDetails": "कोई संपर्क विवरण उपलब्ध नहीं है।",
+  "orderOverrides": {
+    "onlineSale": "ऑनलाइन बिक्री",
+    "offlineSale": "ऑफलाइन बिक्री",
+    "thirdPartySale": "थर्ड पार्टी बिक्री"
+  }
+}

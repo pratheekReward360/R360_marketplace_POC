@@ -1,0 +1,12 @@
+{
+  "name": "axis-marketplace-poc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "EDGE REWARDS landing page with EdgeStore and Edge Rewards 3.0 as options",
+  "scripts": {
+    "setup": "node scripts/run.mjs setup",
+    "dev": "node scripts/run.mjs dev",
+    "build": "node scripts/run.mjs build",
+    "start": "node scripts/run.mjs start"
+  }
+}

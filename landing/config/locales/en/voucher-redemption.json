@@ -1,0 +1,94 @@
+{
+  "tabs": {
+    "howToRedeem": "How to redeem",
+    "termsOfUse": "Terms of use",
+    "helpline": "Helpline"
+  },
+  "voucherCategoryTabs": {
+    "both": "Both",
+    "inStoreOnline": "In-Store • Online",
+    "inStore": "In-Store",
+    "online": "Online",
+    "redeemAtLabel": "Redeem at",
+    "all": "All",
+    "unitPoints": "Points",
+    "unitMiles": "Miles",
+    "onwards": "onwards",
+    "from": "From",
+    "noVouchers": "No vouchers available in this category right now.",
+    "checkBackSoon": "Check back soon for new offers.",
+    "loadCategoriesError": "Unable to load voucher categories at the moment. Please try again later.",
+    "loadVouchersError": "Unable to load vouchers. Please try again later.",
+    "noRedemptionDetails": "No additional redemption details available."
+  },
+  "voucherPage": {
+    "breadcrumb": {
+      "home": "Home",
+      "vouchers": "Vouchers",
+      "voucher": "Voucher"
+    },
+    "bannerAlt": "Banner",
+    "mobileBannerAlt": "Mobile Banner",
+    "bannerLink": ""
+  },
+  "discoverProducts": {
+    "title": "Discover Products",
+    "exploreAll": "Explore All",
+    "scrollLeft": "Scroll discover products left",
+    "scrollRight": "Scroll discover products right"
+  },
+  "voucherDetail": {
+    "price": "Price",
+    "redeemFor": "Redeem for",
+    "forUse": "For use",
+    "notFound": "Voucher not found",
+    "notFoundDescription": "This voucher may have been removed or the link might be outdated.",
+    "backToVouchers": "Back to vouchers",
+    "voucherValue": "Voucher Value",
+    "quantity": "Quantity",
+    "addToCart": "Add to Cart",
+    "removeFromCart": "Remove from Cart",
+    "buyNow": "Redeem Now",
+    "addToWishlist": "Add to wishlist",
+    "removeFromWishlist": "Remove from wishlist",
+    "removedFromCart": "Removed from Cart!",
+    "addedToCart": "Added to Cart!",
+    "addingToCart": "Updating...",
+    "removingFromCart": "Updating...",
+    "redirectingToCart": "Updating...",
+    "itemAddedToWishlist": "Item added to Wishlist!",
+    "itemRemovedFromWishlist": "Item removed from Wishlist!",
+    "validFor": "Valid for <br /> {months} {monthLabel}",
+    "validForMonth": "month",
+    "validForMonths": "months",
+    "redeemOnline": "Redeem online",
+    "redeemInStore": "Redeem in-store",
+    "redeemOnlineOrInstore": "Redeem online or <br /> in-store",
+    "clubWithBrandOffers": "Club with brand <br /> offers",
+    "cannotClubWithBrandOffers": "Cannot club with <br /> brand offers",
+    "reusableTillBalance": "Reusable till <br /> balance is over",
+    "oneTimeUse": "One-time use",
+    "rating": "Rating: {rating}",
+    "reviews": "{count} Reviews",
+    "showDetails": "Show details",
+    "hideDetails": "Hide details",
+    "share": "Share"
+  },
+  "voucherFilters": {
+    "title": "Filters",
+    "button": "FILTER",
+    "redeemAt": "Redeem At",
+    "pointsRange": "Points Range",
+    "both": "Both",
+    "inStore": "In-Store",
+    "online": "Online",
+    "showingVouchers": "Showing vouchers between {min} - {max} Points",
+    "clearAll": "Clear All",
+    "apply": "Apply"
+  },
+  "voucherSort": {
+    "sortByPrefix": "Sort by:",
+    "title": "Sort",
+    "button": "SORT"
+  }
+}

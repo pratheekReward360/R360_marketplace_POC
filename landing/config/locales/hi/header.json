@@ -1,0 +1,23 @@
+{
+  "logo": {
+    "bankAlt": "बैंक लोगो",
+    "edgeRewardsAlt": "Edge Rewards",
+    "mobileBankAlt": "मोबाइल बैंक लोगो"
+  },
+  "menu": {
+    "myOrders": "मेरे ऑर्डर",
+    "wishlist": "विशलिस्ट",
+    "pointsSummary": "पॉइंट्स सारांश",
+    "help": "सहायता",
+    "logout": "लॉग आउट"
+  },
+  "profile": {
+    "profileOptions": "प्रोफ़ाइल विकल्प",
+    "closeProfile": "प्रोफ़ाइल बंद करें",
+    "userAccount": "उपयोगकर्ता खाता",
+    "shoppingCart": "शॉपिंग कार्ट"
+  },
+  "currency": {
+    "toggleLabel": "पॉइंट्स या माइल्स चुनें"
+  }
+}

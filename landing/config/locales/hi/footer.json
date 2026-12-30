@@ -1,0 +1,33 @@
+{
+  "links": {
+    "aboutUs": "हमारे बारे में",
+    "dealsStore": "डील्स स्टोर",
+    "travelEdge": "ट्रैवल EDGE",
+    "faqs": "अक्सर पूछे जाने वाले प्रश्न",
+    "contactUs": "संपर्क करें",
+    "privacyPolicy": "गोपनीयता नीति",
+    "termsAndConditions": "नियम और शर्तें",
+    "termsOfUse": "उपयोग की शर्तें"
+  },
+  "travelEdge": {
+    "redirecting": "ट्रैवल Edge पर रीडायरेक्ट हो रहा है...",
+    "preparing": "ट्रैवल Edge तैयार किया जा रहा है...",
+    "pleaseWait": "कृपया प्रतीक्षा करें जब तक हम आपको ट्रैवल Edge पर रीडायरेक्ट करते हैं।",
+    "unavailable": "ट्रैवल Edge अस्थायी रूप से उपलब्ध नहीं है। कृपया बाद में पुनः प्रयास करें।",
+    "errorTitle": "ट्रैवल Edge त्रुटि",
+    "dismiss": "बंद करें",
+    "ariaRedirecting": "ट्रैवल Edge पर रीडायरेक्ट हो रहा है",
+    "ariaError": "ट्रैवल Edge त्रुटि"
+  },
+  "copyright": "कॉपीराइट © 2025 Axis Bank, India",
+  "poweredBy": "द्वारा संचालित:",
+  "logos": {
+    "axisBankAlt": "Axis Bank",
+    "edgeRewardsAlt": "Edge Rewards",
+    "openEdgeRewardsAlt": "Open Edge Rewards"
+  },
+  "urls": {
+    "faqs": "",
+    "termsAndConditions": "https://www.axisbank.com/docs/default-source/default-document-library/edge-rewards/terms-and-conditions-for-edge-rewards.pdf"
+  }
+}

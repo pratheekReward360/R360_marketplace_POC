@@ -1,0 +1,73 @@
+/* EDGE 3.0 theme for Tailwind CSS v4. Mirrors src/index.ts. */
+
+@theme {
+  --color-burgundy: #97144d;
+  --color-burgundy-deep: #6e0f38;
+  --color-burgundy-ink: #4a0a26;
+  --color-cta: #a11450;
+  --color-pink: #c80f55;
+  --color-blush: #fceff4;
+  --color-blush-strong: #f8dce7;
+  --color-lavender: #f4ebf9;
+  --color-lavender-strong: #e8d6f2;
+  --color-canvas: #f1f4f7;
+  --color-surface: #ffffff;
+  --color-ink: #1b1b22;
+  --color-ink-2: #4a4d57;
+  --color-ink-3: #676c79;
+  --color-line: #e3e6ec;
+  --color-line-strong: #cdd2da;
+  --color-coin: #f5b700;
+  --color-success: #16794a;
+  --color-success-soft: #e7f5ec;
+  --color-warning: #97144d;
+  --color-warning-soft: #fceff4;
+  --color-danger: #c62828;
+  --color-danger-soft: #fdecec;
+
+  --font-sans: var(--font-lato-rupee), var(--font-lato), system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 0.04), 0 1px 3px rgb(16 24 40 / 0.05);
+  --shadow-raised: 0 10px 30px -10px rgb(74 10 38 / 0.22), 0 2px 6px rgb(16 24 40 / 0.05);
+  --shadow-overlay: 0 24px 60px -12px rgb(27 27 34 / 0.28);
+  --shadow-cta: 0 8px 20px -8px rgb(161 20 80 / 0.55);
+
+  --ease-edge: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-emphasized: cubic-bezier(0.3, 0, 0, 1);
+
+  --breakpoint-lg: 64rem;
+  --breakpoint-wide: 100rem;
+}
+
+/* ---- Type scale: one class, responsive (phone → web at 1024px) ---- */
+@utility t-hero { font-size: 40px; line-height: 44px; letter-spacing: -0.02em; @media (width >= 64rem) { font-size: 80px; line-height: 84px; } }
+@utility t-h1 { font-size: 30px; line-height: 36px; letter-spacing: -0.015em; @media (width >= 64rem) { font-size: 44px; line-height: 50px; } }
+@utility t-h2 { font-size: 24px; line-height: 30px; letter-spacing: -0.01em; @media (width >= 64rem) { font-size: 32px; line-height: 38px; } }
+@utility t-h3 { font-size: 20px; line-height: 26px; font-weight: 700; @media (width >= 64rem) { font-size: 22px; line-height: 28px; } }
+@utility t-h4 { font-size: 17px; line-height: 22px; font-weight: 700; @media (width >= 64rem) { font-size: 18px; line-height: 24px; } }
+@utility t-body-l { font-size: 17px; line-height: 26px; @media (width >= 64rem) { font-size: 18px; line-height: 28px; } }
+@utility t-body { font-size: 16px; line-height: 24px; }
+@utility t-body-s { font-size: 14px; line-height: 20px; }
+@utility t-caption { font-size: 13px; line-height: 18px; }
+@utility t-micro { font-size: 12px; line-height: 16px; }
+@utility t-eyebrow { font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+@utility t-num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
+
+/* Big numbers (balances, totals, prices as heroes): one scale, always tabular and bold */
+@utility t-stat-xl { font-size: 34px; line-height: 38px; font-weight: 700; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; @media (width >= 64rem) { font-size: 44px; line-height: 48px; } }
+@utility t-stat-l { font-size: 28px; line-height: 32px; font-weight: 700; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; @media (width >= 64rem) { font-size: 34px; line-height: 38px; } }
+@utility t-stat { font-size: 22px; line-height: 28px; font-weight: 700; font-variant-numeric: tabular-nums; @media (width >= 64rem) { font-size: 26px; line-height: 32px; } }
+@utility t-stat-s { font-size: 18px; line-height: 24px; font-weight: 700; font-variant-numeric: tabular-nums; @media (width >= 64rem) { font-size: 20px; line-height: 26px; } }
+
+/* Axis title style: light lead + black italic burgundy accent */
+@utility title-lead { font-weight: 300; }
+@utility title-accent { font-weight: 900; font-style: italic; color: var(--color-burgundy); }
+
+/* Content width on web: 1240px, and 1440px on large screens. The header lines up with it. */
+:root { --page: 1240px; @media (width >= 100rem) { --page: 1440px; } }
+@utility container-edge { width: 100%; max-width: var(--page); margin-inline: auto; padding-inline: 16px; @media (width >= 64rem) { padding-inline: 32px; max-width: calc(var(--page) + 64px); } }

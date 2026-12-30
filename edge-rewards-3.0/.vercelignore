@@ -1,0 +1,12 @@
+# Upload only what the web build needs
+/history
+**/node_modules
+**/.next
+**/.next-*
+**/.turbo
+**/coverage
+**/*.tsbuildinfo
+**/.env*
+**/*.log
+**/.DS_Store
+*.zip

@@ -1,0 +1,5 @@
+{ "name": "@edge/api", "version": "0.1.0", "private": true, "type": "module",
+  "exports": { ".": "./src/index.ts", "./contract": "./src/contract/index.ts" },
+  "scripts": { "typecheck": "tsc -p . --noEmit", "openapi": "tsx scripts/openapi.ts" },
+  "dependencies": { "zod": "^4.6.5", "@edge/core": "workspace:*" },
+  "devDependencies": { "zod-openapi": "^6.0.2", "tsx": "^4.23.15" } }

@@ -1,0 +1,80 @@
+{
+  "breadcrumb": {
+    "home": "होम",
+    "payment": "भुगतान"
+  },
+  "messages": {
+    "pointsRedeemedSuccessfully": "पॉइंट्स सफलतापूर्वक रिडीम किए गए",
+    "redemptionFailed": "रिडीम्प्शन विफल",
+    "redemptionFailedDescription": "पॉइंट्स रिडीम करते समय एक त्रुटि हुई। कृपया पुनः प्रयास करें।",
+    "failedToInitiateOrder": "ऑर्डर शुरू करने में विफल",
+    "failedToInitiateOrderDescription": "ऑर्डर शुरू करते समय एक त्रुटि हुई। कृपया पुनः प्रयास करें।",
+    "redirectToCart": "कार्ट पर पुनर्निर्देशित",
+    "redirectToCartDescription": "कृपया अपना ऑर्डर पूरा करने के लिए कार्ट पेज से भुगतान के लिए आगे बढ़ें।",
+    "redirectToPayment": "आपको भुगतान पेज पर पुनर्निर्देशित किया जाएगा",
+    "redirectToPaymentDescription": "पॉइंट्स रिडीम करने के बाद, आपको भुगतान पेज पर पुनर्निर्देशित किया जाएगा जहां आप किसी भी भुगतान मोड के माध्यम से अपना भुगतान पूरा कर सकते हैं।",
+    "currencyChanged": "मुद्रा बदली गई",
+    "currencyChangedDescription": "आपने मुद्रा बदल दी है। कृपया कार्ट पेज से भुगतान के लिए आगे बढ़ें।"
+  },
+  "redeemPoints": {
+    "placingOrderCountdown": "आपका ऑर्डर {countdown}s में प्लेस हो रहा है ...",
+    "didntIntendToRedeem": "रिडीम करने का इरादा नहीं था?",
+    "cancelRedemption": "रिडीम्प्शन रद्द करें",
+    "title": "{currency} रिडीम करें",
+    "youWillPay": "आप भुगतान करेंगे",
+    "byRedeeming": "रिडीम करके",
+    "agreementRequired": "समझौता आवश्यक",
+    "agreementRequiredDescription": "आगे बढ़ने के लिए कृपया नियम और शर्तें तथा गोपनीयता नीति से सहमत हों",
+    "termsAndConditions": "नियम और शर्तें",
+    "privacyPolicy": "गोपनीयता नीति",
+    "agreementPrefix": "{currency} रिडीम करके, आप सहमत हों",
+    "agreementConjunction": "और",
+    "min": "न्यूनतम:",
+    "max": "अधिकतम:",
+    "invalidAmount": "अमान्य राशि",
+    "invalidAmountDescription": "कृपया अनुमत सीमा के भीतर एक वैध राशि दर्ज करें।",
+    "minAmountRequired": "न्यूनतम राशि आवश्यक",
+    "minAmountRequiredDescription": "रिडीम्प्शन राशि कम से कम {min} {currency} होनी चाहिए।",
+    "maxAmountExceeded": "अधिकतम राशि पार हो गई",
+    "maxAmountExceededDescription": "रिडीम्प्शन राशि {max} {currency} से अधिक नहीं हो सकती।",
+    "balanceAmountToPay": "भुगतान योग्य शेष राशि:",
+    "noBalancePayable": "100% रिडीम्प्शन, कोई शेष राशि नहीं",
+    "confirmAndProceed": "कन्फर्म करें और भुगतान के लिए आगे बढ़ें",
+    "confirmAndPlaceOrder": "कन्फर्म करें और ऑर्डर प्लेस करें",
+    "failedToLoadContent": "सामग्री लोड नहीं हो सकी।"
+  },
+  "orderSummary": {
+    "title": "ऑर्डर विवरण",
+    "totalPayableTitle": "कुल भुगतान योग्य",
+    "subtotalLabel": "उप-योग",
+    "taxesAndFees": "कर और शुल्क",
+    "cartTotal": "कार्ट कुल",
+    "pointsUsed": "उपयोग किए गए पॉइंट्स",
+    "deliveryCharge": "डिलीवरी शुल्क",
+    "redemptionFee": "रिडीम्प्शन शुल्क",
+    "orderTotal": "ऑर्डर कुल",
+    "balancePayable": "भुगतान योग्य शेष",
+    "free": "मुफ्त",
+    "itemSummaryTitle": "आइटम सारांश",
+    "itemSummaryFallback": "कार्ट मूल्य - {amount}",
+    "secureRedemptions": "100% सुरक्षित रिडीम्प्शन"
+  },
+  "redemptionSuccess": {
+    "successfullyRedeemed": "सफलतापूर्वक रिडीम किया गया!",
+    "completeBalancePayment": "अपना ऑर्डर पूरा करने के लिए {amount} का शेष भुगतान पूरा करें",
+    "payBalance": "शेष {amount} का भुगतान करें"
+  },
+  "swipeToRedeem": {
+    "swipeToRedeem": "रिडीम करने के लिए स्वाइप करें",
+    "redeemed": "रिडीम किया गया!"
+  },
+  "redirectModal": {
+    "title": "आपको सुरक्षित रूप से पुनर्निर्देशित किया जा रहा है...",
+    "description": "कृपया इस पेज को रिफ्रेश या बंद न करें। हम आपको एक सुरक्षित स्थान पर ले जा रहे हैं।",
+    "instruction": "इस पेज को रिफ्रेश या बंद न करें।"
+  },
+  "processingModal": {
+    "title": "हम आपका ऑर्डर प्रोसेस कर रहे हैं...",
+    "description": "कृपया इस पेज को रिफ्रेश या बंद न करें। हम आपको एक सुरक्षित स्थान पर ले जा रहे हैं।"
+  }
+}

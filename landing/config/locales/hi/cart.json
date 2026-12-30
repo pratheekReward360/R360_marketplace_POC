@@ -1,0 +1,87 @@
+{
+  "breadcrumb": {
+    "home": "होम",
+    "cart": "कार्ट"
+  },
+  "items": {
+    "title": "आइटम",
+    "emptyCart": "आपकी कार्ट खाली है",
+    "continueShopping": "खरीदारी जारी रखें"
+  },
+  "orderSummary": {
+    "title": "ऑर्डर विवरण",
+    "cartTotal": "कार्ट कुल",
+    "pointsUsed": "उपयोग किए गए {currency}",
+    "deliveryCharge": "डिलीवरी शुल्क",
+    "free": "मुफ्त",
+    "orderTotal": "ऑर्डर कुल",
+    "proceed": "आगे बढ़ें",
+    "cartIsEmpty": "कार्ट खाली है",
+    "outOfStockCannotAdd": "यह उत्पाद स्टॉक में नहीं है और कार्ट में नहीं जोड़ा जा सकता।",
+    "outOfStockCannotProceed": "कृपया भुगतान के लिए आगे बढ़ने के लिए अपने कार्ट से स्टॉक से बाहर आइटम हटाएं।",
+    "mobile": {
+      "totalCartValue": "कुल कार्ट मूल्य",
+      "proceedToPay": "भुगतान के लिए आगे बढ़ें"
+    }
+  },
+  "cartItem": {
+    "deliveryInDays": "5 दिनों में डिलीवरी",
+    "deliveryIn": "डिलीवरी",
+    "deliveryDays": "5 दिनों में",
+    "removeItem": "आइटम हटाएं",
+    "decreaseQuantity": "मात्रा कम करें",
+    "increaseQuantity": "मात्रा बढ़ाएं",
+    "outOfStock": "स्टॉक में नहीं",
+    "notAvailable": "उपलब्ध नहीं",
+    "updatingCart": "कार्ट अपडेट हो रहा है",
+    "updatingCartDescription": "कृपया प्रतीक्षा करें, हम आपकी कार्ट अपडेट कर रहे हैं...",
+    "quantityIncreased": "मात्रा बढ़ाई गई",
+    "quantityIncreasedDescription": "आपकी कार्ट में आइटम मात्रा अपडेट की गई है",
+    "quantityDecreased": "मात्रा कम की गई",
+    "quantityDecreasedDescription": "आपकी कार्ट में आइटम मात्रा अपडेट की गई है",
+    "updateFailed": "अपडेट विफल",
+    "updateFailedDescription": "कार्ट अपडेट करने में विफल। कृपया पुनः प्रयास करें。",
+    "addToCartFailed": "कार्ट में जोड़ना विफल रहा",
+    "addToCartFailedDescription": "कार्ट में जोड़ते समय एक त्रुटि हुई"
+  },
+  "voucherRedemptionDialog": {
+    "title": "वाउचर रिडेम्पशन जांचें",
+    "description": "कृपया आगे बढ़ने से पहले जांच लें कि आपके वाउचर ऑनलाइन, इन-स्टोर या दोनों पर मान्य हैं।",
+    "backToCart": "कार्ट पर वापस जाएं",
+    "continue": "जारी रखें"
+  },
+  "unavailableCartItemDialog": {
+    "title": "आइटम उपलब्ध नहीं",
+    "unavailableDescription": "{productName} अब उपलब्ध नहीं है और खरीदा नहीं जा सकता।",
+    "outOfStockDescription": "{productName} वर्तमान में स्टॉक में नहीं है।",
+    "removeFromCart": "कार्ट से हटाएं",
+    "continueShopping": "खरीदारी जारी रखें"
+  },
+  "removeFromCartDialog": {
+    "itemAlt": "आइटम",
+    "title": "कार्ट से हटाएं?",
+    "description": "आप इसे बाद में खरीदने के लिए अपनी विशलिस्ट में स्थानांतरित कर सकते हैं।",
+    "remove": "हटाएं",
+    "moveToWishlist": "विशलिस्ट में स्थानांतरित करें"
+  },
+  "addressSection": {
+    "change": "बदलें",
+    "deliverTo": "डिलीवर करें",
+    "selectAddress": "पता चुनें",
+    "selectShippingAddressError": "कृपया अपना शिपिंग पता चुनें"
+  },
+  "voucherDeliverySection": {
+    "title": "विवरण भेजें",
+    "emailAddress": "ईमेल पता",
+    "phoneNumber": "फोन नंबर",
+    "selectEmailError": "कृपया ईमेल पता चुनें",
+    "selectPhoneError": "कृपया फोन नंबर चुनें"
+  },
+  "emptyCart": {
+    "title": "आपकी कार्ट प्रतीक्षा कर रही है!",
+    "description": "उपलब्ध उत्पादों को देखें और अपनी पसंद शुरू करें",
+    "continueShopping": "खरीदारी जारी रखें",
+    "addFromWishlist": "विशलिस्ट से जोड़ें",
+    "imageAlt": "खाली कार्ट"
+  }
+}

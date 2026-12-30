@@ -1,0 +1,40 @@
+{
+  "breadcrumb": {
+    "home": "Home",
+    "store": "Store"
+  },
+  "categoryGrid": {
+    "title": "Categories",
+    "searchPlaceholder": "Search categories...",
+    "noCategoriesFound": "No categories found matching \"{query}\"",
+    "noCategoriesAvailable": "No categories available",
+    "viewAll": "View All",
+    "discoverWhatSuitsYou": "Discover What Suits You"
+  },
+  "dealsOfTheDay": {
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "unlockPrice": "VIEW PRICE"
+  },
+  "luxuryProducts": {
+    "imageAlt": "Luxury Products",
+    "title": "Luxury Products",
+    "explore": "Explore"
+  },
+  "productCarousel": {
+    "title": "Discover what's new",
+    "viewAll": "Explore",
+    "noProductsAvailable": "No products available at this time"
+  },
+  "voucherSection": {
+    "imageAlt": "Voucher offer",
+    "title": "Vouchers",
+    "viewAll": "View All",
+    "shopCuratedDeals": "Shop curated voucher deals",
+    "exploreVouchers": "Explore vouchers",
+    "unableToLoad": "Unable to load voucher offers right now. Please try again later.",
+    "noVoucherOffers": "No voucher offers available right now."
+  }
+}
