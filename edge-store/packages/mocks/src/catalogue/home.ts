@@ -1,5 +1,4 @@
 import type { store } from '@edge/api';
-import { CATEGORIES } from '../domains/store-catalogue';
 import type { Store } from './query';
 
 /** What the store front shows, by hand: banners, the weekly shelf, shelves by department. Everything else is read from the database. */
@@ -72,7 +71,6 @@ export function home(s: Store): store.StoreHome {
   // Every department with something in it.
   const departments = s.inside(null);
   const pictures = s.images([...departments, ...departments.flatMap((d) => s.inside(d))]);
-  const front = new Map(CATEGORIES.map((c) => [c.id, c]));
   const weekly = pick(WEEKLY);
   const days = pick(DAILY);
   const daily = days[day % days.length] ?? s.cards(s.best(null, 1, '1 = 1'))[0]!;
@@ -101,7 +99,7 @@ export function home(s: Store): store.StoreHome {
       id: d.id,
       name: d.name,
       blurb: d.blurb,
-      image: front.get(d.id)?.image ?? pictures.get(d)!,
+      image: pictures.get(d)!,
       count: s.count(d),
       href: `/store/c/${d.id}`,
       subs: s.inside(d).map((x) => ({ ...s.link(x), image: pictures.get(x)! })),
