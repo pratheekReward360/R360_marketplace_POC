@@ -54,23 +54,37 @@ export function home(s: Store): store.StoreHome {
   const day = Math.floor(midnight.getTime() / 86_400_000);
   const shown = [...BANNERS.flatMap((b) => b.products), ...WEEKLY, ...DAILY];
   const by = new Map(s.cards(s.ranksOf([...new Set(shown)])).map((c) => [c.id, c]));
-  const card = (id: string) => by.get(id)!;
+  const pick = (ids: string[]) => ids.flatMap((id) => by.get(id) ?? []);
+  /** The products chosen for a banner; where one is missing, the best of the place the banner opens. */
+  const bannerCards = (b: Banner) => {
+    const at = new URL(b.href, 'http://store');
+    const node = s.node(at.searchParams.get('sub') ?? at.pathname.split('/').at(-1)!) ?? null;
+    const chosen = pick(b.products);
+    return chosen.length === b.products.length ? chosen : [...chosen, ...s.cards(s.best(node, 6)).filter((c) => !chosen.some((x) => x.id === c.id))].slice(0, 3);
+  };
   // What a banner already shows is not repeated in the first shelves.
   const onBanner = new Set(BANNERS.map((b) => b.products[0]));
   const picks = s.cards(s.best(null, 10 + BANNERS.length)).filter((c) => !onBanner.has(c.id)).slice(0, 10);
-  const tileNodes = TILES.map(([id]) => s.node(id)!);
+  const tiles = TILES.map(([id, line]) => ({ node: s.node(id)!, line })).filter((t) => s.count(t.node));
+  const tileNodes = tiles.map((t) => t.node);
   const tileImages = s.images(tileNodes);
   // Every department with something in it.
   const departments = s.inside(null);
   const pictures = s.images([...departments, ...departments.flatMap((d) => s.inside(d))]);
   const front = new Map(CATEGORIES.map((c) => [c.id, c]));
+  const weekly = pick(WEEKLY);
+  const days = pick(DAILY);
+  const daily = days[day % days.length] ?? s.cards(s.best(null, 1, '1 = 1'))[0]!;
   return {
-    banners: BANNERS.map(({ products, ...b }) => ({ ...b, images: products.map((id) => card(id).image), product: card(products[0]) })),
+    banners: BANNERS.flatMap((banner) => {
+      const cards = bannerCards(banner);
+      const { products: _products, ...b } = banner;
+      return cards[0] ? [{ ...b, images: cards.map((c) => c.image), product: cards[0] }] : [];
+    }),
     total: s.total,
-    weekly: { items: WEEKLY.map(card), endsAt: new Date(now.getFullYear(), now.getMonth(), now.getDate() + ((8 - now.getDay()) % 7 || 7)).toISOString() },
-    daily: { product: card(DAILY[day % DAILY.length]!), endsAt: midnight.toISOString() },
-    tiles: TILES.map(([, line], i) => {
-      const n = tileNodes[i]!;
+    weekly: { items: weekly.length ? weekly : s.cards(s.best(null, 8, 'oos = 0 AND usual IS NOT NULL')), endsAt: new Date(now.getFullYear(), now.getMonth(), now.getDate() + ((8 - now.getDay()) % 7 || 7)).toISOString() },
+    daily: { product: daily, endsAt: midnight.toISOString() },
+    tiles: tiles.map(({ node: n, line }) => {
       return { id: n.id, name: n.name, line, fromPoints: s.lowest(n), image: tileImages.get(n)!, href: s.link(n).href };
     }),
     aisles: AISLES.filter(([id]) => s.shown(s.node(id)!)).map(([department, lead, accent]) => {

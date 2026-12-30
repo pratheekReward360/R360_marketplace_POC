@@ -117,7 +117,7 @@ export function StoreHome({ links }: { links: NavLink[] }) {
             </section>
 
             <AffordableShelf balance={balance} exclude={first} className="container-edge pt-8 lg:pt-12" />
-            {home && (
+            {!!home?.weekly.items.length && (
               <section className="container-edge pt-8 lg:pt-12">
                 <SubHeader title="More for your points this week" />
                 <Rail itemClassName={RAIL}>{home.weekly.items.map((p) => cardFor('week', p))}</Rail>

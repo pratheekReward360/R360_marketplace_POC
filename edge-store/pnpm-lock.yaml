@@ -29,6 +29,9 @@ importers:
       '@edge/mocks':
         specifier: workspace:*
         version: link:../../packages/mocks
+      '@edge/orchestrator':
+        specifier: workspace:*
+        version: link:../../packages/orchestrator
       '@edge/tokens':
         specifier: workspace:*
         version: link:../../packages/tokens
@@ -150,6 +153,25 @@ importers:
       zod:
         specifier: ^4.6.5
         version: 4.6.5
+
+  packages/orchestrator:
+    dependencies:
+      '@edge/api':
+        specifier: workspace:*
+        version: link:../api
+      '@edge/core':
+        specifier: workspace:*
+        version: link:../core
+      '@edge/mocks':
+        specifier: workspace:*
+        version: link:../mocks
+      zod:
+        specifier: ^4.6.5
+        version: 4.6.5
+    devDependencies:
+      tsx:
+        specifier: ^4.23.15
+        version: 4.23.15
 
   packages/tokens: {}
 

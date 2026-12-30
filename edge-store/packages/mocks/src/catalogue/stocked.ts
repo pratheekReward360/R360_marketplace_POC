@@ -1,4 +1,4 @@
-import { TAXONOMY } from './taxonomy';
+import { TAXONOMY, type Node } from './taxonomy';
 import type { Item } from './db';
 import { placeOf } from './merge';
 import { factLine, keyFacts, lookOf } from './presentation';
@@ -31,6 +31,9 @@ const TERMS: Record<string, [days: number, returnDays: number]> = {
   writing: [2, 7], paper: [2, 7], desk: [2, 7], 'art-supplies': [2, 7], 'oral-care': [2, 0], 'personal-care': [2, 7], 'fitness-sports-nutrition': [2, 0],
 };
 
+/** The policy for a sub-category. */
+export const termsOf = (leaf: Node) => TERMS[leaf.id] ?? TERMS[leaf.parent!.id] ?? TERMS[leaf.parent!.parent!.id] ?? ([3, 7] as const);
+
 function hash(s: string) {
   let h = 2166136261;
   for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
@@ -47,7 +50,7 @@ export function stockedItems(): { item: Item; pop: number }[] {
       const place = seen.get(leaf) ?? 0;
       seen.set(leaf, place + 1);
       const node = TAXONOMY.byId.get(leaf)!;
-      const [days, returnDays] = TERMS[leaf] ?? TERMS[node.parent!.id] ?? TERMS[node.parent!.parent!.id] ?? [3, 7];
+      const [days, returnDays] = termsOf(node);
       const look = lookOf(node)!;
       // A book cover fills its picture from top to bottom, so it is set in from the frame.
       const read = look.type === 'read';

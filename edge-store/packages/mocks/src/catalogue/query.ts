@@ -80,7 +80,8 @@ export class Store {
   private readonly cache = new Map<string, unknown>();
   readonly total: number;
 
-  constructor(readonly db: Database) {
+  /** `fullShelf`: products a category needs before it is shown. */
+  constructor(readonly db: Database, private readonly fullShelf = FULL_SHELF) {
     this.brands = db.prepare('SELECT k, name, n FROM brand').all().map((r) => {
       const name = String(r.name);
       const low = name.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
@@ -199,7 +200,7 @@ export class Store {
   }
   /** Full enough to be a place of its own. */
   shown(n: Node): boolean {
-    return n.level === 1 ? n.children.some((c) => this.shown(c)) : this.count(n) >= FULL_SHELF;
+    return n.level === 1 ? n.children.some((c) => this.shown(c)) : this.count(n) >= this.fullShelf;
   }
   /** The place itself, or the nearest one above it that is shown. */
   open(id: string): Node | undefined {

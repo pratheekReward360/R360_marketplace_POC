@@ -217,7 +217,7 @@ export function BannerWall({ tiles }: { tiles?: store.StoreHome['tiles'] }) {
       <div className="grid auto-rows-[176px] grid-cols-2 gap-3 lg:auto-rows-[220px] lg:grid-cols-4 lg:gap-5">
         {WALL.map((w, i) => {
           const t = tiles?.[i];
-          if (!t) return <Skeleton key={i} className={cn('h-full w-full rounded-xl', w.span)} />;
+          if (!t) return tiles ? null : <Skeleton key={i} className={cn('h-full w-full rounded-xl', w.span)} />;
           const dark = isDark(w.tone);
           const wide = w.span.includes('col-span-2');
           return (
