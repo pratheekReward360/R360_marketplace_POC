@@ -199,8 +199,6 @@ export default function ProductVariantOptions({
                   href={href}
                   className={className}
                   aria-current={active ? "page" : undefined}
-                  target="_blank"
-                  rel="noreferrer"
                 >
                   {content}
                 </a>

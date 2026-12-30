@@ -143,14 +143,7 @@ const Footer: React.FC = () => {
       }
 
       return (
-        <a
-          key={key}
-          id={linkIdAttr}
-          href={link.href}
-          className={className}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <a key={key} id={linkIdAttr} href={link.href} className={className}>
           {link.label}
         </a>
       );
@@ -181,11 +174,7 @@ const Footer: React.FC = () => {
     }
 
     if (external) {
-      return (
-        <a href={href} target="_blank" rel="noopener noreferrer">
-          {imageNode}
-        </a>
-      );
+      return <a href={href}>{imageNode}</a>;
     }
 
     return <Link href={href}>{imageNode}</Link>;

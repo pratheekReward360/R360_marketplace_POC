@@ -230,7 +230,7 @@ const PointsCategoryTriard = ({
     }
 
     if (isExternalUrl(category.link)) {
-      window.open(category.link, "_blank");
+      window.location.assign(category.link);
     } else {
       router.push(category.link);
     }

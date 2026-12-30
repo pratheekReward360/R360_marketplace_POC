@@ -159,7 +159,7 @@ export default function DealDetailPage() {
       // If no disclaimer, directly redirect
       if (!dealLink) return;
       trackDealClicked({ deal_id: String(dealId), deal_name: deal.name, source: "deal_detail" });
-      window.open(dealLink, "_blank", "noopener,noreferrer");
+      window.location.assign(dealLink);
     }
   };
 
@@ -171,7 +171,7 @@ export default function DealDetailPage() {
       deal_name: deal.name,
       source: "deal_detail_confirm",
     });
-    window.open(dealLink, "_blank", "noopener,noreferrer");
+    window.location.assign(dealLink);
   };
 
   return (

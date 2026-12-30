@@ -69,10 +69,6 @@ const Header: React.FC = () => {
     landingPageData?.header?.imageMediaUrl || properPath("/assets/edgeReward.svg");
   const headerLogoRedirectUrl = landingPageData?.header?.imageHowerLink || "/";
   const edgeRewardRedirectUrl = landingPageData?.header?.imagePath || headerLogoRedirectUrl;
-  const isHeaderLogoRedirectExternal =
-    headerLogoRedirectUrl.startsWith("http://") || headerLogoRedirectUrl.startsWith("https://");
-  const isEdgeRewardRedirectExternal =
-    edgeRewardRedirectUrl.startsWith("http://") || edgeRewardRedirectUrl.startsWith("https://");
 
   const fullname = [
     profileSummary?.personalInfo?.firstName || "",
@@ -112,12 +108,7 @@ const Header: React.FC = () => {
         <div className="absolute top-0 left-0 w-full h-full flex items-center z-10 sm:justify-between">
           {/* Small screens (mobile and small tablets) */}
           <div className="flex items-center gap-2 sm:gap-4 flex-shrink-0 md:hidden">
-            <Link
-              href={headerLogoRedirectUrl}
-              target={isHeaderLogoRedirectExternal ? "_blank" : undefined}
-              rel={isHeaderLogoRedirectExternal ? "noopener noreferrer" : undefined}
-              className="flex items-center flex-shrink-0"
-            >
+            <Link href={headerLogoRedirectUrl} className="flex items-center flex-shrink-0">
               {/* Mobile Logo */}
               <Image
                 id="axis-bank-logo-mobile"
@@ -131,12 +122,7 @@ const Header: React.FC = () => {
               />
             </Link>
             {/* Edge Rewards for small screens */}
-            <Link
-              href={edgeRewardRedirectUrl}
-              target={isEdgeRewardRedirectExternal ? "_blank" : undefined}
-              rel={isEdgeRewardRedirectExternal ? "noopener noreferrer" : undefined}
-              className="flex items-center sm:pt-[10px] sm:pl-4"
-            >
+            <Link href={edgeRewardRedirectUrl} className="flex items-center sm:pt-[10px] sm:pl-4">
               <img
                 id="edge-rewards-image-mobile"
                 src={edgeRewardsUrl}
@@ -152,12 +138,7 @@ const Header: React.FC = () => {
           <div className="hidden md:flex lg:hidden items-center w-full">
             {/* Left side - Bank logo + Edge Rewards */}
             <div className="flex items-center flex-shrink-0">
-              <Link
-                href={headerLogoRedirectUrl}
-                target={isHeaderLogoRedirectExternal ? "_blank" : undefined}
-                rel={isHeaderLogoRedirectExternal ? "noopener noreferrer" : undefined}
-                className="flex items-center"
-              >
+              <Link href={headerLogoRedirectUrl} className="flex items-center">
                 {/* Desktop Logo for medium screens */}
                 <Image
                   id="axis-bank-logo-desktop"
@@ -171,12 +152,7 @@ const Header: React.FC = () => {
                 />
               </Link>
               {/* Edge Rewards for medium screens */}
-              <Link
-                href={edgeRewardRedirectUrl}
-                target={isEdgeRewardRedirectExternal ? "_blank" : undefined}
-                rel={isEdgeRewardRedirectExternal ? "noopener noreferrer" : undefined}
-                className="flex items-center ml-13"
-              >
+              <Link href={edgeRewardRedirectUrl} className="flex items-center ml-13">
                 <img
                   id="edge-rewards-image-desktop"
                   src={edgeRewardsUrl}
@@ -204,12 +180,7 @@ const Header: React.FC = () => {
           {/* Large screens and above */}
           <div className="hidden lg:flex items-center flex-1 lg:mr-6 xl:mr-8 mt-2">
             {/* Bank Logo for large screens */}
-            <Link
-              href={headerLogoRedirectUrl}
-              target={isHeaderLogoRedirectExternal ? "_blank" : undefined}
-              rel={isHeaderLogoRedirectExternal ? "noopener noreferrer" : undefined}
-              className="flex-shrink-0"
-            >
+            <Link href={headerLogoRedirectUrl} className="flex-shrink-0">
               <Image
                 id="axis-bank-logo"
                 src={bankLogoUrl}
@@ -224,12 +195,7 @@ const Header: React.FC = () => {
 
             {/* Edge Rewards for desktop view */}
             <div className="flex items-center lg:mx-[20px] xl:mx-[40px] flex-shrink-0">
-              <Link
-                href={edgeRewardRedirectUrl}
-                target={isEdgeRewardRedirectExternal ? "_blank" : undefined}
-                rel={isEdgeRewardRedirectExternal ? "noopener noreferrer" : undefined}
-                className="flex items-center"
-              >
+              <Link href={edgeRewardRedirectUrl} className="flex items-center">
                 <img
                   id="edge-rewards-image"
                   src={edgeRewardsUrl}

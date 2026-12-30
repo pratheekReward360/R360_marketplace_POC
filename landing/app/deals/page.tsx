@@ -307,12 +307,7 @@ const DealsPage = () => {
                   <p className="text-base font-normal text-[#333333]">{descriptionText}</p>
                   {dealsHyperLink ? (
                     isExternalUrl(dealsHyperLink.redirectionLink) ? (
-                      <a
-                        href={dealsHyperLink.redirectionLink}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={hyperLinkClassName}
-                      >
+                      <a href={dealsHyperLink.redirectionLink} className={hyperLinkClassName}>
                         {dealsHyperLink.text}
                         <RiArrowRightSLine className="h-4 w-4" aria-hidden />
                       </a>
