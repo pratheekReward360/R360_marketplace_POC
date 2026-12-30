@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { ArrowRight, RotateCcw, SearchX, Store, Tag } from 'lucide-react';
 import { use, type ReactNode } from 'react';
 import { store } from '@edge/api';
-import { fmtNum, inTitle, placeLead } from '@edge/core';
+import { fmtNum, inTitle, PLACE_LEAD } from '@edge/core';
 import { useApi } from '@/lib/api';
 import { cn } from '@/lib/cn';
 import { Button, Card, EmptyState, ErrorState, ListRow, PageHeader, Skeleton } from '@/components/ui';
@@ -117,7 +117,7 @@ export function CategoryLevel({ params }: { params: Promise<{ id: string }> }) {
   const next = (x: store.CategoryPage['children'][number]) => (x.children.length ? browse(x.id) : x.href);
   return (
     <>
-      <PageHeader back={back} lead={c ? placeLead(c.id) : <Skeleton className="h-9 w-48" />} accent={c && nbName(inTitle(c.name))} phoneTitle={c?.name ?? ''} band phoneActions={phoneActions} />
+      <PageHeader back={back} lead={c ? PLACE_LEAD : <Skeleton className="h-9 w-48" />} accent={c && nbName(inTitle(c.name))} phoneTitle={c?.name ?? ''} band phoneActions={phoneActions} />
       <div className="container-edge pb-28 lg:pb-12 lg:pt-7">
         <Card className="overflow-hidden max-lg:divide-y max-lg:divide-line lg:grid lg:grid-cols-3 lg:[&>*]:border-b lg:[&>*]:border-r lg:[&>*]:border-line">
           {!c ? (

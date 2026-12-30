@@ -6,7 +6,7 @@ import { ArrowDownUp, ChevronRight, Loader2, Scale, SearchX, SlidersHorizontal, 
 import { useQueryStates } from 'nuqs';
 import { use, useEffect, useRef, useState } from 'react';
 import { store } from '@edge/api';
-import { fmtNum, inTitle, placeLead } from '@edge/core';
+import { fmtNum, inTitle, PLACE_LEAD } from '@edge/core';
 import { useApi, useApiPages, useHydrated } from '@/lib/api';
 import { cn } from '@/lib/cn';
 import { Button, Chip, EmptyState, ErrorState, FilterRow, LiveStatus, PageHeader, RadioList, Segmented, Sheet, Skeleton } from '@/components/ui';
@@ -96,7 +96,7 @@ export function StoreListing({ params }: { params: Promise<{ category: string }>
     : f.collection === 'deals'
       ? { lead: 'Offers ', accent: here ? `in ${inTitle(here.name)}` : 'in the store' }
       : here
-        ? { lead: placeLead(here.id), accent: nbName(inTitle(here.name)) }
+        ? { lead: PLACE_LEAD, accent: nbName(inTitle(here.name)) }
         : category !== 'all'
           ? { lead: 'Shop', accent: undefined } // the name arrives with the products
           : f.brands.length === 1

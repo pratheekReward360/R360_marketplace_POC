@@ -9,7 +9,7 @@ const DAILY = ['bialetti-moka-express-6-cup', 'mokobara-transit-cabin', 'philips
 
 type Banner = Omit<store.StoreBanner, 'images' | 'product'> & { products: [string, string, string] };
 const BANNERS: Banner[] = [
-  { id: 'phones', lead: 'Phones and ', accent: 'tablets', cta: 'Shop mobile', href: '/store/c/mobile', tone: 'burgundy', products: ['apple-iphone-18-pro-256-gb', 'samsung-galaxy-z-fold8-256-gb', 'apple-ipad-air-11-inch-m3-128-gb'] },
+  { id: 'phones', lead: 'Phones that ', accent: 'do more', cta: 'Shop mobile', href: '/store/c/mobile', tone: 'burgundy', products: ['apple-iphone-18-pro-256-gb', 'samsung-galaxy-z-fold8-256-gb', 'vivo-x500-pro-256-gb'] },
   { id: 'kitchen', lead: 'Good mornings ', accent: 'start here', cta: 'Shop the kitchen', href: '/store/c/home-kitchen', tone: 'lavender', products: ['delonghi-dedica-espresso-machine', 'bialetti-moka-express-6-cup', 'philips-air-fryer-essential-xl'] },
   { id: 'watches', lead: 'Dressed for ', accent: 'the season', cta: 'Shop accessories', href: '/store/c/fashion', tone: 'blush', products: ['titan-edge-ceramic-watch', 'swarovski-attract-stud-earrings', 'coach-tabby-shoulder-bag-26'] },
   { id: 'travel', lead: 'Pack light, ', accent: 'go far', cta: 'Shop travel', href: '/store/c/travel-gear', tone: 'burgundy', products: ['mokobara-transit-cabin', 'mokobara-em-trunk', 'osprey-farpoint-40-travel-pack'] },
@@ -19,13 +19,13 @@ const BANNERS: Banner[] = [
 
 /** Banner wall, in the order it is laid out (first two are the large ones). */
 const TILES: [category: string, line: string][] = [
-  ['audio', 'Turn it up'],
+  ['headphones', 'Turn it up'],
   ['footwear', 'Fresh pairs, every pace'],
   ['watches', 'Right on time'],
   ['luggage', 'Wheels up'],
   ['fragrance', 'Find your scent'],
-  ['appliances', 'Kitchen, upgraded'],
-  ['learning', 'Build something big'],
+  ['air-fryers', 'Kitchen, upgraded'],
+  ['toys', 'Playtime, sorted'],
   ['sports', 'Game on'],
 ];
 const AISLES: [department: string, lead: string, accent: string][] = [

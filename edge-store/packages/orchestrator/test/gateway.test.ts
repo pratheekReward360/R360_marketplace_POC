@@ -28,6 +28,27 @@ describe('gateway', () => {
       assert.equal((await get(`/store/products?category=${id}&limit=1`)).res.status, 200, id);
     }
   });
+  test('shows every category of the agreed list, even one with a single product', async () => {
+    const { departments } = (await get('/store/menu')).body;
+    const names = Object.fromEntries(departments.map((d: { id: string; categories: { name: string }[] }) => [d.id, d.categories.map((c) => c.name)]));
+    const agreed: Record<string, string[]> = {
+      mobile: ['Mobiles', 'Mobile Accessories'],
+      electronics: ['Laptops & computers', 'Tablets', 'TV & gaming', 'Wearables', 'Headphones & Earphones', 'Speakers & Audio', 'Computer Accessories', 'Cameras & Accessories', 'Projectors & Streaming Devices'],
+      'home-kitchen': ['Cookware & Bakeware', 'Bottles, Flasks & Mugs', 'Kitchen Storage & Lunch Boxes', 'Tableware & Serveware', 'Kitchen Tools & Knives', 'Bed, Bath & Furnishing', 'Home Décor & Fragrance', 'Lighting & Electricals'],
+      'large-appliances': ['Mixers, Juicers & Blenders', 'Air Fryers, Ovens & Grills', 'Kettles & Electric Cookers', 'Coffee & Tea Makers', 'Cooktops & Gas Stoves', 'Irons, Steamers & Vacuums', 'Heating, Cooling & Air Quality', 'Large Appliances'],
+      'travel-gear': ['Luggage & Trolley Bags', 'Backpacks', 'Laptop & Messenger Bags', 'Duffle Bags', 'Travel Accessories'],
+      'beauty-wellness': ['Fragrances', 'Skincare', 'Makeup', 'Bath & Body', 'Grooming Appliances'],
+      fashion: ['Eyewear', 'Handbags, Slings & Wallets', 'Watches', 'Jewellery', 'Caps'],
+      kids: ['STEM & Learning Toys', 'Games & Play Toys', 'Desk Organisers', 'Pens', 'Art & School Supplies', 'Notebooks & Diaries'],
+      'sports-fitness': ['Gym & Yoga'],
+    };
+    for (const [id, wanted] of Object.entries(agreed)) for (const name of wanted) assert.ok(names[id].includes(name), `${id}: ${name}`);
+    assert.doesNotMatch(JSON.stringify(names), /furniture/i);
+  });
+  test('opens addresses from before the categories changed', async () => {
+    for (const [old, now] of [['refrigerators-single-door', 'refrigerators-single-door'], ['learning', 'toys'], ['oral-care', 'personal-care'], ['bedroom-furniture-beds', 'home-kitchen']])
+      assert.equal((await get(`/store/categories/${old}`)).body.id, now);
+  });
   test('refuses what the contract does not allow', async () => {
     assert.equal((await get('/store/products?limit=9999')).res.status, 422);
     assert.equal((await get('/store/nothing')).res.status, 404);

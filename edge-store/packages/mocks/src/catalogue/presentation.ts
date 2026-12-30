@@ -53,11 +53,6 @@ const RULES: Record<string, string> = {
   'laundry-machines': 'compared; Capacity, Energy rating; Capacity, Energy rating, Spin speed, Programmes',
   'air-conditioners': 'compared; Cooling capacity, Energy rating; Cooling capacity, Energy rating, Compressor, Coil',
   'kitchen-large': 'compared; Capacity, Type; Type, Capacity, Power, Colour',
-  'living-furniture': 'sized; Seats, Material; Seats, Material, Colour, Assembly',
-  'bedroom-furniture': 'sized; Size, Material; Size, Material, Storage type, Colour, Assembly',
-  'dining-furniture': 'sized; Seats, Material; Seats, Material, Shape, Colour',
-  'office-furniture': 'sized; Dimensions, Material; Material, Adjustable, Colour, Assembly',
-  'outdoor-furniture': 'sized; Seats, Material; Seats, Material, Folding, Max user weight',
   'oral-care': 'used-up; Flavour, Pack size; Flavour, Format, Fluoride, For, Pack size',
   writing: 'for-a-job; Tip size, Ink colour; Tip size, Ink colour, Refillable, Material, Pieces',
   paper: 'for-a-job; Paper size, Ruling; Paper size, Ruling, Pages, Cover',
@@ -65,14 +60,18 @@ const RULES: Record<string, string> = {
   'art-supplies': 'for-a-job; Pieces, Type; Type, Pieces, Paper size, Level',
   'personal-care': 'for-a-job; Size, Material; Size, Material, Pieces, Colour',
 
-  // Sub-categories that differ from their category
+  // Categories that hold more than one kind of product
+  'computer-accessories': 'compared; Type, Connection; Type, Connection, Works with',
+  'white-goods': 'compared; Capacity, Energy rating; Energy rating, Type, Colour',
+  climate: 'compared; Capacity, Power; Type, Power',
+
+  // Sub-categories that differ from their kind
   'computers-power-strips': 'for-a-job; Material, Finish; Type, Material, Finish, Colour',
   'audio-studio-monitors': 'compared; Type, Connection; Type, Connection, Channels, Power',
   'audio-audio-interfaces': 'compared; Type, Connection; Type, Connection, Channels, Power',
   'audio-microphone-stands': 'for-a-job; Type, Material; Type, Material, Colour',
   'cameras-dash-cams': 'compared; Resolution, Channels; Resolution, Channels, Connection, Screen size',
   'decor-outdoor-lights': 'sized; Material, Dimensions; Type, Material, Power source',
-  'outdoor-furniture-patio-umbrellas': 'sized; Material, Dimensions; Type, Material, Colour',
   'appliances-pressure-washers': 'compared; Power, Power source; Power, Power source, Capacity, Weight',
   'luggage-bike-touring-bags': 'sized; Capacity, Material; Type, Capacity, Material, Colour',
   'personal-care-weighing-scales': 'compared; Type, Power source; Type, Power source, Connection, Readings stored',
@@ -121,16 +120,12 @@ const RULES: Record<string, string> = {
   'kitchen-large-chimneys': 'compared; Width, Suction; Width, Suction, Type, Filter',
   'kitchen-large-hobs-cooktops': 'compared; Burners, Type; Burners, Type, Width, Material',
   'kitchen-large-dishwashers': 'compared; Place settings, Energy rating; Place settings, Type, Programmes',
-  'living-furniture-coffee-tables': 'sized; Dimensions, Material; Material, Colour, Tiers, Assembly',
-  'living-furniture-tv-units': 'sized; Dimensions, Material; Material, Colour, Shelves, Assembly',
-  'living-furniture-bookshelves': 'sized; Dimensions, Material; Material, Colour, Shelves, Assembly',
-  'bedroom-furniture-mattresses': 'sized; Size, Firmness; Size, Firmness, Thickness, Material',
   'oral-care-water-flossers': 'compared; Capacity, Battery life; Capacity, Battery life, Programmes',
 };
 
 const LOOKS = new Map(
   Object.entries(RULES).map(([id, rule]) => {
-    if (!TAXONOMY.byId.has(id)) throw new Error(`No category ${id}`);
+    if (!TAXONOMY.byId.has(id) && !TAXONOMY.all.some((n) => n.kind === id)) throw new Error(`No category ${id}`);
     const [type, card, filters] = rule.split('; ');
     return [id, { type: type as ShelfType, card: card!.split(', '), filters: filters!.split(', ') }] as const;
   }),
@@ -138,7 +133,8 @@ const LOOKS = new Map(
 
 /** A department holds many kinds of product, so it has no look of its own. */
 export function lookOf(n: Node): Look | null {
-  return LOOKS.get(n.id) ?? (n.level === 3 ? LOOKS.get(n.parent!.id)! : null);
+  if (n.level === 1) return null;
+  return LOOKS.get(n.id) ?? (n.level === 3 ? LOOKS.get(n.kind)! : lookOf(n.children[0]!));
 }
 
 /* ---------------- What the member reads ---------------- */
@@ -237,7 +233,7 @@ function sizeOf(v: string, c: string, leaf: string): string {
 
 /** What the filters offer for one fact of a product: none, one or several values. A mouse with three ways to connect is found under each. */
 export function filterValues(label: string, value: string, leaf: Node): string[] {
-  const c = leaf.parent!.id;
+  const c = leaf.kind;
   const some = (found: string[]) => (found.length ? [...new Set(found)] : [value]);
   switch (label) {
     case 'Size':
@@ -294,7 +290,7 @@ export function filterValues(label: string, value: string, leaf: Node): string[]
 
 /** A band for numbers that vary from product to product, or the value itself. */
 function filterValue(label: string, value: string, leaf: Node): string {
-  const c = leaf.parent!.id;
+  const c = leaf.kind;
   const as = (units: Record<string, number>, make: (n: number) => string) => {
     const n = amount(value, units);
     return n === null ? value : make(n);
@@ -389,8 +385,6 @@ export const TILE_PRODUCTS: Record<string, string> = {
   'sportswear': 'li-ning-everyday-polo-t-shirt-black',
   'sportswear-training-tops': 'li-ning-everyday-polo-t-shirt-black',
   'sportswear-shorts-tights': 'nivia-training-1-compression-shorts-black',
-  'bedroom-furniture-mattresses': 'springtek-pocket-spring-memory-foam-mattress-queen-6-inch',
-  'outdoor-furniture': 'orange-tree-alfresco-folding-set-2-square-chairs-and-stool',
   'desk': 'deli-mesh-desk-organiser-black',
 };
 
@@ -399,14 +393,14 @@ export const TILE_PRODUCTS: Record<string, string> = {
 /** "Shop by one fact" on each department page: the title, and the category and label it links to. */
 export const SHOP_BY: Record<string, [lead: string, accent: string, category: string, label: string]> = {
   mobile: ['Phones ', 'by screen size', 'phones', 'Screen size'],
-  electronics: ['Headphones and speakers ', 'by type', 'audio', 'Type'],
+  electronics: ['Headphones ', 'by type', 'headphones', 'Type'],
   'home-kitchen': ['Cookware ', 'by material', 'cookware', 'Material'],
   fashion: ['Watches ', 'by movement', 'watches', 'Movement'],
   'beauty-wellness': ['Skincare ', 'by skin type', 'skincare', 'Skin type'],
   'travel-gear': ['Suitcases ', 'by size', 'luggage', 'Luggage size'],
   kids: ['Toys ', 'by age', 'toys', 'Ages'],
   'sports-fitness': ['Cycles ', 'by wheel size', 'outdoor', 'Wheel size'],
-  'large-appliances': ['Fridges ', 'by capacity', 'refrigerators', 'Capacity'],
+  'large-appliances': ['Cooktops ', 'by burners', 'cooktops', 'Burners'],
 };
 /** Departments where most things cost more than a balance. */
 export const DEAR = new Set(['large-appliances']);

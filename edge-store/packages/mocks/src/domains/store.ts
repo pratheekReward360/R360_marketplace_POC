@@ -334,7 +334,7 @@ function slotsFrom(day: string): store.DeliverySlot[] {
   });
 }
 /** Too large to wrap. */
-const BULKY = new Set(['refrigerators', 'laundry-machines', 'air-conditioners', 'kitchen-large', 'living-furniture', 'bedroom-furniture', 'dining-furniture', 'office-furniture', 'outdoor-furniture']);
+const BULKY = new Set(['white-goods', 'cooktops', 'climate']);
 
 function getAddress(id: string): Address {
   const a = addressesSlice.get().find((x) => x.id === id);

@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { use } from 'react';
 import { store } from '@edge/api';
-import { fmtNum, inTitle, placeLead } from '@edge/core';
+import { fmtNum, inTitle, PLACE_LEAD } from '@edge/core';
 import { useApi } from '@/lib/api';
 import { cn } from '@/lib/cn';
 import { Button, ErrorState, PageHeader, Skeleton } from '@/components/ui';
@@ -46,11 +46,11 @@ function Front({ page: d }: { page?: Page }) {
   const onPage = d ? [...d.banners.map((b) => b.product), ...d.aisles.flatMap((a) => a.items), ...d.items].map((p) => p.id) : [];
   const aisle = (i: number) => {
     const a = d?.aisles[i];
-    return a && <Aisle key={a.id} lead={placeLead(a.id)} accent={nbName(inTitle(a.name))} image={a.image} href={a.href} cta="Shop now" links={a.children} items={a.items} index={i} tone={i + 1} card={card} className="!pb-0 !pt-8 lg:!pt-12" />;
+    return a && <Aisle key={a.id} lead={PLACE_LEAD} accent={nbName(inTitle(a.name))} image={a.image} href={a.href} cta="Shop now" links={a.children} items={a.items} index={i} tone={i + 1} card={card} className="!pb-0 !pt-8 lg:!pt-12" />;
   };
   return (
     <>
-      <PageHeader back={{ href: '/store', label: 'Store' }} lead={d ? placeLead(d.id) : 'Shop '} accent={d && nbName(inTitle(d.name))} sub={d ? `${fmtNum(d.count)} products` : '\u00a0'} phoneTitle={d?.name ?? 'Reward Store'} band phoneActions={phoneActions}>
+      <PageHeader back={{ href: '/store', label: 'Store' }} lead={PLACE_LEAD} accent={d && nbName(inTitle(d.name))} sub={d ? `${fmtNum(d.count)} products` : '\u00a0'} phoneTitle={d?.name ?? 'Reward Store'} band phoneActions={phoneActions}>
         <StoreSearchBox size="md" className="mt-4 lg:hidden" />
       </PageHeader>
       <div className="pb-28 lg:pb-12">
@@ -92,7 +92,7 @@ function Front({ page: d }: { page?: Page }) {
         {aisle(3)}
 
         <section className={GAP}>
-          <SubHeader title={d ? (placeLead(d.id) === 'For ' ? `Everything for ${inTitle(d.name)}` : `All ${inTitle(d.name)}`) : 'All products'} />
+          <SubHeader title={d ? `All ${inTitle(d.name)}` : 'All products'} />
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 lg:gap-5 wide:grid-cols-6">
             {d ? d.items.map((p, i) => <div key={p.id} className={cn(i >= 8 && 'max-lg:hidden')}>{card(p)}</div>) : Array.from({ length: 8 }, (_, i) => <ProductCardSkeleton key={i} />)}
           </div>
@@ -115,8 +115,8 @@ function Front({ page: d }: { page?: Page }) {
 /** What is in the department. Many: photo above name. Two to four: wide tiles with the photo beside the name. */
 function Categories({ list }: { list?: Page['categories'] }) {
   const few = !!list && list.length < 5;
-  // Five to nine sit on one row; more than that wrap in sixes.
-  const columns = !list || list.length > 9 ? 6 : list.length;
+  // Up to nine sit on one row; more than that make two even rows.
+  const columns = !list ? 6 : list.length > 9 ? Math.ceil(list.length / 2) : list.length;
   return (
     <section aria-label="Categories" className="container-edge pt-5 lg:pt-7">
       <ul className={cn('no-scrollbar -mx-4 flex gap-3 overflow-x-auto px-4 pb-1 lg:mx-0 lg:grid lg:gap-5 lg:overflow-visible lg:px-0')} style={{ gridTemplateColumns: `repeat(${columns}, minmax(0, 1fr))` }}>

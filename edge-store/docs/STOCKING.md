@@ -3,7 +3,7 @@
 The rules for putting real products on a shelf.
 
 1. **Pick** from the brand's own Indian shop, or a named Indian shop that sells the brand. In stock, priced in rupees, with a sharp photo.
-2. **20 to 24 products per sub-category.** A sub-category with fewer than 20 stays hidden; its products still show in the category. A category needs at least 20.
+2. **20 to 24 products per sub-category.** A sub-category with fewer than 20 stays hidden; its products still show in the category. A category shows with any stock at all. Which category a sub-category is listed in is set in `taxonomy.ts` and follows the agreed category list.
 3. **A real range.** Several brands where they exist, a spread of prices, the products a shopper expects first. One product once: other colours, sizes and pack counts of the same product are not new products. No combos, renewed items, spares, refills, samples, free gifts or subscriptions (unless the sub-category is about refills).
 4. **Right shelf.** If you would not look for it there, it does not go there.
 5. **Facts only from the source page.** Brand as the brand writes it. A clean short name: brand, product, the variant that matters (size, weight, capacity). Drop marketing words, emoji, capitals and search padding.
